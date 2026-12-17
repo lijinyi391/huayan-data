@@ -1,0 +1,837 @@
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="36*"/>
+
+	<col width="20*"/>
+
+	<col width="21*"/>
+
+	<col width="178*"/>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="14%" ><p><span >用四分科</span></p>
+
+			<p><span >以釋文</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總明</span></p>
+
+		</td>
+
+		<td colspan="2" width="78%" ><p><span >上來略依三分二序。<sub><span ><span >1</span></span></sub></span></p>
+
+			<p><span >然此經。體勢少異。</span></p>
+
+			<p><span >　　　　故依五分釋文。而合後二。名依人證入。</span></p>
+
+			<p><span >今為四分者。初舉果勸樂生信分。</span></p>
+
+			<p><span >　　　　　　二修因契果生解分。</span></p>
+
+			<p><span >　　　　　　三託法進修成行分。</span></p>
+
+			<p><span >　　　　　　四依人證入成德分。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >別釋</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >序昔</span></p>
+
+		</td>
+
+		<td width="70%" ><p><span >就第一舉果分中。</span></p>
+
+			<p><span >或科為十。一教起因緣分。即初一品。</span></p>
+
+			<p><span >　　　　　二大眾同請分。</span></p>
+
+			<p><span >　　　　　三面光集眾分。</span></p>
+
+			<p><span >　　　　　四毫光示法分。</span></p>
+
+			<p><span >　　　　　五眉間出眾分。已上在第二品內。</span></p>
+
+			<p><span >　　　　　六普賢三昧分。</span></p>
+
+			<p><span >　　　　　七諸佛同加分。</span></p>
+
+			<p><span >　　　　　八法主起定分。</span></p>
+
+			<p><span >　　　　　九大眾重請分。已上在第三品內。</span></p>
+
+			<p><span >　　　　　十正陳法海分。在後三品內。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="2" width="78%" ><p><font color="#ff0000"><span >辨今</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="20*"/>
+
+	<col width="21*"/>
+
+	<col width="50*"/>
+
+	<col width="165*"/>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="8%" height="1" ><p><span >辨今</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總科</span></p>
+
+		</td>
+
+		<td colspan="2" width="84%" ><p><span >若以義從文。<sub><span ><span >2</span></span></sub></span></p>
+
+			<p><span >且分為三。一教起因緣分。</span></p>
+
+			<p><span >　　　　　二現相下。說法儀式分。</span></p>
+
+			<p><span >　　　　　三世界成就下。正陳所說分。</span></p>
+
+			<p><span >就初分中。亦分為十。</span></p>
+
+			<p><span >　　　　　一總顯己聞。
+
+			　</span></p>
+
+			<p><span >　　　　　二一時下。標主時處。</span></p>
+
+			<p><span >　　　　　三始成正覺。別明時分。</span></p>
+
+			<p><span >　　　　　四其地下。別顯處嚴。</span></p>
+
+			<p><span >　　　　　五爾時世尊下。教主難思。</span></p>
+
+			<p><span ><b>　　　　　</b><b>六有十佛世界下。眾海雲集。</b></span></p>
+
+			<p><span >　　　　　七從爾時如來道場下。稱揚讚德。</span></p>
+
+			<p><span ><b>　　　　　</b><b>八爾時如來師子座下。座內眾流。</b></span></p>
+
+			<p><span >　　　　　九爾時華藏下。天地徵祥。</span></p>
+
+			<p><span >　　　　　十如此世界下。結通無盡。</span></p>
+
+			<p><span >今即初也。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >別釋</span></p>
+
+		</td>
+
+		<td width="19%" ><p><span >一教起因緣分</span></p>
+
+			
+
+			
+
+		</td>
+
+		<td width="64%" ><p><font color="#ff0000"><span >初<span lang="zh-TW"><b>
+
+			</b></span>總顯己聞　二<span lang="zh-TW"><b>
+
+			</b></span>標主時處　</span></font></p>
+
+			<p><font color="#ff0000"><span >三<span lang="zh-TW"><b>
+
+			</b></span>別明時分　四<span lang="zh-TW"><b>
+
+			</b></span>別顯處嚴　</span></font></p>
+
+			<p><font color="#ff0000"><span >五<span lang="zh-TW"><b>
+
+			</b></span>教主難思　六<span lang="zh-TW"><b>
+
+			</b></span>眾海雲集</span></font></p>
+
+			<p><font color="#ff0000"><span >七<span lang="zh-TW"><b>
+
+			</b></span>稱揚讚德　八<span lang="zh-TW"><b>
+
+			</b></span>座內眾流　</span></font></p>
+
+			<p><font color="#ff0000"><span >九<span lang="zh-TW"><b>
+
+			</b></span>天地徵祥　十<span lang="zh-TW"><b>
+
+			</b></span>結通無盡 </span></font></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="2" width="84%" ><p><font color="#ff0000"><span >二說法儀式分
+
+			</span></font></p>
+
+			<p><font color="#ff0000"><span >三正陳所說分</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="29*"/>
+
+	<col width="38*"/>
+
+	<col width="21*"/>
+
+	<col width="169*"/>
+
+	<tr>
+
+		<td colspan="4" width="100%" height="2" valign="top" ><p><span ><b>如是我聞者。</b><sub>3/p7</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="11%" height="1" ><p><span >敘昔解</span></p>
+
+		</td>
+
+		<td rowspan="2" width="15%" ><p><span >合釋信聞</span></p>
+
+			
+
+		</td>
+
+		<td width="8%" ><p><span >總明</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span ><b>謂如是一部經義。我昔親從佛聞。</b><sub><span ><span >4</span></span></sub></span></p>
+
+			<p><span >故佛地論云。</span></p>
+
+			<p><span >　『謂傳佛教者言。如是之事。我昔曾聞。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >別釋其相</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span >　　　如是總言。依四義轉。</span></p>
+
+			<p><span >　　　　　　　　一依譬喻。<sub><span ><span >5</span></span></sub></span></p>
+
+			<p><span >　　　　　　　　二依教誨。<sub><span ><span >6</span></span></sub></span></p>
+
+			<p><span >　　　　　　　　三依問答。<sub><span lang="en-US"><span ><span >7</span></span></span></sub></span></p>
+
+			<p><span ><b>　　　　　　　　四依許可』</b><sub><span ><span >8</span></span></sub></span></p>
+
+			<p><span >　具如彼論。</span></p>
+
+			<p><span ><b>餘更有釋。意不殊前。</b><sub><span ><span >9</span></span></sub></span></p>
+
+			<p><span >此上總合信聞。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="15%" ><p><span >離釋信聞</span></p>
+
+		</td>
+
+		<td colspan="2" width="74%" ><p><font color="#ff0000"><span >釋如是</span></font></p>
+
+			<p><font color="#ff0000"><span >釋我聞</span></font></p>
+
+		</td>
+
+	</tr>
+
+	<tr>
+
+		<td colspan="4" width="100%" height="1" valign="top" ><p><font color="#ff0000"><span >顯實</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="29*"/>
+
+	<col width="21*"/>
+
+	<col width="21*"/>
+
+	<col width="186*"/>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="11%" height="293" ><p><span >釋如是</span></p>
+
+		</td>
+
+		<td rowspan="2" width="8%" ><p><span >初敘</span></p>
+
+			<p><span >昔解</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總明</span></p>
+
+		</td>
+
+		<td width="73%" ><p><span ><b>若離釋者。</b><sub><span ><span >10</span></span></sub></span></p>
+
+			<p><span >先釋如是。信成就也。</span></p>
+
+			<p><span >智論云。『佛法大海。信為能入。智為能度』</span></p>
+
+			<p><span >　　　　『信者言。是事如是』</span></p>
+
+			<p><span >　　　　『不信者言。是事不如是』</span></p>
+
+			<p><span ><b>故肇公云。『如是者。即信順之辭也。</b><sub><span ><span >11</span></span></sub></span></p>
+
+			<p><span >　　　　　　信。則所言之理順。</span></p>
+
+			<p><span >　　　　　　順。則師資之道成。</span></p>
+
+			<p><span >　　　　　　經無豐約。非信不傳。故稱如是』</span></p>
+
+			<p><span ><b>有云。『聖人說法。但為顯如。</b><sub>12</sub></span></p>
+
+			<p><span ><b>　　　　</b><b>唯如為是。故稱如是』</b></span></p>
+
+			<p><span >　　　　此唯約。所詮之理。</span></p>
+
+			<p><span >次。真諦三藏云。『真不違俗。名之為如。</span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　　　　　　　　</b></span><b>俗順於真。稱之為是。</b></span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　　　　　　　　</b></span><b>真俗無二。故稱如是』</b></span></p>
+
+			<p><span ><b>　　　　　　　　　</b><b>此約。所詮理事。</b></span></p>
+
+			<p><span ><b>若云。『如斯之言。是佛所說』則唯約能詮。</b><sub>13</sub></span></p>
+
+			<p><span ><b>有云。『如者。當理之言。</b><sub>14</sub></span></p>
+
+			<p><span ><b>　　　　</b><b>言理相順。謂之如也。</b></span></p>
+
+			<p><span ><b>　　　　</b>是者。無非之稱』</span></p>
+
+			<p><span ><b>　　　　</b><b>此明。說事如事。說理如理。</b><sub>15</sub></span></p>
+
+			<p><span ><b>　　　　</b>明能詮之教。稱於事理也。</span></p>
+
+			<p><span ><b>融公云。『如是者。感應之端也。</b><sub>16</sub></span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　　　　</b></span><b>如以順機受名。是以無非為稱。</b></span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　　　　</b></span><b>眾生以無非為感。</b></span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　　　　</b></span><b>如來以順機為應。</b></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >解妨</span></p>
+
+		</td>
+
+		<td width="73%" ><p><span >　　　　　經以言教出於感應。故云如是』<sub>17</sub></span></p>
+
+			<p><span >　　　　　此兼對機。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="3" width="89%" ><p><font color="#ff0000"><span >申今去取</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="23*"/>
+
+	<col width="21*"/>
+
+	<col width="21*"/>
+
+	<col width="170*"/>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="8%" ><p><span >申今</span></p>
+
+			<p><span >去取</span></p>
+
+			
+
+		</td>
+
+		<td width="9%" ><p><span >總許</span></p>
+
+		</td>
+
+		<td colspan="3" width="83%" ><p><span ><b>上來諸釋。各是一途。更有諸釋。言異意同。</b><sub>18</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="9%" ><p><span >正申</span></p>
+
+			<p><span >去取</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總取</span></p>
+
+			<p><span >三義</span></p>
+
+		</td>
+
+		<td colspan="2" width="75%" ><p><span ><b>若依生物之信。應如智論及佛地合釋。</b><sub>19</sub></span></p>
+
+			<p><span >若取敵對阿優。應如真諦所釋。今當廣之。</span></p>
+
+			<p><span >　　外謂。阿之言無。優之言有。</span></p>
+
+			<p><span >　　　　　萬法雖眾。不出有無。</span></p>
+
+			<p><span >　　此即斷常之計。</span></p>
+
+			<p><span >　　今云。如即真空。是即妙有。</span></p>
+
+			<p><span >　　　　　既無俗外之真。故空而非斷。</span></p>
+
+			<p><span >　　　　　　無真外之俗。故有而非常。</span></p>
+
+			<p><span >　　即對破邪宗。以彰中道。一代時教不出於斯。</span></p>
+
+			<p><span >　　　　　　　　故云如是。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >以宗</span></p>
+
+			<p><span >揀定</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >圓宗</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span ><b>若華嚴宗。以無障礙法界。曰如。</b><sub><span ><span >20</span></span></sub></span></p>
+
+			<p><span >　　　　　唯此無非。為是。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >五教</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span >應隨教門深淺。以顯如是不同。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="28*"/>
+
+	<col width="20*"/>
+
+	<col width="40*"/>
+
+	<col width="32*"/>
+
+	<col width="22*"/>
+
+	<col width="114*"/>
+
+	<tr valign="top">
+
+		<td rowspan="6" width="11%" ><p><span >釋我聞</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總明</span></p>
+
+			<p><span >立意</span></p>
+
+		</td>
+
+		<td colspan="4" width="81%" ><p><span ><b>二我聞者。聞成就也。</b><sub><span ><span >21</span></span></sub></span></p>
+
+			<p><span >　　　　　將欲傳之於未聞。若有言而不傳。便是徒設。</span></p>
+
+			<p><span >　　　　　不在能說。貴在能傳故。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >略釋</span></p>
+
+		</td>
+
+		<td colspan="4" width="81%" ><p><span >次明我聞。我即阿難。聞謂親自聽聞。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="8%" ><p><span >解妨</span></p>
+
+			<p><span >重釋</span></p>
+
+		</td>
+
+		<td rowspan="3" width="15%" ><p><span >徵釋我聞</span></p>
+
+		</td>
+
+		<td width="13%" ><p><span >徵釋我</span></p>
+
+		</td>
+
+		<td colspan="2" width="53%" ><p><span >云何稱我。即諸蘊假者。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="13%" ><p><span >徵釋聞</span></p>
+
+		</td>
+
+		<td width="9%" ><p><span >徵</span></p>
+
+		</td>
+
+		<td width="45%" ><p><span >此用何聞。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >別釋</span></p>
+
+		</td>
+
+		<td width="45%" ><p><font color="#ff0000"><span >法相</span></font></p>
+
+			<p><font color="#ff0000"><span >無相</span></font></p>
+
+			<p><font color="#ff0000"><span >法性</span></font></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="4" width="81%" ><p><font color="#ff0000"><span >釋所不聞</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="23*"/>
+
+	<col width="23*"/>
+
+	<col width="20*"/>
+
+	<col width="21*"/>
+
+	<col width="169*"/>
+
+	<tr valign="top">
+
+		<td rowspan="5" width="9%" ><p><span >法相</span></p>
+
+		</td>
+
+		<td width="9%" ><p><span >正釋</span></p>
+
+		</td>
+
+		<td colspan="3" width="82%" ><p><span >若依大小乘法相。各有三說。一耳聞非識。</span></p>
+
+			<p><span >　　　　　　　　　　　　　二識聞非耳。</span></p>
+
+			<p><span >　　　　　　　　　　　　　三緣合方聞。</span></p>
+
+			<p><span ><b>　　　　　　　　然或具四緣八緣等。</b><sub>22</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >解妨</span></p>
+
+		</td>
+
+		<td colspan="3" width="82%" ><p><span ><b>雖因耳處。廢別從總。故稱我聞。</b><sub>23</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="9%" ><p><span >解妨</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >牒問</span></p>
+
+		</td>
+
+		<td colspan="2" width="74%" ><p><span >法雖無我。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >通釋</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >顯正</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span >言語便故。隨順世間。故稱我聞。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >揀非</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span >非邪慢心。而有所說。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="22*"/>
+
+	<col width="234*"/>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >無相</span></p>
+
+		</td>
+
+		<td width="91%" ><p><span ><b>若依無相。我既無我。聞亦無聞。</b><sub>24</sub></span></p>
+
+			<p><span ><b>　　　　　</b>從緣空故。而不壞假名。即不聞聞耳。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="22*"/>
+
+	<col width="234*"/>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >法性</span></p>
+
+		</td>
+
+		<td width="91%" ><p><span ><b>若約法性。此經旨趣。</b><sub>25</sub></span></p>
+
+			<p><span >傳法菩薩。以我無我不二之真我。</span></p>
+
+			<p><span ><b>　</b><b>　　　　　</b><b>根境非一異之妙耳。</b><sub>26</sub></span></p>
+
+			<p><span >　　　　　聞無礙法界之法門也。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="23*"/>
+
+	<col width="233*"/>
+
+	<tr valign="top">
+
+		<td width="9%" height="5" ><p><span >釋所</span></p>
+
+			<p><span >不聞</span></p>
+
+		</td>
+
+		<td width="91%" ><p><span ><b>然阿難所不聞經。或云。展轉傳聞。</b><sub>27</sub></span></p>
+
+			<p><span ><b>　　　　　　　　</b><b>或云。如來重說。</b><sub>28</sub></span></p>
+
+			<p><span ><b>　　　　　　　　</b><b>或云。得深三昧。自然能通。</b><sub>29</sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="22*"/>
+
+	<col width="22*"/>
+
+	<col width="211*"/>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="9%" height="2" ><p><span >顯實</span></p>
+
+		</td>
+
+		<td width="9%" ><p><span >結前</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span ><b>上皆就迹而說。</b><sub><span ><span >30</span></span></sub></span></p>
+
+			<p><span >實是大權菩薩影響弘傳。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >正顯</span></p>
+
+			<p><span >實義</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span >如不思議境界經。斯為良證。</span></p>
+
+			<p><span ><b>但隨機教別。故見聞不同。</b><sub><span ><span >31</span></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" height="2" valign="top" ><p><span >上來。總顯己聞竟。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+
+
+
