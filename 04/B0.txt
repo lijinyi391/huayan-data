@@ -1,0 +1,636 @@
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="19*"/>
+
+	<col width="35*"/>
+
+	<col width="202*"/>
+
+
+
+	<tr valign="top">
+
+
+
+		<td rowspan="2" width="8%" height="1" ><p><span >來意</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="14%" ><p><span >總明分來</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="79%" ><p><span >世界成就品第四。</span></p>
+
+
+
+			<p><span ><span >初來意者</span><span >。</span>前說緣既具<b>。</b>此下正陳所說<b>。</b><sub><span ><b><span >1</span></b></span></sub></span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="14%" ><p><span >別明品來</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="79%" ><p><span >總明果相<b>。</b>別答法界安立海問<b>。</b>故此品來。</span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+
+
+	<col width="19*"/>
+
+
+
+	<col width="27*"/>
+
+
+
+	<col width="19*"/>
+
+
+
+	<col width="190*"/>
+
+
+
+	<tr valign="top">
+
+
+
+		<td rowspan="5" width="8%" ><p><span >釋名</span></p>
+
+
+
+		</td>
+
+
+
+		<td rowspan="2" width="11%" ><p><span >釋世界</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="8%" ><p><span >以破</span></p>
+
+
+
+			<p><span >壞釋</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="74%" ><p><span >二<span >釋名者</span><span ><b>。</b></span><sub><span ><b>2</b></span></sub></span></p>
+
+
+
+			<p><span >　世謂三世<b>。</b>墮去來今故<b>。</b></span></p>
+
+
+
+			<p><span >　界謂方分<b>。</b>有彼此故。</span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="8%" ><p><span >以隱</span></p>
+
+
+
+			<p><span >覆釋</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="74%" ><p><span >又世謂隱覆<b>。</b>界亦分齊。</span></p>
+
+
+
+			<p><span >謂諸有為。可破壞世<b>。</b>即隱覆無為不可壞法<b>。</b></span></p>
+
+
+
+			<p><span >從真性起<b>。</b>同無為法<b>。</b>即隱覆有為可破壞世。</span></p>
+
+
+
+			<p><span >各不相雜<b>。</b>是其分齊。</span></p>
+
+
+
+			<p><span >是故。感娑婆者<b>。</b>對華藏而見娑婆<b>。</b></span></p>
+
+
+
+			<p><span >　　　感華藏者<b>。</b>對娑婆而見華藏。</span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="11%" ><p><span >釋成就</span></p>
+
+
+
+		</td>
+
+
+
+		<td colspan="2" width="82%" ><p><span ><span >成就者</span><b>。</b>即能成之緣<b>。</b>謂十緣等<b>。</b><sub><span ><b>3</b></span></sub></span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="11%" ><p><span >會六釋</span></p>
+
+
+
+		</td>
+
+
+
+		<td colspan="2" width="82%" ><p><span ><span >能所合目</span>。若以世界之成就<b>。</b>即依主釋也。<sub><span ><b>4</b></span></sub></span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="11%" ><p><span >會梵本</span></p>
+
+
+
+		</td>
+
+
+
+		<td colspan="2" width="82%" ><p><span ><span >準梵本</span>中云。世界海成就。<sub><span ><b>5</b></span></sub></span></p>
+
+
+
+			<p><span >下文辨海<b>。</b>譯人略也。</span></p>
+
+
+
+			<p><span >意云<b>。</b>佛果依正<b>。</b>聞修方起<b>。</b></span></p>
+
+
+
+			<p><span >　　　眾生業報<b>。</b>本自有之。故但標世界耳。</span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+
+
+	<col width="19*"/>
+
+
+
+	<col width="21*"/>
+
+
+
+	<col width="21*"/>
+
+
+
+	<col width="194*"/>
+
+
+
+	<tr valign="top">
+
+
+
+		<td rowspan="7" width="8%" ><p><span >宗趣</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="8%" ><p><span >明宗</span></p>
+
+
+
+		</td>
+
+
+
+		<td colspan="2" width="84%" ><p><span >三<b>。</b>宗趣者<b>。</b><sub><span ><b>6</b></span></sub></span></p>
+
+
+
+			<p><span >　　標列無邊勝德<b>。</b>廣釋所知世界海為宗。</span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td rowspan="6" width="8%" ><p><span >辨趣</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="8%" ><p><span >總標</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="76%" ><p><span >然其意趣乃有多種<b>。</b></span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="8%" ><p><span >別顯</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="76%" ><p><span >一令諸菩薩發大信解<b>。</b>悟入為趣<b>。</b></span></p>
+
+
+
+			<p><span >　謂<b>。</b>令知佛及菩薩。</span></p>
+
+
+
+			<p><span >　　　大悲行海廣覆無邊<b>。</b>盡眾生界倣而行故<b>。</b></span></p>
+
+
+
+			<p><span >　　　世界無邊<b>。</b>悉嚴淨故<b>。</b></span></p>
+
+
+
+			<p><span >　　　眾生無邊<b>。</b>悉化度故<b>。</b></span></p>
+
+
+
+			<p><span >　　　剎由心異<b>。</b>當淨自心及他心故<b>。</b></span></p>
+
+
+
+			<p><span >　　　世界重重無盡無盡<b>。</b>以大行願悉充滿故<b>。</b></span></p>
+
+
+
+			<p><span >　　　佛界生界。非一非異<b>。</b></span></p>
+
+
+
+			<p><span >　　　　　　　　能正了知<b>。</b>成大智故<b>。</b></span></p>
+
+
+
+			<p><span >　　　　　　　　未能了者<b>。</b>熏成種故。</span></p>
+
+
+
+			<p><span >　皆意趣也。</span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="8%" ><p><span >結成</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="76%" ><p><span >亦為顯此深意<b>。</b>故此品來。</span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="8%" ><p><span >引證</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="76%" ><p><span >故下頌云。『離諸諂誑心清淨。常樂慈悲性歡喜。</span></p>
+
+
+
+			<p><span >　　　　　　志欲廣大深信人。彼聞此法生欣悅』</span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="8%" ><p><span >反立</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="76%" ><p><span >若不聞。此無邊無盡無二之境<b>。</b><b>滯於權小</b><b>。</b></span></p>
+
+
+
+			<p><span >　　　　普賢行願何由可成<b>。</b></span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="8%" ><p><span >總結</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="76%" ><p><span >故普賢自說。為令眾生等文<b>。</b></span></p>
+
+
+
+			<p><span >皆是此品之意趣也。</span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+
+
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+
+
+	<col width="21*"/>
+
+
+
+	<col width="235*"/>
+
+
+
+	<tr valign="top">
+
+
+
+		<td width="8%" ><p><span >釋文</span></p>
+
+
+
+		</td>
+
+
+
+		<td width="92%" ><p><span >四<b>。</b>釋文者<b>。</b></span></p>
+
+
+
+			<p><span >　　三品正陳法海。於中分二<b>。</b>初二品明果<b>。</b></span></p>
+
+
+
+			<p><span >　　　　　　　　　　　　　　後一品辨因。</span></p>
+
+
+
+			<p><span >　　然有二意<b>。</b></span></p>
+
+
+
+			<p><span ><b>　　　　</b>一。約兼明。則前二品。通答前三十句果問<b>。</b></span></p>
+
+
+
+			<p><span ><b>　　　　　　　　　　　</b>後一品。答前十句因問。</span></p>
+
+
+
+			<p><span ><b>　　　　　　　　　　　</b>說因<b>。</b>為欲成果<b>。</b>從多而說<b>。</b>分名舉果。</span></p>
+
+
+
+			<p><span ><b>　　　　</b>二。將前二品望前品末三問<b>。</b>通答依正<b>。</b></span></p>
+
+
+
+			<p><span ><b>　　　　　　</b>若望下廣文<b>。</b>正明於依<b>。</b>旁顯於正。</span></p>
+
+
+
+			<p><span >　　　　　　　　　　　　留其正報<b>。</b>後分廣故。</span></p>
+
+
+
+			<p><span ><b>　　　　　　　　　　　　</b>於中<b>。</b>初品<b>。</b>通辨諸佛及諸眾生<b>。</b></span></p>
+
+
+
+			<p><span ><b>　　　　　　　　　　　　　　　　　　</b>所有剎海。</span></p>
+
+
+
+			<p><span >　　　　　　　　　　　　　　　後品<b>。</b>別明本師之所嚴淨。</span></p>
+
+
+
+			<p><span ><span >　　　　　　</span><span >又此品</span><span ><b>。</b></span><span >明成剎之緣</span><b>。</b><sub><span ><b>7</b></span></sub></span></p>
+
+
+
+			<p><span >　　　　　　　後品。別辨果相。</span></p>
+
+
+
+			<p><span >　　　　　　　故此品。答安立之問。</span></p>
+
+
+
+			<p><span >　　　　　　　　　　　其中雖明形等<b>。</b>亦是緣故。</span></p>
+
+
+
+		</td>
+
+
+
+	</tr>
+</table>
+

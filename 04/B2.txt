@@ -1,0 +1,2037 @@
+
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" height="58" valign="top" ><p><span >第二。廣陳本義分中分二。<sub><b>p13</b></sub></span></p>
+
+			<p><span >　　　初。結集生起。</span></p>
+
+			<p><span >　　　二。諸佛子下。普賢顯說。</span></p>
+
+			<p><span >　　　　　於三十句果問中。廣釋世界安立海問。餘並攝之。</span></p>
+
+			<p><span >　　　　　文分為二。初標舉章門。</span></p>
+
+			<p><span >　　　　　　　　　　後依章別釋。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="23*"/>
+
+	<col width="23*"/>
+
+	<col width="20*"/>
+
+	<col width="169*"/>
+
+	<tr valign="top">
+
+		<td rowspan="9" width="8%" height="58" ><p><span >標舉</span></p>
+
+			<p><span >章門</span></p>
+
+		</td>
+
+		<td colspan="4" width="92%" ><p><span >今初分三。一。立數顯同。</span></p>
+
+			<p><span >　　　　　二。徵數列異。</span></p>
+
+			<p><span >　　　　　三。結略顯廣。</span></p>
+
+			<p><span >　　　　　今初。先告佛子者。使時情注其耳目也。</span></p>
+
+			<p><span >　　　　　　　　世界廣深。目之為海。</span></p>
+
+			<p><span >　　　　　　　　謂積剎成種。積種成海。</span></p>
+
+			<p><span >　　　　　　　　　海無別體。世界都名。</span></p>
+
+			<p><span >　　　　　　　　然事類廣多。略舉其十。以表無盡。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　三世同說。彰其要勝。</span></p>
+
+			<p><span >　　　　　　　　又顯說決定。無改易也。</span></p>
+
+			<p><span >　　　　　二。徵列中。一。明攬緣成立。</span></p>
+
+			<p><span >　　　　　　　　　　　二。成已依住。</span></p>
+
+			<p><span >　　　　　　　　　　　三。外狀區分。</span></p>
+
+			<p><span >　　　　　　　　　　　四。內體差別。</span></p>
+
+			<p><span >　　　　　　　　　　　五。寶等莊校。</span></p>
+
+			<p><span >　　　　　　　　　　　六。垢穢不生。</span></p>
+
+			<p><span >　　　　　　　　　　　七。佛出差殊。</span></p>
+
+			<p><span >　　　　　　　　　　　八。劫住修短。</span></p>
+
+			<p><span >　　　　　　　　　　　九。隨業改變。</span></p>
+
+			<p><span >　　　　　　　　　　　十。包容必均。</span></p>
+
+			<p><span >　　　　　　　　　　　此十亦攝十八圓滿。後品當會。</span></p>
+
+			<p><span >　　　　　三。諸佛子下。結略顯廣。</span></p>
+
+			<p><span >　　　　　　　言世界海塵者。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >總歎</span></p>
+
+		</td>
+
+		<td colspan="3" width="83%" ><p><span >智猶難測。言豈具陳。非證法雲。安受茲說。<sub><b>1</b></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="6" width="9%" ><p><span >料揀</span></p>
+
+		</td>
+
+		<td rowspan="4" width="9%" ><p><span >以十</span></p>
+
+			<p><span >對剎</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >正對</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span >然上十事。於一一剎。多少不定。</span></p>
+
+			<p><span >具緣一種。或一或二。或三或多。</span></p>
+
+			<p><span >　　　　　或成四句。</span></p>
+
+			<p><span >　　　　　謂。一成一。一成一切等。</span></p>
+
+			<p><span >清淨一種。或一或多。或亦無之。</span></p>
+
+			<p><span >　　　　　以有純穢剎故。</span></p>
+
+			<p><span >其次七事。各各唯一。</span></p>
+
+			<p><span >謂依空住者。非依光等故。餘準思之。</span></p>
+
+			<p><span >其無差別。一切皆具。以約體性平等。</span></p>
+
+			<p><span >　　　　　佛力融攝。故說無差。</span></p>
+
+			<p><span >　　　　　所以染淨皆具也。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >敘昔</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span >有云。『一切世界相望互同名無差』者。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >辨違</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span >則違下經文。</span></p>
+
+			<p><span >經云。『一一世界海。</span></p>
+
+			<p><span >　　　　有世界海微塵數無差別』故。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >結過</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span >若依相望互同。則無有差別之事。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >以十</span></p>
+
+			<p><span >對種</span></p>
+
+		</td>
+
+		<td colspan="2" width="74%" ><p><span >若將此十望剎種者。</span></p>
+
+			<p><span >具緣一種。多少不定。不得云一</span></p>
+
+			<p><span >　　　　　以其種中含有多類剎故。</span></p>
+
+			<p><span >清淨一事。不得定言有無。</span></p>
+
+			<p><span >　　　　　以其種中必含淨穢故。</span></p>
+
+			<p><span >其無差別多少亦均。</span></p>
+
+			<p><span >佛出。劫住。隨業轉變。不得云一。</span></p>
+
+			<p><span >依形體嚴。不得云多。以其剎種別有體等故。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >以十</span></p>
+
+			<p><span >對海</span></p>
+
+		</td>
+
+		<td colspan="2" width="74%" ><p><span >若以此十。獨望剎海。</span></p>
+
+			<p><span >形體依住。莊嚴等四。許其唯一。餘必兼多。</span></p>
+
+			<p><span >故經云。『一一世界海有種種形故』</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="4" width="92%" ><p><font color="#ff0000"><span ><b>釋文</b></span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="23*"/>
+
+	<col width="211*"/>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="8%" height="3" ><p><span >釋文</span></p>
+
+		</td>
+
+		<td width="9%" ><p><span >正釋</span></p>
+
+			<p><span >經意</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span >今言有世界海塵數者。約融攝無盡之說也。<sub><b>2</b></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >牒昔</span></p>
+
+			<p><span >總非</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span >有云。<sub><b>3</b></sub></span></p>
+
+			<p><span >　『約一一剎海中所有諸剎。各各一因』等。</span></p>
+
+			<p><span >　故有『剎海塵數』者。</span></p>
+
+			<p><span >孟浪之甚。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >彰非</span></p>
+
+			<p><span >所以</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span >何者。<sub><b>4</b></sub></span></p>
+
+			<p><span >　且如剎海中。剎雖多。豈如剎海盡抹為塵之多。</span></p>
+
+			<p><span >　若欲相同。即一塵一緣。方得相似。</span></p>
+
+			<p><span >何得。以一剎一緣充一剎多塵之數。</span></p>
+
+			<p><span >　　　況積具緣等十。有剎海之塵。</span></p>
+
+			<p><span >　　　其一具緣。自有剎海塵數。</span></p>
+
+			<p><span >是則。通有剎海微塵數箇剎海微塵數矣。</span></p>
+
+			<p><span >　　　一剎一緣。一依一體。安得充耶。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >逆遮</span></p>
+
+			<p><span >昔救</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span >亦不得言通一切世界海說。<sub><b>5</b></sub></span></p>
+
+			<p><span >以下依住云。『一一世界海有世界海塵數所依住』故。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >二依</span></p>
+
+			<p><span >章別</span></p>
+
+			<p><span >釋</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >第二。依章別釋者。十事不同。則為十段。</span></p>
+
+			<p><span >　　　　　　　　　一一皆有長行與偈。</span></p>
+
+			<p><span >　　　　　　　　　長行中各三。謂標。釋。結。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="92%" ><p><font color="#ff0000"><span ><b>初
+
+			 起具因緣　二  所依住</b></span></font></p>
+
+			<p><font color="#ff0000"><span ><b>三
+
+			 形狀　　　四  體性</b></span></font></p>
+
+			<p><font color="#ff0000"><span ><b>五
+
+			 莊嚴　　　六  清淨</b></span></font></p>
+
+			<p><font color="#ff0000"><span ><b>七
+
+			 佛出興　　八  住劫不同</b></span></font></p>
+
+			<p><font color="#ff0000"><span ><b>九
+
+			 住劫轉變　十  無差別</b></span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="22*"/>
+
+	<col width="36*"/>
+
+	<col width="198*"/>
+
+	<tr>
+
+		<td colspan="3" width="100%" height="1" valign="top" ><p><span >今初。起具因緣。標中。略舉十種。通成三世一切佛剎。<sub><b>p14</b></sub></span></p>
+
+			<p><span >　　　　　　　　二。何者下。釋。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="8%" height="2" ><p><span >辨類</span></p>
+
+		</td>
+
+		<td width="14%" ><p><span >總說三土</span></p>
+
+		</td>
+
+		<td width="77%" ><p><span >然佛土之義。雖有多種。不出其三。<sub><b>6</b></sub></span></p>
+
+			<p><span >　　　　　　一法性土。二受用土。三變化土。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p><span >開三為四</span></p>
+
+		</td>
+
+		<td width="77%" ><p><span >若開受用。有自有他。則成四土。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p><span >合四成二</span></p>
+
+		</td>
+
+		<td width="77%" ><p><span >統唯二種。謂淨及穢或性及相。<sub><b>7</b></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p><span >融二為一</span></p>
+
+		</td>
+
+		<td width="77%" ><p><span >融而為一。有異餘宗。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" height="2" ><p><span >融攝</span></p>
+
+		</td>
+
+		<td colspan="2" width="92%" ><p><span >又此淨土。一質不成。淨穢虧盈。<sub><b>8</b></sub></span></p>
+
+			<p><span >　　　　　異質不成。一理齊平。</span></p>
+
+			<p><span >　　　　　有質不成。搜源則冥。</span></p>
+
+			<p><span >　　　　　無質不成。緣起萬形。</span></p>
+
+			<p><span >　　　　　故形奪圓融。無有障礙。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="8%" height="1" ><p><span >釋文</span></p>
+
+		</td>
+
+		<td width="14%" ><p><span >攝前生起</span></p>
+
+		</td>
+
+		<td width="77%" ><p><span >土既不等。因緣亦殊。<sub><b>9</b></sub></span></p>
+
+			<p><span >今文十中。初三通顯。次四別明。</span></p>
+
+			<p><span >　　　　　後三則融攝轉變。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p><span >正釋本文</span></p>
+
+		</td>
+
+		<td width="77%" ><p><span >初三通顯</span></p>
+
+			<p><span >次四別明</span></p>
+
+			<p><span >後三融攝</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="2" width="92%" ><p><font color="#ff0000"><span ><b>料揀解妨</b></span></font></p>
+
+			<p><font color="#ff0000"><span ><b>次第鉤鎖</b></span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="22*"/>
+
+	<col width="23*"/>
+
+	<col width="21*"/>
+
+	<col width="27*"/>
+
+	<col width="10*"/>
+
+	<col width="154*"/>
+
+	<tr valign="top">
+
+		<td rowspan="10" width="8%" height="1" ><p><span >初三</span></p>
+
+			<p><span >通顯</span></p>
+
+		</td>
+
+		<td rowspan="3" width="9%" ><p><span >明神</span></p>
+
+			<p><span >力句</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >正釋</span></p>
+
+		</td>
+
+		<td colspan="3" width="74%" ><p><span >言初三者。<sub><b>10</b></sub></span></p>
+
+			<p><span >一。如來神力者。</span></p>
+
+			<p><span >　　謂一切淨穢等土。皆是如來通慧力成。</span></p>
+
+			<p><span >　　　為物而取。擬將普應。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >解妨</span></p>
+
+		</td>
+
+		<td width="10%" ><p><span >皆名佛</span></p>
+
+			<p><span >土妨</span></p>
+
+		</td>
+
+		<td colspan="2" width="64%" ><p><span >佛應統之。皆稱佛土。<sub><b>11</b></sub></span></p>
+
+			<p><span >故蓮華藏海。佛所嚴淨。而內含淨穢。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="10%" ><p><span >別通淨</span></p>
+
+			<p><span >穢妨</span></p>
+
+		</td>
+
+		<td colspan="2" width="64%" ><p><span >然就佛言之。故無國而不淨也。</span></p>
+
+			<p><span >既即穢而淨。故不思議。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="9%" ><p><span >明第</span></p>
+
+			<p><span >二句</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >正釋</span></p>
+
+		</td>
+
+		<td colspan="3" width="74%" ><p><span >二。法如是者。梵云達磨多。</span></p>
+
+			<p><span >　　　　　　　此云法爾。或曰法性。</span></p>
+
+			<p><span >　　若是法性。即以本識如來藏身為所依持。<sub><b>12</b></sub></span></p>
+
+			<p><span >　　　　　　　恆頓變起外諸器界。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >解妨</span></p>
+
+		</td>
+
+		<td colspan="3" width="74%" ><p><span >　　若云法爾者。</span></p>
+
+			<p><span >　　謂有問言。何以諸佛眾生起於剎土。</span></p>
+
+			<p><span >　　答云。法應如是。不可致詰。</span></p>
+
+			<p><span >　　若會此二。謂法應如是。藏識變起。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="5" width="9%" ><p><span >明第</span></p>
+
+			<p><span >三句</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總釋</span></p>
+
+		</td>
+
+		<td colspan="3" width="74%" ><p><span >三。眾生業力者。</span></p>
+
+			<p><span >　　業有善惡。國有淨穢。<sub><b>13</b></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >引證</span></p>
+
+		</td>
+
+		<td colspan="3" width="74%" ><p><span >　　故淨名以萬行為因。</span></p>
+
+			<p><span >　　又云。『眾生之類是菩薩佛土』</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="8%" ><p><span >雙釋</span></p>
+
+		</td>
+
+		<td colspan="2" width="14%" ><p><span >隨業成異</span></p>
+
+		</td>
+
+		<td width="60%" ><p><span >謂法性雖一。隨業成異。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr>
+
+		<td colspan="2" width="14%" ><p><span >佛隨異類</span></p>
+
+		</td>
+
+		<td width="60%" valign="top" ><p><span >　佛隨異類。取土攝生。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="2" width="14%" ><p><span >別引他經</span></p>
+
+		</td>
+
+		<td width="60%" ><p><span >涅槃微善。<sub><b>14</b></sub></span></p>
+
+			<p><span >觀經三心等。<sub><b>15</b></sub></span></p>
+
+			<p><span >其類非一。</span></p>
+
+			<p><span >上三。初因。二緣。三因。<sub><b>16</b></sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="590" cellpadding="0" cellspacing="0">
+
+	<col width="49"/>
+
+	<col width="539"/>
+
+	<tr valign="top">
+
+		<td width="49" height="1" ><p><span >次四</span></p>
+
+			<p><span >別明</span></p>
+
+		</td>
+
+		<td width="539" ><p><span >次四別明者。有因有緣。<sub><b>17</b></sub></span></p>
+
+			<p><span >初一。自受用土因，大圓鏡智之所成故。</span></p>
+
+			<p><span ><span style="font-variant: normal"><span style="letter-spacing: normal"><span ><span >二</span></span></span></span>。變化土因。謂眾生。菩薩共構一緣<sub>。18</sub></span></p>
+
+			<p><span >　　　　　　　各隨行業來生其國。凡聖同居。</span></p>
+
+			<p><span >三四。二種。他受用土因。<sub><b>19</b></sub></span></p>
+
+			<p><span >　　　然初。即初地以上。如十大願中修淨土願是也。</span></p>
+
+			<p><span >　　　後。即八地已上。功用不退行之所成。</span></p>
+
+			<p><span >　　　　　　　　　　　故八地中有淨土分。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr valign="top">
+
+		<td width="8%" height="1" ><p><span >後三</span></p>
+
+			<p><span >融攝</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >後三。融攝者。通於因緣。</span></p>
+
+			<p><span >初一。即八地已上。</span></p>
+
+			<p><span >　　　攪大海為酥酪。變大地為黃金。</span></p>
+
+			<p><span >　　　以染為淨。以淨為染。自在攝生。</span></p>
+
+			<p><span >　　　故十自在中有剎自在。</span></p>
+
+			<p><span >　　　窮其因者。清淨勝解。</span></p>
+
+			<p><span >　　　勝解印持。隨心變故。<sub><b>20</b></sub></span></p>
+
+			<p><span >次一。謂成正覺時。其身充滿十方世界微塵剎土。</span></p>
+
+			<p><span >　　　念劫圓融。一時成立。</span></p>
+
+			<p><span >　　　由二種因。一。善根所流。語因中也。<sub><b>21</b></sub></span></p>
+
+			<p><span >　　　　　　　　二。成道勢力。明果用也。</span></p>
+
+			<p><span >　　　此一受用。變化相融也。</span></p>
+
+			<p><span >　　　即如經初。即摩竭陀地堅固等。</span></p>
+
+			<p><span >後一。無問成與不成。常能融攝。</span></p>
+
+			<p><span >　　　又前是妙覺。此是等覺。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >料揀</span></p>
+
+			<p><span >解妨</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >其法性土。通為諸土之體。<sub><b>22</b></sub></span></p>
+
+			<p><span >窮其因者。有正有助。</span></p>
+
+			<p><span >　　　　　謂法爾為其正因。以一切智及總以諸因而為緣因。</span></p>
+
+			<p><span >　　　　　故其後三。亦融前土。非有別體。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >次第</span></p>
+
+			<p><span >鉤鎖</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >又此十事。展轉生起。<sub><b>23</b></sub></span></p>
+
+			<p><span >　　　　　謂諸佛土總由佛力。何以由之。法如是故。</span></p>
+
+			<p><span >　　　　　　法爾云何而有異耶。業不同故。</span></p>
+
+			<p><span >　　　　　　眾生由業。佛復由何。成一切智之所變故。</span></p>
+
+			<p><span >　　　　　　生佛有異。何以凡聖同居。同構一緣故。</span></p>
+
+			<p><span >　　　　　　何以復有純菩薩國。菩薩願行力故。</span></p>
+
+			<p><span >　　　　　　既由行業。何可轉變。勝解自在故。</span></p>
+
+			<p><span >　　　　　　云何復得融攝重重。佛及普賢自在力故。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" valign="top" ><p><span >三。結略顯廣。如前已釋。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="22*"/>
+
+	<col width="20*"/>
+
+	<col width="193*"/>
+
+	<tr>
+
+		<td colspan="4" width="100%" height="498" valign="top" ><p><span >第二。偈頌。多以果顯因。文有九偈。束為八段。</span></p>
+
+			<p><span >　　　第一偈。頌佛神力。</span></p>
+
+			<p><span >　　　　　　　據此無邊剎海。皆遮那嚴淨。</span></p>
+
+			<p><span >　　　　　　　則下嚴華藏。猶是分明。理實而言。願周法界。</span></p>
+
+			<p><span >　　　次一。超頌眾生菩薩。同集善根。</span></p>
+
+			<p><span >　　　三。一頌。頌第四。成一切智自受用土因。<sub><b>p15</b></sub></span></p>
+
+			<p><span >　　　　　　　　前半因。後半果。</span></p>
+
+			<p><span >　　　　　　　　成唯識云。<sub><b>24</b></sub></span></p>
+
+			<p><span >　　　　　　　　『大圓鏡智相應淨識。</span></p>
+
+			<p><span >　　　　　　　　　由昔所修自利無漏純淨佛土因緣成熟。</span></p>
+
+			<p><span >　　　　　　　　　從初成佛。盡未來際。相續變為純淨佛土。</span></p>
+
+			<p><span >　　　　　　　　　周圓無際。眾寶莊嚴』</span></p>
+
+			<p><span >　　　　　　　　　配經。可見。</span></p>
+
+			<p><span >　　　四。一頌。頌第六嚴淨願力。及第七不退行願。</span></p>
+
+			<p><span >　　　　　　　　修諸行海無有邊者。論云。</span></p>
+
+			<p><span >　　　　　　　　　　『謂平等性智大慈悲力。<sub><b>25</b></sub></span></p>
+
+			<p><span >　　　　　　　　　　　　由昔所修利他無漏純淨佛土因緣成熟。</span></p>
+
+			<p><span >　　　　　　　　　　　　隨住十地菩薩所宜。變為淨土。</span></p>
+
+			<p><span >　　　　　　　　　　　　或小。或大。或劣。或勝。前後改變』</span></p>
+
+			<p><span >　　　　　　　　上經雖云。願力非無有行。為分功用有無。</span></p>
+
+			<p><span >　　　　　　　　　　　　　長行成其二句。皆他受用。故偈為一。</span></p>
+
+			<p><span >　　　　　　　　初句頌第六。次句頌第七。</span></p>
+
+			<p><span >　　　　　　　　以八地已上。念念入法流。心心趣佛境故。</span></p>
+
+			<p><span >　　　　　　　　後之半偈通其二文。</span></p>
+
+			<p><span >　　　五。一偈。卻頌第三眾生行業。加造業因。</span></p>
+
+			<p><span >　　　　　　　　　煩惱所擾。造於穢剎。</span></p>
+
+			<p><span >　　　　　　　　　欲樂非一。感土有殊。</span></p>
+
+			<p><span >　　　　　前與菩薩同修。必多善業。故此明於煩惱。</span></p>
+
+			<p><span >　　　六。一頌頌菩薩勝解。</span></p>
+
+			<p><span >　　　七。一頌。超頌普賢願力。以普賢有三。</span></p>
+
+			<p><span >　　　　　　　　一。位前普賢。但發普賢心即是。非今所用。</span></p>
+
+			<p><span >　　　　　　　　二。位中普賢。即等覺位故。此居佛前。</span></p>
+
+			<p><span >　　　　　　　　三。位後普賢。謂得果不捨因行。故長行居後。</span></p>
+
+			<p><span >　　　八。有二偈。卻頌如來自在。前偈頌果用。後偈頌善流。</span></p>
+
+			<p><span >　　　　　　　　　略不頌法爾。法爾即是法性。通故略之。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="8%" height="2" ><p><span >以義</span></p>
+
+			<p><span >料揀</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >牒經</span></p>
+
+			<p><span >略明</span></p>
+
+		</td>
+
+		<td colspan="2" width="83%" ><p><span >又第七偈。依中有依。<sub><b>26</b></sub></span></p>
+
+			<p><span >　第八偈。正中有依。</span></p>
+
+			<p><span >　第九偈。融於三世。</span></p>
+
+			<p><span >　故三共顯融攝無礙。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="8%" ><p><span >具德</span></p>
+
+			<p><span >圓滿</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總標</span></p>
+
+		</td>
+
+		<td width="75%" ><p><span >然其無礙通有十種。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >立意</span></p>
+
+		</td>
+
+		<td width="75%" ><p><span >諸教說土。或謂但是無常。或云心變。</span></p>
+
+			<p><span >　　　　　　　理事懸隔。多一不融。</span></p>
+
+			<p><span >故今經宗。要辨無礙。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="2" width="83%" ><p><font color="#ff0000"><span ><b>開章別釋</b></span></font></p>
+
+			<p><font color="#ff0000"><span ><b>結釋六相</b></span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >開章</span></p>
+
+			<p><span >別釋</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >一理事無礙。謂全同真性。而剎相宛然。</span></p>
+
+			<p><span >　　　　　　經云。『華藏世界海。法界無差別。</span></p>
+
+			<p><span >　　　　　　　　　　莊嚴悉清淨』故。</span></p>
+
+			<p><span >二。成壞無礙。謂成即壞。壞即成等。</span></p>
+
+			<p><span >三。廣狹無礙。不壞相。而普周故。</span></p>
+
+			<p><span >　　　　　　　經云。『體相如本無差別。</span></p>
+
+			<p><span >　　　　　　　　　　　無等無量悉周徧』等。</span></p>
+
+			<p><span >四。相入無礙。下文云。『以一剎種入一切。</span></p>
+
+			<p><span >　　　　　　　　　　　　一切入一亦無餘』</span></p>
+
+			<p><span >　　　　　　　及此文云。『身包一切』等。</span></p>
+
+			<p><span >　　　　　　　其文非一。亦是一多無礙。</span></p>
+
+			<p><span >五。相即無礙。文云。『無量世界即一界』故。</span></p>
+
+			<p><span >六。微細無礙。經云。『清淨珠王布若雲』</span></p>
+
+			<p><span >　　　　　　　　　　『炳然顯現諸佛影』等。</span></p>
+
+			<p><span >七。隱顯無礙。謂染淨異類。隱顯等殊。見不同故。</span></p>
+
+			<p><span >八。重現無礙。謂於塵中見一切剎。剎內塵中見剎亦然。</span></p>
+
+			<p><span >　　　　　　　重重無盡。如帝網故。</span></p>
+
+			<p><span >九。主伴無礙。凡一世界必有一切以為眷屬。</span></p>
+
+			<p><span >　　下經云。『毗盧遮那昔所行。種種剎海皆清淨』</span></p>
+
+			<p><span >　　　　　　　種種剎即眷屬也。</span></p>
+
+			<p><span >十。時處無礙。</span></p>
+
+			<p><span >　　謂。『或於一剎現三世劫。或於一念現無量剎』</span></p>
+
+			<p><span >　　　　如今第九偈文。</span></p>
+
+			<p><span >　　　　又下文云。『三世所有諸莊嚴。摩尼果中皆顯現』</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >結釋</span></p>
+
+			<p><span >六相</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >此十無礙。同時具足。自在難知。散在諸文。可以六相融之。<sub><b>27</b></sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="15*"/>
+
+	<col width="220*"/>
+
+	<tr>
+
+		<td colspan="3" width="100%" height="1" valign="top" ><p><span >第二段。所依住。通染淨也。<sub>p16</sub></span></p>
+
+			<p><span >長行釋中十事。文並可知。</span></p>
+
+			<p><span >　　　　　　　然依異者。由於心樂有差別故。</span></p>
+
+			<p><span >　　　　　　　謂。一。依莊嚴住者。樂飾好故。</span></p>
+
+			<p><span >　　　　　　　　　二。樂無礙故。</span></p>
+
+			<p><span >　　　　　　　　　三。樂即質光故。</span></p>
+
+			<p><span >　　　　　　　　　四。怖眾苦故。</span></p>
+
+			<p><span >　　　　　　　　　五。愛離質光故。光作寶色。非寶發光。</span></p>
+
+			<p><span >　　　　　　　　　六。奉聖教故。</span></p>
+
+			<p><span >　　　　　　　　　七。求神護故。</span></p>
+
+			<p><span >　　　　　　　　　八。求天護故。</span></p>
+
+			<p><span >　　　　　　　　　九。菩薩願力所任持故。</span></p>
+
+			<p><span >　　　　　　　　　十。普安眾生故。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" height="2" ><p><span >隨難</span></p>
+
+			<p><span >重釋</span></p>
+
+		</td>
+
+		<td width="6%" ><p><span >問</span></p>
+
+		</td>
+
+		<td width="86%" ><p><span >如何廣大世界。依有情等小類而住。<sub><b>28</b></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="6%" ><p><span >釋</span></p>
+
+		</td>
+
+		<td width="86%" ><p><span >此有二義。</span></p>
+
+			<p><span >一。外由內感。故說依身。</span></p>
+
+			<p><span >　　此復有二。一。宿因力。頌云。『業力之所持』故。</span></p>
+
+			<p><span >　　　　　　　二。現在轉變力。即世主菩薩神力。</span></p>
+
+			<p><span >　　　　　　　　　任持攝屬己故。</span></p>
+
+			<p><span >二。由無漏體事。大小無礙。得相依住故。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr>
+
+		<td colspan="3" width="100%" height="1" ><p><span >二。頌有二十二。文分兩別。</span></p>
+
+			<p><span >　　初一總顯。一切世界。依佛神力而住。</span></p>
+
+			<p><span >　　　　　　　故梵本云。『一切依佛神通現』</span></p>
+
+			<p><span >　　　　　長行不列者。若列。則餘九非佛神通。</span></p>
+
+			<p><span >　　　　　故偈以此文該於前十。皆佛神力。</span></p>
+
+			<p><span >　　後二十一偈。別頌前文。分之為九。<sub>p17</sub></span></p>
+
+			<p><span >　　　　　　　　初。一頌依莊嚴住。</span></p>
+
+			<p><span >　　　　　　　　　　舉能顯所。莊嚴之具。皆寶成故。</span></p>
+
+			<p><span >　　　　　　　　二。半偈頌依空。</span></p>
+
+			<p><span >　　　　　　　　三。半偈頌依寶光明。</span></p>
+
+			<p><span >　　　　　　　　四。一偈頌佛光。稟佛教光。成世界故。</span></p>
+
+			<p><span >　　　　　　　　五。一偈頌寶色光明住。以嚴及覆影顯依住。</span></p>
+
+			<p><span >　　　　　　　　六。二偈頌佛音聲。謂妙善所感音聲。有威神故。</span></p>
+
+			<p><span >　　　　　　　　七。一偈頌七八二住。兼顯說法。<sub>p18</sub></span></p>
+
+			<p><span >　　　　　　　　八。有六偈頌依菩薩身住。</span></p>
+
+			<p><span >　　　　　　　　　　若樹若水。皆菩薩身。菩薩現故。</span></p>
+
+			<p><span >　　　　　　　　　　長行但云菩薩。此中兼依佛身。</span></p>
+
+			<p><span >　　　　　　　　　　此中雖有願力。是上宿善所持。非普賢願。</span></p>
+
+			<p><span >　　　　　　　　九。餘八頌。皆頌普賢願所生住。於中三。<sub>p19</sub></span></p>
+
+			<p><span >　　　　　　　　　　初二偈。明廣大。國土周法界故。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　前偈。明淨識所生。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　　心外無體故如影像。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　後偈。難思業起。起不離空。</span></p>
+
+			<p><span >　　　　　　　　　　次四偈。明微細。國土調生自在。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　然佛力現此。亦普賢願收。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　故二段文。皆兼佛力。</span></p>
+
+			<p><span >　　　　　　　　　　末後二偈。彰剎體性。結歸有在。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　初偈。明剎依性有。有即非有。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　次半。成壞更起。猶若循環。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　後半。結歸普願。兼顯廣業。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" valign="top" ><p><span >第三。形相。亦通染淨。<sub>p20</sub></span></p>
+
+			<p><span >　　　長行。釋中。非圓方者。三維。八隅。皆非圓方。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　故云。『無量差別』</span></p>
+
+			<p><span >　　　　　　　　　山燄形者。如山似燄。皆取上尖。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　對上。方圓等故。餘並可知。</span></p>
+
+			<p><span >　　　　　　三。結。</span></p>
+
+			<p><span >頌中。十偈分二。</span></p>
+
+			<p><span >　　　初一。總讚勸觀。</span></p>
+
+			<p><span >　　　餘。皆正頌前義。兼舉因顯果。</span></p>
+
+			<p><span >　　　　　於中。初二。頌前十段。後七。頌前無量差別。</span></p>
+
+			<p><span >　　　　　　　　今初。摩尼輪者。即水旋之類。</span></p>
+
+			<p><span >　　　　　　　　　　　淨燄莊嚴。頌上山燄。</span></p>
+
+			<p><span >　　　　　　　　　　　門闥競開。義兼宮殿。</span></p>
+
+			<p><span >　　　　　　　　後七中分二。前三。彰剎由因異。<sub>p21</sub></span></p>
+
+			<p><span >　　　　　　　　　　　　　　後四。明自在由佛。</span></p>
+
+			<p><span >　　　　　　　　一毛孔內難思剎者。更有一理。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　　謂修行者居自報土。各各不同。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　　　佛攝眾生。所現國土似彼報。<sub><b>29</b></sub></span></p>
+
+			<p><span >　　　　　　　　　
+
+			　　　　　　　　　故重重而現。不離一毛。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" valign="top" ><p><span >第四。剎體。唯約淨剎。<sub>p22</sub></span></p>
+
+			<p><span >長行。略辨二十種體。</span></p>
+
+			<p><span >　　　然其剎體。諸教不同。<sub><b>30</b></sub></span></p>
+
+			<p><span >　　　　　　　　或以八微為體。或以唯心為體。</span></p>
+
+			<p><span >　　　　　　　　或法性為體。或一切法為體。</span></p>
+
+			<p><span >　　　今皆具之。謂眾寶等。即是八微。</span></p>
+
+			<p><span >　　　　　　　　　加之佛音聲。即九微也。</span></p>
+
+			<p><span >　　　　　　　　　一念心現。是唯識頓變。</span></p>
+
+			<p><span >　　　　　　　　　佛變化者。或通果色。</span></p>
+
+			<p><span >　　　　　　　　　或一切法令三世間互相作故。</span></p>
+
+			<p><span >　　　　　　　　又融上諸說。為無礙剎體。</span></p>
+
+			<p><span >　　　言日摩尼輪。即日輪也。</span></p>
+
+			<p><span >　　　香通質氣。</span></p>
+
+			<p><span >　　　佛言為體者。無礙體事故。又依如來說力起故。</span></p>
+
+			<p><span >頌中十偈。初偈頌三。謂初二及第六不可壞金剛。<sub>p23</sub></span></p>
+
+			<p><span >　　　　　次。一偈。頌第三。第四。</span></p>
+
+			<p><span >　　　　　三。有一偈。頌第五。一切莊嚴光明。</span></p>
+
+			<p><span >　　　　　四。有一偈。頌二種體。願力生者。頌佛力持。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　如影像現。頌妙寶相。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　若兼二事。頌佛變化。</span></p>
+
+			<p><span >　　　　　五。有一偈。頌二種體。</span></p>
+
+			<p><span >　　　　　　　　　　　上半頌日輪。下半頌微細寶。</span></p>
+
+			<p><span >　　　　　第六偈。頌寶燄。殊妙之言。亦兼香也。</span></p>
+
+			<p><span >　　　　　第七偈。頌寶冠。寶冠亦佛變化。非正頌佛化也。</span></p>
+
+			<p><span >　　　　　第八偈。頌一念普現境界。</span></p>
+
+			<p><span >　　　　　第九偈。頌一切寶莊嚴示現及頌後三體。</span></p>
+
+			<p><span >　　　　　　　　　摩尼光者。頌菩薩形寶及寶華蘂。</span></p>
+
+			<p><span >　　　　　　　　　佛光明者。頌佛音聲。聲光成剎故。</span></p>
+
+			<p><span >　　　　　第十偈。結歸普賢。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" valign="top" ><p><span >第五段。剎莊嚴中唯明淨剎。<sub>31/p24</sub></span></p>
+
+			<p><span >其中。或寶為嚴。或人或法。或說法修行。</span></p>
+
+			<p><span >　　　示現。融攝。皆為嚴剎。以人法為寶故。</span></p>
+
+			<p><span >　　　又由說法因等。得莊嚴果。以果名因。為莊嚴也。</span></p>
+
+			<p><span >十頌分二。初一。總顯剎嚴。</span></p>
+
+			<p><span >　　　　　後九。別頌上文。於中。</span></p>
+
+			<p><span >　　　　　　　　初一偈。頌初妙雲。<sub>p25</sub></span></p>
+
+			<p><span >　　　　　　　　次一偈。頌第二菩薩功德及第四菩薩願海。</span></p>
+
+			<p><span >　　　　　　　　次一偈。卻頌說眾生業報。</span></p>
+
+			<p><span >　　　　　　　　後六偈。如次頌後六事。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="22*"/>
+
+	<col width="234*"/>
+
+	<tr>
+
+		<td colspan="2" width="100%" valign="top" ><p><span >第六段。明剎清淨。<sub>32/p26</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >總標</span></p>
+
+			<p><span >大意</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >方便者。唯約淨也。</span></p>
+
+			<p><span >若約隨宜攝物。佛應統之。則淨穢皆稱佛土。</span></p>
+
+			<p><span >若就行致。唯淨非穢。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="22*"/>
+
+	<col width="23*"/>
+
+	<col width="21*"/>
+
+	<col width="190*"/>
+
+	<tr valign="top">
+
+		<td width="8%" height="2" ><p><span >別顯</span></p>
+
+			<p><span >其相</span></p>
+
+		</td>
+
+		<td colspan="3" width="92%" ><p><span >然淨有二種。<sub>33/p27</sub></span></p>
+
+			<p><span >一。世間淨。離欲穢故。</span></p>
+
+			<p><span >　　　　　　以六行為方便。上二界為淨土。</span></p>
+
+			<p><span >二。出世間淨。此復二種。<sub><b>34</b></sub></span></p>
+
+			<p><span >　　一者。出世。</span></p>
+
+			<p><span >　　　　　所謂二乘以緣諦。為方便。</span></p>
+
+			<p><span >　　　　　權教說之。無別淨土。</span></p>
+
+			<p><span >　　　　　約實言者。出三界外。別有淨土。二乘所居。</span></p>
+
+			<p><span >　　　　　智論有文。</span></p>
+
+			<p><span >　　　二。出世間上上淨。</span></p>
+
+			<p><span >　　　　　此謂菩薩。即以萬行而為方便。</span></p>
+
+			<p><span >　　　　　　　　　　以實報七珍無量莊嚴而為其土。</span></p>
+
+			<p><span >　　　　　今此正明菩薩。兼顯二乘。</span></p>
+
+			<p><span >　　　　　然出世上上淨中。復有二種。<sub><b>35</b></sub></span></p>
+
+			<p><span >　　　　　一者。真極。佛自受用。相累兼亡。</span></p>
+
+			<p><span >　　　　　　　　　　　而為方便。</span></p>
+
+			<p><span >　　　　　二者。未極。等覺已還。故仁王云。</span></p>
+
+			<p><span >　　　　　　　　　　　『三賢十聖住果報。　</span></p>
+
+			<p><span >　　　　　　　　　　　　唯佛一人居淨土』</span></p>
+
+			<p><span >　　　　　未極之中復有二種。<sub><b>36</b></sub></span></p>
+
+			<p><span >　　　　　　一。八地已上。一向清淨。以永絕色累。</span></p>
+
+			<p><span >　　　　　　　　　　　　　照體獨立。神無方所。</span></p>
+
+			<p><span >　　　　　　　　　　　　　故其淨土色相難名。</span></p>
+
+			<p><span >　　　　　　二。七地已還。未出三界。<sub><b>37</b></sub></span></p>
+
+			<p><span >　　　　　　　　　　　　　無漏觀智有間斷故。</span></p>
+
+			<p><span >　　　　　　　　　　　　　非一向淨。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" height="3" ><p><span >對教</span></p>
+
+			<p><span >揀定</span></p>
+
+		</td>
+
+		<td colspan="3" width="92%" ><p><span >若依瑜伽。入初地去。方為淨土。<sub><b>38</b></sub></span></p>
+
+			<p><span >　　　　　三賢所居。皆穢非淨。此分受用。變化別故。</span></p>
+
+			<p><span >約此經宗。十信菩薩即有淨土。</span></p>
+
+			<p><span >　　　　　故今此文。始自近友。終成佛力。</span></p>
+
+			<p><span >　　　　　　　　　　皆淨方便。故通萬行。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="8%" height="1" ><p><span >對文</span></p>
+
+			<p><span >揀濫</span></p>
+
+		</td>
+
+		<td width="9%" ><p><span >對此</span></p>
+
+			<p><span >文辨</span></p>
+
+			<p><span >因</span></p>
+
+		</td>
+
+		<td colspan="2" width="83%" ><p><span >然淨方便。即是淨因。長行亦可為等流果。<sub><b>39</b></sub></span></p>
+
+			<p><span >如云久近善友。得生有善友之剎中。</span></p>
+
+			<p><span >故即十事。皆淨相也。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="9%" ><p><span >對前</span></p>
+
+			<p><span >文揀</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >門揀</span></p>
+
+		</td>
+
+		<td width="74%" ><p><span >然望莊嚴有同。約門別故。<sub><b>40</b></sub></span></p>
+
+			<p><span >望具因緣。當知亦爾。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >通揀</span></p>
+
+			<p><span >二門</span></p>
+
+		</td>
+
+		<td width="74%" ><p><span >又起具因緣通於染淨。此則唯淨。<sub><b>41</b></sub></span></p>
+
+			<p><span >莊嚴多約其果。清淨多約其因。</span></p>
+
+			<p><span >又前多修善。此多治惡。</span></p>
+
+			<p><span >故於世界。此如洗滌。彼如粉繪。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" height="1" ><p><span >別釋中。一。近善友同善根者。</span></p>
+
+			<p><span >　　　　　　如善財夜神處廣說。<sub><b>42</b></sub></span></p>
+
+			<p><span >　　　　二。智導慈雲。大彌法界。</span></p>
+
+			<p><span >　　　　三。法門勝解。皆已淨治。約位。地前也。</span></p>
+
+			<p><span >　　　　四。即初地證徧行如。故云觀察一切境界。</span></p>
+
+			<p><span >　　　　　　生如來家。故云安住。</span></p>
+
+			<p><span >　　　　五。修治等者。見道之後。修道位故。</span></p>
+
+			<p><span >　　　　　　餘雖未滿。一切皆修。若約圓融。亦得稱滿。</span></p>
+
+			<p><span >　　　　六。初地勝進。徧學十地行法。後後但是依法行故。</span></p>
+
+			<p><span >　　　　上三皆初地。</span></p>
+
+			<p><span >　　　　七。初地發願順行。至第八地。</span></p>
+
+			<p><span >　　　　　　一切皆成。故名出生一切願海。</span></p>
+
+			<p><span >　　　　　　而言淨者。純無漏故。</span></p>
+
+			<p><span >　　　　八。即九地。二乘出要。唯止與觀。</span></p>
+
+			<p><span >　　　　　　　　　　菩薩出要。唯無礙辯。令眾出故。</span></p>
+
+			<p><span >　　　　九。一切莊嚴者。十地二嚴。皆成滿故。</span></p>
+
+			<p><span >　　　　十。淨方便力。即是普賢佛功德也。</span></p>
+
+			<p><span >　　　　十中。前三變化淨因。</span></p>
+
+			<p><span >　　　　　　　後七受用淨因。</span></p>
+
+			<p><span >　　　　上欲總收諸土。故依次豎配。　　　　</span></p>
+
+			<p><span >　　　　若約橫修。初心即可圓具其十。</span></p>
+
+			<p><span >頌中。九偈分二。初一。總明能所淨。</span></p>
+
+			<p><span >　　　　　　　　　　　前半方便。後半清淨。<sub><b>43</b></sub></span></p>
+
+			<p><span >　　　　　　　　　　　皆上句果。下句因。</span></p>
+
+			<p><span >　　　　　　　　後八。別頌前文。</span></p>
+
+			<p><span >　　　　　　　　　　　於中初四。如次頌上四淨。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　初地慈悲為首。故云為生。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　行徧滿真如。故云廣大。</span></p>
+
+			<p><span >　　　　　　　　　　　第五偈。頌修治淨及超頌第七願淨。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　以願通初地。八地。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　此據初地。故超頌也。</span></p>
+
+			<p><span >　　　　　　　　　　　第六偈。頌前第八出要。</span></p>
+
+			<p><span >　　　　　　　　　　　第七偈。頌第九及卻頌觀菩薩地。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　地義通前後故。</span></p>
+
+			<p><span >　　　　　　　　　　　第八偈頌方便力。</span></p>
+
+			<p><span >　　　上來且配長行。其間亦兼餘義。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" height="153" valign="top" ><p><span >第七段。佛出差別者。十事五對。於海及種有此差別。<sub>p28</sub></span></p>
+
+			<p><span >　　　　五中。初二隨彼類故。<sub><b>44</b></sub></span></p>
+
+			<p><span >　　　　　　　次一緣廣狹故。</span></p>
+
+			<p><span >　　　　　　　次一隨機宜故。</span></p>
+
+			<p><span >　　　　　　　五。熟未熟故。</span></p>
+
+			<p><span >十頌分三。初一頌總標。</span></p>
+
+			<p><span >　　　　　次五偈別釋。如次頌前五對。</span></p>
+
+			<p><span >　　　　　後四頌總結。<sub>p29</sub></span></p>
+
+			<p><span >　　　　　既隨心總徧。故剎海塵數未足為多。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" valign="top" ><p><span >第八段。劫住不同。謂剎住經停時分也。<sub>p30</sub></span></p>
+
+			<p><span >隨能感因。有長短故。</span></p>
+
+			<p><span >長行略列。有十大數。更有多少不同。</span></p>
+
+			<p><span >　　　　　如標。結中及頌所顯。並通諸剎。</span></p>
+
+			<p><span >　　　　　不謂淨長。如大地獄。其壽更長。人趣却促。</span></p>
+
+			<p><span >　　　　　故極惡。極善受時即多。</span></p>
+
+			<p><span >　　　　　更約異門。亦不可定也。</span></p>
+
+			<p><span >　　　　　十中唯九者。欠不可說不可說也。並如阿僧祇品。</span></p>
+
+			<p><span >偈中。十頌。然劫但時分。無別義理。故此偈文轉勢頌之。</span></p>
+
+			<p><span >　　　略分為三。初二總標許說。頌上標也。</span></p>
+
+			<p><span >　　　　　　　　次有一偈通頌上列。兼顯修短之因。以願力故。</span></p>
+
+			<p><span >　　　餘七頌。總結。偈各一義。<sub><b>p31</b></sub></span></p>
+
+			<p><span >　　　　　　　一。明修短通於染淨。結以心想。</span></p>
+
+			<p><span >　　　　　　　二。淨劫住久。釋以因深。</span></p>
+
+			<p><span >　　　　　　　三。列諸劫名。染淨相攝。</span></p>
+
+			<p><span >　　　　　　　四。佛興願異。故入劫不同。</span></p>
+
+			<p><span >　　　　　　　五。一多互融。齊攝雙現。</span></p>
+
+			<p><span >　　　　　　　六。時法相攝。普入無邊。</span></p>
+
+			<p><span >　　　　　　　七。結由想心。示以方便。</span></p>
+
+			<p><span >　　　　　　　　　一方便者。即了唯心也。</span></p>
+
+			<p><span >　　　　　　　　　一念與劫。並由想心。<sub><b>45</b></sub></span></p>
+
+			<p><span >　　　　　　　　　心想不生。長短安在。非長非短。是謂清淨。</span></p>
+
+			<p><span >　　　　　　　　　不壞於相。則劫海無邊。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" valign="top" ><p><span >第九段。劫轉變差別者。此有二種。<sub>p32</sub></span></p>
+
+			<p><span >一者。但約感成住壞劫。皆名轉變。</span></p>
+
+			<p><span >二。唯約住劫之中居人善惡。令染淨轉變。<sub><b>46</b></sub></span></p>
+
+			<p><span >釋中具二。初一。即是前義。故云「無量成壞劫轉變」。</span></p>
+
+			<p><span >　　　　　　　　言法爾者。法爾隨業轉也。</span></p>
+
+			<p><span >　　　　　　　　若爾。何異起具因緣。</span></p>
+
+			<p><span >　　　　　　　　因緣意在於因。轉變意彰於果。</span></p>
+
+			<p><span >　　　　　　　　又因緣通有。唯成不壞。如自受用因是也。</span></p>
+
+			<p><span >　　　　　餘九。釋後義。</span></p>
+
+			<p><span >　　　　　　　　一。遇惡緣故。淨變為染。<sub><b>47</b></sub></span></p>
+
+			<p><span >　　　　　　　　　　下文云。泉池皆枯涸等。</span></p>
+
+			<p><span >　　　　　　　　二。修人天大福。令世界多染少淨。
+
+			故先云染。</span></p>
+
+			<p><span >　　　　　　　　　　如下文云。粳米自然生等。<sub><b>48</b></sub></span></p>
+
+			<p><span >　　　　　　　　三。即地前。以未斷障。故非純淨。<sub><b>49</b></sub></span></p>
+
+			<p><span >　　　　　　　　　　　　　　以淨多故。故先云淨。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　經多云染淨。與前何別。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　或譯人之失。或傳寫之誤。</span></p>
+
+			<p><span >　　　　　　　　四。即證發心。居受用土。故但云純淨。</span></p>
+
+			<p><span >　　　　　　　　五。各各遊者。即二地至十地諸菩薩遊戲神通。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　以多莊嚴而嚴一剎。<sub><b>50</b></sub></span></p>
+
+			<p><span >　　　　　　　　　　　　　　　或以一嚴而嚴多剎。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　所至染剎。則能莊嚴也。</span></p>
+
+			<p><span >　　　　　　　　六。大莊嚴者。即普賢位。嚴於微塵內剎。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　如上口光召眾等是。<sub><b>51</b></sub></span></p>
+
+			<p><span >　　　　　　　　七。莊嚴滅者。此明失善緣而惡現。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　謂如來示滅。能事隨滅。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　佛滅百年。乳不及水。<sub><b>52</b></sub></span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　況今之世。況於減極。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　稗為上味。鐵為上嚴。</span></p>
+
+			<p><span >　　　　　　　　八。如彌勒來也。<sub><b>53</b></sub></span></p>
+
+			<p><span >　　　　　　　　九。以佛神通。于何不淨。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　淨名足指按地。<sub><b>54</b></sub></span></p>
+
+			<p><span >　　　　　　　　　　　　　　　法華三變淨土。即其類也。<sub><b>55</b></sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="13*"/>
+
+	<col width="243*"/>
+
+	<tr valign="top">
+
+		<td width="5%" height="1" ><p><span >結</span></p>
+
+		</td>
+
+		<td width="95%" ><p><span >上之十事。初總。</span></p>
+
+			<p><span >　　　　　餘別。不出業故。</span></p>
+
+			<p><span >　　　　　　　　又初二屬凡。次四菩薩。後三屬佛。</span></p>
+
+			<p><span >　　　　　　　　又約佛。菩薩。即染令淨。</span></p>
+
+			<p><span >　　　　　　　　
+
+			   約於凡夫。即淨成染。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="256*"/>
+
+	<tr>
+
+		<td width="100%" height="1" ><p><span >十頌如次頌前。可知。<sub>p33</sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr>
+
+		<td colspan="2" width="100%" height="1" ><p><span >第十。無差別者。<sub>p34</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" height="2" ><p><span >異無</span></p>
+
+			<p><span >異辨</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >謂前九。辨諸世界。<sub><b>56</b></sub></span></p>
+
+			<p><span >　　　　約相不同。隨業染淨。由於眾生有差別故。</span></p>
+
+			<p><span >今云無差。性無二故。故偈云。業性起也。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" height="2" ><p><span >權實</span></p>
+
+			<p><span >雙辨</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >又約權設。則種種差別。</span></p>
+
+			<p><span >今約實說。則一切無差。</span></p>
+
+			<p><span >如教法中。或說三乘。即是差別。</span></p>
+
+			<p><span >　　　　　說華嚴時。一切無差。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" height="2" ><p><span >佛用</span></p>
+
+			<p><span >示現</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >又皆是諸佛之所用故。一一融攝。等無異故。</span></p>
+
+			<p><span >故前九差別。是此無差之差。</span></p>
+
+			<p><span >今此無差。即是前九差之無差也。</span></p>
+
+			<p><span >故法華云。『眾生見燒。淨土不毀』二皆相即。</span></p>
+
+			<p><span >由依此義。說淨土中十八圓滿。</span></p>
+
+			<p><span >　　　　　一一稱真。皆周徧故。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr>
+
+		<td colspan="2" width="100%" height="248" valign="top" ><p><span >二。釋中十事。一。海中包數同。</span></p>
+
+			<p><span >　　　　　　　　　則盡海之塵。一塵一剎已是含攝之義。<sub><b>57</b></sub></span></p>
+
+			<p><span >　　　　　　　二。佛示威力同。</span></p>
+
+			<p><span >　　　　　　　三。道場同。同真性故。</span></p>
+
+			<p><span >　　　　　　　四。眾會同。常隨眾故。</span></p>
+
+			<p><span >　　　　　　　五。光明。</span></p>
+
+			<p><span >　　　　　　　六。名號。</span></p>
+
+			<p><span >　　　　　　　七。音聲。</span></p>
+
+			<p><span >　　　　　　　八。法輪方便。</span></p>
+
+			<p><span >　　　　　　　上七皆約不動一。而普徧無差。</span></p>
+
+			<p><span >　　　　　　　九。塵含剎海。</span></p>
+
+			<p><span >　　　　　　　十。塵容佛境。此二約不壞相。而廣容無差。</span></p>
+
+			<p><span >頌中十頌。如次頌上十義。<sub>p35</sub></span></p>
+
+			<p><span >　　　　　但第六約身。與前名。體異耳。</span></p>
+
+			<p><span >　　　　　　　　　　　而前但約平漫無差。<sub><b>58</b></sub></span></p>
+
+			<p><span >　　　　　　　　　　　今顯塵內重疊融攝無差之義。</span></p>
+
+			<p><span >　　　　　若云約共同事者。何以不言染同。業苦同。<sub><b>59</b></sub></span></p>
+
+			<p><span >　　　　　　　　　　　　　豈世界海中都無此耶。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+
