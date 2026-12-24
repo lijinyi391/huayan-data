@@ -1,0 +1,179 @@
+
+
+
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="29*"/>
+
+	<col width="19*"/>
+
+	<col width="208*"/>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="11%" ><p><span >釋一時</span></p>
+
+		</td>
+
+		<td width="7%" ><p><span >唯就</span></p>
+
+			<p><span >一時</span></p>
+
+			<p><span >說</span></p>
+
+		</td>
+
+		<td width="81%" ><p><span ><b>第二。標主時處者。即三成就。</b><sub>1/p7</sub></span></p>
+
+			<p><span >言一時者。時成就也。</span></p>
+
+			<p><span >　　　　　時者。亦隨世假立時分。</span></p>
+
+			<p><span >　　　　　一者。揀異餘時。</span></p>
+
+			<p><span >　　　　　　　　如來說經。時有無量。不能別舉。</span></p>
+
+			<p><span >　　　　　一言略周。故云一時。</span></p>
+
+			<p><span >　　　　　　　　　　如涅槃云。『一時佛在恒河岸』等。</span></p>
+
+			<p><span ><b>　　　　　　　　　　</b><b>即法王啟運嘉會之時也。</b><sub><span ><b>2</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="7%" ><p><span >感應</span></p>
+
+			<p><span >合說</span></p>
+
+		</td>
+
+		<td width="81%" ><p><span ><b>亦可機教一時。</b><sub><span ><b>3</b></span></sub></span></p>
+
+			<p><span >　　謂上言如是。言雖當理。</span></p>
+
+			<p><span >　　　　　　　　若不會時。亦為虛唱。</span></p>
+
+			<p><span >　　今明。物機感聖。聖能垂應。</span></p>
+
+			<p><span >　　　　　凡聖道交。不失良機。故云一時。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="11%" ><p><span >釋主</span></p>
+
+		</td>
+
+		<td width="7%" ><p><span >略釋</span></p>
+
+		</td>
+
+		<td width="81%" ><p><span ><b>佛者。主成就也。</b><sub><span ><b>4</b></span></sub></span></p>
+
+			<p><span >　　　具云勃陀。此云覺者。謂自他覺滿之者。</span></p>
+
+			<p><span >　　　雖具十號。佛義包含。故偏明之。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="7%" ><p><span >指廣</span></p>
+
+		</td>
+
+		<td width="81%" ><p><span >義見題中。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="23*"/>
+
+	<col width="23*"/>
+
+	<col width="210*"/>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="9%" ><p><span >釋處</span></p>
+
+		</td>
+
+		<td width="9%" ><p><span >總顯</span></p>
+
+			<p><span >大意</span></p>
+
+		</td>
+
+		<td width="82%" ><p><span >三在摩竭下。處成就也。</span></p>
+
+			<p><span ><b>　　　　　　真身無在。而無不在。</b><sub><span ><b>5</b></span></sub></span></p>
+
+			<p><span >　　　　　　故次辨之。</span></p>
+
+			<p><span >摩竭提國者。通舉說處。</span></p>
+
+			<p><span >　　　　　　此云。無毒害。</span></p>
+
+			<p><span >　　　　　　　　　以國法無刑戮故。表能化法。</span></p>
+
+			<p><span >　　　　　　或云。徧聰慧。</span></p>
+
+			<p><span >　　　　　　　　　聰慧之人徧其國故。表所化機。</span></p>
+
+			<p><span >阿蘭若法者。別舉說場也。</span></p>
+
+			<p><span >　　　　　　阿蘭若者。此云。無諠諍。即事靜也。</span></p>
+
+			<p><span >　　　　　　法者。所證真理。</span></p>
+
+			<p><span >　　　　　　二障業苦。諠雜斯盡也。</span></p>
+
+			<p><span >　　　　　　事理俱寂。故加法言。</span></p>
+
+			<p><span >菩提場者。菩提云覺。即能證大智圓明究竟也。</span></p>
+
+			<p><span >　　　　　場者。證菩提之處也。</span></p>
+
+			<p><span ><b>　　　　　</b><b>然事處。即天地之中。</b></span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　　　　　　　　</b></span><b>王舍城之西。二百里金剛座上。</b></span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　　　　</b></span><b>約法。則萬行皆是道場。</b></span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　</b></span><span lang="zh-TW"><b>　　　　　　</b></span><b>理智相會之所故。</b></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >釋處</span></p>
+
+			<p><span >所以</span></p>
+
+		</td>
+
+		<td width="82%" ><p><span ><b>為表所說。如所證故。不移其處說之。</b><sub><span ><b>6</b></span></sub></span></p>
+
+			<p><span >若圓融時處等。並如前說。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>

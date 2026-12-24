@@ -1,0 +1,560 @@
+
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="36*"/>
+
+	<col width="36*"/>
+
+	<col width="183*"/>
+
+	<tr valign="top">
+
+		<td width="14%" ><p>通釋前後</p>
+
+		</td>
+
+		<td colspan="2" width="86%" ><p><span >第四。別顯處嚴<span >者。</span><sub>1/p9</sub></span></p>
+
+			<p><span >然此下。處主及眾。即三世間嚴。</span></p>
+
+			<p><span >　　　　三中。前二。即如來依正。<sub><span ><span >2</span></span></sub></span></p>
+
+			<p><span >　　　　　　　眾即淨土輔翼不空。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="5" width="14%" ><p>別釋器界</p>
+
+		</td>
+
+		<td width="14%" ><p>總標列</p>
+
+		</td>
+
+		<td width="72%" ><p><span >今初。器界嚴者。<sub>3</sub></span></p>
+
+			<p><span >　　　即廣於前場之嚴。顯成前覺之妙。</span></p>
+
+			<p><span >　　　異於餘經之處。</span></p>
+
+			<p><span >於中四事。各十種嚴。明即染顯淨。</span></p>
+
+			<p><span >　　　　　即為四別。</span></p>
+
+			<p><span >　　　　　第一地嚴。第二樹嚴。</span></p>
+
+			<p><span >　　　　　第三宮殿嚴。第四師子座嚴。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p>示釋儀式</p>
+
+		</td>
+
+		<td width="72%" ><p><span >然此諸嚴。各具三釋。</span></p>
+
+			<p><span >一約事。可知。</span></p>
+
+			<p><span >二表法。謂地。表心地法身。</span></p>
+
+			<p><span >　　　　　樹。表菩提。</span></p>
+
+			<p><span >　　　　　宮殿。表無住涅槃。</span></p>
+
+			<p><span >　　　　　座。表法空等。</span></p>
+
+			<p><span >三就因行。謂一以窮心地法身之因。</span></p>
+
+			<p><span >　　　　　　　報得增上金剛之地。</span></p>
+
+			<p><span >　　　　　　二以般若為因。</span></p>
+
+			<p><span >　　　　　　三以悲智相導為因。</span></p>
+
+			<p><span >　　　　　　四亦以法空為因。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p>通妨難</p>
+
+		</td>
+
+		<td width="72%" ><p><span >然或一因行。成一切嚴。</span></p>
+
+			<p><span >　或一切行。成一嚴。</span></p>
+
+			<p><span >　或一行。成一嚴。</span></p>
+
+			<p><span >　或一切行。成一切嚴。<span lang="en-US">
+</span>　以通融別。純雜無礙。</span></p>
+
+			<p><span >今但明一行一嚴。顯所表故。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p>總科四事</p>
+
+		</td>
+
+		<td width="72%" ><p><span >然各攝無盡之德。故四事皆有十句。</span></p>
+
+			<p><span >初總。後別。</span></p>
+
+			<p><span >今且就文。各分為四。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p>釋本文</p>
+
+		</td>
+
+		<td width="72%" ><p><font color="#ff0000"><span >地嚴
+
+			</span></font></p>
+
+			<p><font color="#ff0000"><span >樹嚴</span></font></p>
+
+			<p><font color="#ff0000"><span >宮殿嚴　</span></font></p>
+
+			<p><font color="#ff0000"><span >師子座嚴</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="23*"/>
+
+	<col width="233*"/>
+
+	<tr valign="top">
+
+		<td width="9%" height="289" ><p>地嚴</p>
+
+		</td>
+
+		<td width="91%" ><p><span >今初。心地十句。<sub>4</sub></span></p>
+
+			<p><span >　　　分四者。一。總顯地體。　二。四地相具德。</span></p>
+
+			<p><span >　　　　　　　三。四地上具嚴。四。一舉因結用。</span></p>
+
+			<p><span >今初。標以堅固。釋以金剛。</span></p>
+
+			<p><span >　　　諸教或云。木樹草座。多云座是金剛。</span></p>
+
+			<p><span >　　　今全地金剛。則權實斯顯。徹華藏故。廣如彼品。</span></p>
+
+			<p><span >次。上妙下。地相具德。</span></p>
+
+			<p><span >　　約因釋者。一寶輪者。一攝一切。圓行致故。</span></p>
+
+			<p><span >　　　　　　　二及眾寶華。開覺悅他故。</span></p>
+
+			<p><span >　　　　　　　三清淨摩尼。圓淨明徹故。</span></p>
+
+			<p><span >　　　　　　　以上三行。用嚴心地。故結云。以為嚴飾。</span></p>
+
+			<p><span >　　　　　　　　　　　　上皆形色。</span></p>
+
+			<p><span >　　　　　　　四即顯色。謂青黃等殊。名諸色相。種種重疊。</span></p>
+
+			<p><span >　　　　　　　　　　　　深廣如海。互相映發。等彼波瀾。</span></p>
+
+			<p><span >　　　　　　　　　　　　或諸色俱生。或更相攝入。</span></p>
+
+			<p><span >　　　　　　　　　　　　含虛瑩徹。現勢多端。名無邊顯現。</span></p>
+
+			<p><span >　　　　　　　　　　　　此由隱顯自在。定散無礙。</span></p>
+
+			<p><span >　　　　　　　　　　　　隨機利行之所致也。</span></p>
+
+			<p><span >三。摩尼下。明地上嚴者。</span></p>
+
+			<p><span >　　　　　　一寶幢曲有五句。一。摩尼為體。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　二三。光音明用。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　四五。網瓔辨飾。</span></p>
+
+			<p><span >　　　　　　　　　就因行者。降魔伏外為幢。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　智光常照。慈音外悅。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　願行交羅。戒香芬馥。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　四攝周垂故。</span></p>
+
+			<p><span >　　　　　　二摩尼雨寶。表神通如意。隨機變現。</span></p>
+
+			<p><span >　　　　　　　　　　　　雨法寶故。</span></p>
+
+			<p><span >　　　　　　三妙華散地。亦多因行。徧嚴心故。</span></p>
+
+			<p><span >　　　　　　四寶樹行列者。德行建立故。</span></p>
+
+			<p><span >四。佛神力下。舉因結用。</span></p>
+
+			<p><span >　　　　　　　佛力者。出所因也。</span></p>
+
+			<p><span >　　　　　　　嚴具多門。別說難盡。故總云。一切悉現。</span></p>
+
+			<p><span >　　　　　　　或於樹中現。<sub>5</sub></span></p>
+
+			<p><span >　　　　　　　或於上諸嚴具及地中現。明一一行中皆道場故。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="23*"/>
+
+	<col width="233*"/>
+
+	<tr valign="top">
+
+		<td width="9%" height="60" ><p>樹嚴</p>
+
+		</td>
+
+		<td width="91%" ><p><span >第二。覺樹嚴者。即大智因感。</span></p>
+
+			<p><span >　　　有十一句。分四。</span></p>
+
+			<p><span >初一。總顯高勝。</span></p>
+
+			<p><span >　　　長聳迥露。圓妙獨出故。<sub>6</sub></span></p>
+
+			<p><span >　　　約因。即智超數表為高。本性不昧為顯。</span></p>
+
+			<p><span >　　　　　　成物具德曰殊。更無二真為特。</span></p>
+
+			<p><span >　　　約果。樹即菩提。</span></p>
+
+			<p><span >二金剛下。六句。明體攝眾德。</span></p>
+
+			<p><span >　　　　　一。身是金剛。金剛三昧。本智因故。</span></p>
+
+			<p><span >　　　　　　　　　　　　正行成立為樹身也。</span></p>
+
+			<p><span >　　　　　二。幹是瑠璃。本智發解。內外明徹故。</span></p>
+
+			<p><span >　　　　　三。雜寶枝條。解隨境差故。</span></p>
+
+			<p><span >　　　　　四。條假葉以為嚴。智資定而深照。</span></p>
+
+			<p><span >　　　　　　　寶葉雖異。共成一蔭。百千定門。同歸一寂。</span></p>
+
+			<p><span >　　　　　　　自蔭蔭他也。</span></p>
+
+			<p><span >　　　　　五。寶華異色。在樹分枝。承光則色同。於地布影。</span></p>
+
+			<p><span >　　　　　　　表神通等法。依定有差。俱承智光。</span></p>
+
+			<p><span >　　　　　　　　　　　　　影現心地。<sub>7</sub></span></p>
+
+			<p><span >　　　　　六。華雖不同。果皆如意。無邊行海。同趣菩提。</span></p>
+
+			<p><span >　　　　　　　若自利果成。內則含輝。若身心湛寂。</span></p>
+
+			<p><span >　　　　　　　　　　　　　外便發焰。若觸境斯明。</span></p>
+
+			<p><span >　　　　　　　若利他果立。未熟則含輝。解生佛相。</span></p>
+
+			<p><span >　　　　　　　　　　　　　已熟則發焰。還流教光。</span></p>
+
+			<p><span >　　　　　　　體如之行所成。果無異因之果。故與華間列。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　故下經云。『菩薩妙法樹。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　　　　　　　生於直心地等』<sub>8</sub></span></p>
+
+			<p><span >三其樹下。三句。明妙用自在。展轉成益。</span></p>
+
+			<p><span >　　　　　　　　初依菩提智。放教智光。<sub>9</sub></span></p>
+
+			<p><span >　　　　　　　　次依智光。雨圓明法寶。</span></p>
+
+			<p><span >　　　　　　　　後教成悲智。即菩薩現前。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　無心行成。故如雲出。<sub>10</sub></span></p>
+
+			<p><span >四又以下。一句。舉因結用。</span></p>
+
+			<p><span >　　　　　　　　謂佛力為因。流音演法。</span></p>
+
+			<p><span >　　　　　　　　以如如力。則智演法音。音還如性。</span></p>
+
+			<p><span >　　　　　　　　　　　　　故無盡極。</span></p>
+
+			<p><span >　　　　　　　　廣多故無盡。豎長故無窮。無間故稱恒也。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="23*"/>
+
+	<col width="233*"/>
+
+	<tr valign="top">
+
+		<td width="9%" height="86" ><p>宮殿嚴</p>
+
+		</td>
+
+		<td width="91%" ><p><span >第三。如來所處下。明佛宮殿嚴。<sub>p10</sub></span></p>
+
+			<p><span >十句分四。<span lang="en-US">
+</span>初一總明分量。宮可覆育。即是慈悲。</span></p>
+
+			<p><span >　　　　　　　殿可朝宗。所謂圓寂。</span></p>
+
+			<p><span >　　　　　　　悲智相導。若樓閣相依。</span></p>
+
+			<p><span >　　　　　　　廣者無邊。法無外故。</span></p>
+
+			<p><span >　　　　　　　博者不隘。法內空故。</span></p>
+
+			<p><span >　　　　　　　嚴者莊飾。具眾相故。</span></p>
+
+			<p><span >　　　　　　　麗者華美。法義備故。</span></p>
+
+			<p><span >　　　　　　　充十方者。稱法性故。</span></p>
+
+			<p><span >二眾色下。二句。體相圓備。</span></p>
+
+			<p><span >　　　　　　　　一體是摩尼。積德鎔融之所成故。</span></p>
+
+			<p><span >　　　　　　　　二相嚴多種。神通等法。悲寂用故。</span></p>
+
+			<p><span >三諸莊嚴下。六句。妙用自在。</span></p>
+
+			<p><span >　　　　　　一。眾行發光。灑法如雲。</span></p>
+
+			<p><span >　　　　　　　　雲更多義。至下當辨。</span></p>
+
+			<p><span >　　　　　　二。光幢獨出。萃者聚也。即承光聚影而成。</span></p>
+
+			<p><span >　　　　　　　　謂悲寂交際。承智起應。降魔超出故。</span></p>
+
+			<p><span >　　　　　　三。內容眾海無邊菩薩。</span></p>
+
+			<p><span >　　　　　　　　即道場外者。亦在其中。</span></p>
+
+			<p><span >　　　　　　　　即依中有正。亦果中有因。</span></p>
+
+			<p><span >　　　　　　　　即明涅槃。眾聖冥會。<sub><span ><span >11</span></span></sub></span></p>
+
+			<p><span >　　　　　　四。聲光寶網。</span></p>
+
+			<p><span >　　　　　　　　網者。為防禽穢。以益殿嚴。</span></p>
+
+			<p><span >　　　　　　　　　　　猶大教網。外防惡見。內益悲寂。</span></p>
+
+			<p><span >　　　　　　　　教皆圓妙。以寶而成。</span></p>
+
+			<p><span >　　　　　　　　　　　　　故能出佛智光。圓音妙說。</span></p>
+
+			<p><span >　　　　　　　　言不思議音。略有四義。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　一音聲繁廣。二所說難量。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　三聲即無聲。四一具一切。</span></p>
+
+			<p><span >　　　　　　五。出生果用。即正報大用。</span></p>
+
+			<p><span >　　　　　　　　　　　　　在此依中。依正混融。</span></p>
+
+			<p><span >　　　　　　　　　　　　　參而不雜。</span></p>
+
+			<p><span >　　　　　　　　　　　　　明依大涅槃。能建大義。</span></p>
+
+			<p><span >　　　　　　　　　　　　　故曰出生。</span></p>
+
+			<p><span >　　　　　　六。無染現染。眾生是正。居處是依。</span></p>
+
+			<p><span >　　　　　　　　　　　　　染違性淨。不言出生。<sub>12</sub></span></p>
+
+			<p><span >　　　　　　　　　　　　　妄無自體。還依真現。</span></p>
+
+			<p><span >四又以下。舉因顯廣。</span></p>
+
+			<p><span >　　　　　謂德廣難陳。故今總結。</span></p>
+
+			<p><span >　　　　　由佛力故。一念。頓包事理染淨一切法界。</span></p>
+
+			<p><span >　　　　　　　　　　況多念耶。</span></p>
+
+			<p><span >　　　　　然上充徧十方。即通局無礙。<sub>13</sub></span></p>
+
+			<p><span >　　　　　集菩薩眾。出佛神通。即攝入無礙。</span></p>
+
+			<p><span >　　　　　現生舍宅。即染淨無礙。</span></p>
+
+			<p><span >　　　　　悉包法界。廣陜無礙。</span></p>
+
+			<p><span >　　　　　一念即能。延促無礙。</span></p>
+
+			<p><span >　　　　　又集菩薩。因果無礙。</span></p>
+
+			<p><span >　　　　　出佛神通。依正無礙。</span></p>
+
+			<p><span >　　　　　十種宮殿。此應說之。<sub>14</sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="38*"/>
+
+	<col width="218*"/>
+
+	<tr valign="top">
+
+		<td width="15%" height="90" ><p>師子座嚴</p>
+
+		</td>
+
+		<td width="85%" ><p><span >第四。其師子下。師子座嚴。十句分四。<span lang="en-US">
+</span>初一總顯形勝。師子座者。人中師子處之。</span></p>
+
+			<p><span >　　　　　　　又說無畏之法故。得法空者何所畏哉。</span></p>
+
+			<p><span >　　空乃高而無上。深不可測。廣而無外。邊不可窮。<sub>15</sub></span></p>
+
+			<p><span >　　妙乃即事而真。好謂具德無缺。</span></p>
+
+			<p><span >二摩尼下。六句。體德圓備。</span></p>
+
+			<p><span >　　　　　一。座臺摩尼。即處正中。正可依處。</span></p>
+
+			<p><span >　　　　　　　　　　　　摩尼隨映有差。法空隨緣成異。</span></p>
+
+			<p><span >　　　　　　　　　　　　中道妙理。正是可依。</span></p>
+
+			<p><span >　　　　　二。周座華網。即外相無染。交映本空。</span></p>
+
+			<p><span >　　　　　三。淨寶為輪。輪謂臺之處中。周匝輪圍。</span></p>
+
+			<p><span >　　　　　　　　　　　　即具德周徧。</span></p>
+
+			<p><span >　　　　　四。華纓周垂。諸覺諸通。垂化周攝。<sub>16</sub></span></p>
+
+			<p><span >　　　　　五。寶嚴填飾。堂等略舉。</span></p>
+
+			<p><span >　　　　　　　凡諸總包。無處不嚴。故云備體。</span></p>
+
+			<p><span >　　　　　　　顯於法空。全收萬像。無事非理故。</span></p>
+
+			<p><span >　　　　　六。寶樹間飾。間上物象也。</span></p>
+
+			<p><span >　　　　　　　　　　　　即菩薩妙法樹。隨化分枝。<sub>17</sub></span></p>
+
+			<p><span >　　　　　　　隨因感果。並依無相。義曰周迴。</span></p>
+
+			<p><span >　　　　　　　凡聖相資。名為間列。</span></p>
+
+			<p><span >三摩尼光下。二句。妙用廣大。</span></p>
+
+			<p><span >　　　　　　一。淨寶出光。如雲涉入。法空亦爾。</span></p>
+
+			<p><span >　　　　　　　　　　　　　一一智中知一切法。</span></p>
+
+			<p><span >　　　　　　　　　　　　　一一法體顯一切智。<sub>18</sub></span></p>
+
+			<p><span >　　　　　　　　　　　　　為互照也。</span></p>
+
+			<p><span >　　　　　　二。主伴寶用。互相發揮。</span></p>
+
+			<p><span >　　　　　　　　謂佛化摩尼。能作佛事。</span></p>
+
+			<p><span >　　　　　　　　智論云。輪王寶珠。<sub>19</sub></span></p>
+
+			<p><span >　　　　　　　　　　　　但隨人意。能雨寶物。</span></p>
+
+			<p><span >　　　　　　　　　　　　輪王寶珠
+
+			天寶堪能隨天使令。</span></p>
+
+			<p><span >　　　　　　　　　　　　佛寶十方能作佛事。</span></p>
+
+			<p><span >　　　　　　　　　　　　菩薩寶珠亦能分作。</span></p>
+
+			<p><span >　　　　　　　　如文殊師利冠中
+
+			毗楞伽寶珠。<sub>20</sub></span></p>
+
+			<p><span >　　　　　　　　
+
+			十方諸佛。於中顯現。</span></p>
+
+			<p><span >　　　　　　　　今菩薩髻珠。即是其類。</span></p>
+
+			<p><span >　　　　　　　　下文雲集菩薩。髻珠亦爾。</span></p>
+
+			<p><span >　　　　　　　　用此嚴座者。<sub>21</sub></span></p>
+
+			<p><span >　　　　　　　　凡初成佛。皆一切諸佛。現形灌頂。</span></p>
+
+			<p><span >　　　　　　　　　　　　　　一切菩薩。親授敬養。</span></p>
+
+			<p><span >　　　　　　　　　　　　　故因果寶珠。俱來瑩燭。</span></p>
+
+			<p><span >　　　　　　　　如來從果起用。故云化現。</span></p>
+
+			<p><span >　　　　　　　　　　理圓解滿。義曰珠王。</span></p>
+
+			<p><span >　　　　　　　　菩薩心頂智照圓淨。故曰髻中妙寶。</span></p>
+
+			<p><span >　　　　　　　　　　　　寂照照寂。皆瑩淨照燭。</span></p>
+
+			<p><span >四復以下。一句。佛加廣演。</span></p>
+
+			<p><span >　　　　　佛境如空。故云廣大。有感斯至。為無不及。<sub>22</sub></span></p>
+
+			<p><span >　　　　　顯教皆從法空所流。是故所流。還周法界。<sub>23</sub></span></p>
+
+			<p><span >　　　　　非智不顯。故云佛力。</span></p>
+
+			<p><span >顯處嚴竟。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+
+
+

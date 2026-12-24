@@ -1,0 +1,2137 @@
+
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="23*"/>
+
+	<col width="38*"/>
+
+	<col width="174*"/>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="8%" height="1" ><p><span >先彰</span></p>
+
+			<p><span >大意</span></p>
+
+		</td>
+
+		<td rowspan="2" width="9%" ><p><span >躡前</span></p>
+
+			<p><span >徵起</span></p>
+
+		</td>
+
+		<td width="15%" ><p><span >對標主</span></p>
+
+		</td>
+
+		<td width="68%" ><p><span >第五。爾時世尊下。明教主難思。<sub>p11</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="15%" ><p><span >別明時分</span></p>
+
+		</td>
+
+		<td width="68%" ><p><span ><b>前但云佛。未顯是何身佛。</b><sub><span ><b>1</b></span></sub></span></p>
+
+			<p><span >又但云。始成正覺。未知成相云何。</span></p>
+
+			<p><span >　　　　故今顯之。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="9%" ><p><span >總答</span></p>
+
+		</td>
+
+		<td width="15%" ><p><span >答前佛</span></p>
+
+		</td>
+
+		<td width="68%" ><p><span >謂具十種深廣功德。</span></p>
+
+			<p><span >即是遮那十種無盡法界身雲。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="15%" ><p><span >答其成相</span></p>
+
+		</td>
+
+		<td width="68%" ><p><span >徧於法界成正覺也。</span></p>
+
+			<p><span >非權應身。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="21*"/>
+
+	<col width="23*"/>
+
+	<col width="211*"/>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="8%" ><p><span >開章</span></p>
+
+		</td>
+
+		<td colspan="2" width="92%" ><p><span >文分為二。先總後別。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >當相</span></p>
+
+			<p><span >以辨</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span ><b>今初總辨。即菩提身。</b><sub><span ><b>2</b></span></sub></span></p>
+
+			<p><span >　　　　　具無盡德。為世所尊。</span></p>
+
+			<p><span >　　　　　座相現時。身即安處。智處諸法。無前後故。</span></p>
+
+			<p><span >　　　　　於一切法。示所覺境。即二諦三諦無盡法也。</span></p>
+
+			<p><span >　　　　　成最正覺。示能覺智。</span></p>
+
+			<p><span >　　　　　　　　　　開悟稱覺。離倒為正。</span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　　　　　　　　　</b></span><b>至極名最。獲得名成。</b></span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　　　　</b></span><b>此當相解。</b></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >寄對</span></p>
+
+			<p><span >以釋</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span ><b>若揀別者。</b><sub><span ><b>3</b></span></sub></span></p>
+
+			<p><span >凡夫倒惑。佛覺重昏。</span></p>
+
+			<p><span >二乘雖覺。不名為正。但知法有。未知法空。</span></p>
+
+			<p><span ><b>　　　　　　　　　　但悟我空。未知我有。</b><sub><span ><b>4</b></span></sub></span></p>
+
+			<p><span ><b>　　　　　　　　　　有厭生死。空該涅槃。</b><sub><span ><b>5</b></span></sub></span></p>
+
+			<p><span ><b>　　　　　　　　　　顛倒未除。豈得稱正。</b><sub><span ><b>6</b></span></sub></span></p>
+
+			<p><span >　　　　　　　　　　設許稱正。亦未名最。<sub><span >7</span></sub></span></p>
+
+			<p><span ><b>菩薩雖正。有上有修。不得稱最。</b><sub><span ><b>8</b></span></sub></span></p>
+
+			<p><span ><b>　　　　　設位極稱最。亦未得名成。</b><sub><span ><b>9</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >結歸</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span ><b>我佛獨能。故云成最正覺。</b><sub><span ><b>10</b></span></sub></span></p>
+
+			<p><span >　　　　　謂如量如理。了了究竟。</span></p>
+
+			<p><span ><b>　　　　　已出微細所知障故。</b><sub><span ><b>11</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" height="314" ><p>別釋</p>
+
+		</td>
+
+		<td width="92%" ><p><span >後智入下。別中。即約十德。別顯十身。</span></p>
+
+			<p><span ><b>文即分十。一
+
+			 三業普周。</b><sub>12</sub></span></p>
+
+			<p><span ><i><b>　　　　　</b></i><b>二
+
+			 威勢超勝。</b></span></p>
+
+			<p><span ><i><b>　　　　　</b></i><b>三
+
+			 福德深廣。</b></span></p>
+
+			<p><span ><i><b>　　　　　</b></i><b>四
+
+			 隨意受生。</b></span></p>
+
+			<p><span ><i><b>　　　　　</b></i><b>五
+
+			 相好周圓。</b></span></p>
+
+			<p><span ><i><b>　　　　　</b></i><b>六
+
+			 願身演法。</b></span></p>
+
+			<p><span ><i><b>　　　　　</b></i><b>七
+
+			 化身自在。</b></span></p>
+
+			<p><span ><i><b>　　　　　</b></i><b>八
+
+			 法身彌綸。</b></span></p>
+
+			<p><span ><i><b>　　　　　</b></i><b>九
+
+			 智身窮性相之源。</b></span></p>
+
+			<p><span ><i><b>　　　　　</b></i><b>十
+
+			 力持身持自他依正。</b></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="92%" ><p><font color="#ff0000"><span >一
+
+			 三業普周。<i><b>　</b></i>二
+
+			 威勢超勝。<i><b>　</b></i>三
+
+			 福德深廣。</span></font></p>
+
+			<p><font color="#ff0000"><span >四
+
+			 隨意受生。<i><b>　</b></i>五
+
+			 相好周圓。<i><b>　</b></i>六
+
+			 願身演法。</span></font></p>
+
+			<p><font color="#ff0000"><span >七
+
+			 化身自在。<i><b>　</b></i>八
+
+			 法身彌綸。<i><b>　</b></i>九
+
+			 智身窮性相之源。</span></font></p>
+
+			<p><font color="#ff0000"><span >十
+
+			 力持身持自他依正。</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="45*"/>
+
+	<col width="21*"/>
+
+	<col width="190*"/>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="17%" height="6" ><p><span >初
+
+			三業普周</span></p>
+
+		</td>
+
+		<td colspan="2" width="83%" ><p><span >今初。即別顯菩提身之相也。</span></p>
+
+			<p><span >　　　以成菩提時。得無量清淨三輪故。</span></p>
+
+			<p><span >文中。先法後喻。</span></p>
+
+			<p><span >　　　法中三。先意。次身。後語。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >法分</span></p>
+
+		</td>
+
+		<td width="74%" ><p><font color="#ff0000"><span >意業</span></font></p>
+
+			<p><font color="#ff0000"><span >身業</span></font></p>
+
+			<p><font color="#ff0000"><span >語業</span></font></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="2" width="83%" ><p><font color="#ff0000"><span >喻分</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="23*"/>
+
+	<col width="21*"/>
+
+	<col width="51*"/>
+
+	<col width="139*"/>
+
+	<tr valign="top">
+
+		<td rowspan="5" width="8%" ><p><span >意業</span></p>
+
+		</td>
+
+		<td width="9%" ><p><span >總標</span></p>
+
+		</td>
+
+		<td colspan="3" width="83%" ><p><span ><b>今初意業。即釋上成正覺言。</b><sub><span ><b>13</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="9%" ><p><span >別釋</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >略釋</span></p>
+
+		</td>
+
+		<td colspan="2" width="74%" ><p><span >前云。於一切法。此云三世。乃橫豎影略耳。</span></p>
+
+			<p><span >智入平等。是正覺成也。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >廣釋</span></p>
+
+		</td>
+
+		<td width="20%" ><p><span >能入之智</span></p>
+
+		</td>
+
+		<td width="54%" ><p><span >智即二智。三智。四智。無障礙智。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="20%" ><p><span >別明智入之相</span></p>
+
+		</td>
+
+		<td width="54%" ><p><font color="#ff0000"><span >二智</span></font></p>
+
+			<p><font color="#ff0000"><span >三智</span></font></p>
+
+			<p><font color="#ff0000"><span >無障礙智</span></font></p>
+
+			<p><font color="#ff0000"><span >四智</span></font></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="4" width="92%" ><p><font color="#ff0000"><span >總結</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >二智</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span ><b>二智者。即如理。如量也。</b><sub><span ><b>14</b></span></sub></span></p>
+
+			<p><span >此復有二。<b>一以如量智達俗。名入三世。</b><sub><span ><b>15</b></span></sub></span></p>
+
+			<p><span >　<i><b>　　　　　</b></i>以如理智證真。名悉平等。</span></p>
+
+			<p><span >　　　<i><b>　　　</b></i>故佛地論云。『以二智覺二諦』是也。</span></p>
+
+			<p><span >　　<i><b>　　　</b></i>二者。證差別性即無差別。故三世即平等。</span></p>
+
+			<p><span ><b>　　　</b><i><b>　　</b></i><b>　</b><i><b>　</b></i><b>　</b><b>瑜伽云。『如其勝義。覺諸法故。名等正覺』</b><sub><span ><b>16</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="23*"/>
+
+	<col width="211*"/>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" height="3" ><p><span >三智</span></p>
+
+		</td>
+
+		<td colspan="2" width="92%" ><p><span >言三智者。即俗智。真智。中道智也。</span></p>
+
+			<p><span >此亦二義。<b>一真俗互泯。雙遮辨中。則三世平等。</b><sub><span ><b>17</b></span></sub></span></p>
+
+			<p><span >　　<i><b>　　　　　　　　　</b></i>二相兩亡。方為智入。</span></p>
+
+			<p><span ><b>　　</b><i><b>　　　</b></i><b>二真俗雖即。而不壞相。</b><sub><span ><b>18</b></span></sub></span></p>
+
+			<p><span ><b>　　</b><i><b>　　　　　　　　</b></i><b>　</b><b>即雙照明中。</b></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="9%" ><p><span >結成</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span ><b>此二。覺三諦之境。</b><sub><span ><b>19</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="35*"/>
+
+	<col width="20*"/>
+
+	<col width="201*"/>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="14%" ><p><span >無障礙智</span></p>
+
+		</td>
+
+		<td colspan="2" width="86%" ><p><span ><b>境既雙泯而雙現。智亦寂照而雙流。</b><sub><span ><b>20</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >結成</span></p>
+
+		</td>
+
+		<td width="79%" ><p><span ><b>謂無障礙智。覺無障礙境。為正覺也。</b><sub><span ><b>21</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="22*"/>
+
+	<col width="21*"/>
+
+	<col width="192*"/>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="8%" ><p><span >四智</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總標</span></p>
+
+		</td>
+
+		<td colspan="2" width="83%" ><p><span ><b>言四智者。即圓鏡等四智也。</b><sub><span ><b>22</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >會釋</span></p>
+
+			<p><span >經文</span></p>
+
+		</td>
+
+		<td colspan="2" width="83%" ><p><span ><b>通緣三世境故。並入三世。</b><sub><span ><b>23</b></span></sub></span></p>
+
+			<p><span >　　　　　　　言平等者。<b>鏡智離分別。故依持平等。</b></span></p>
+
+			<p><span ><b>　　　　　　　平等性智。證平等性故。</b><sub><span ><b>24</b></span></sub></span></p>
+
+			<p><span ><b>　　　　　　　妙觀察智。觀察平等。</b><sub><span ><b>25</b></span></sub></span></p>
+
+			<p><span ><b>　　　　　　　成所作智。普利平等。</b><sub><span ><b>26</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >歎勝</span></p>
+
+		</td>
+
+		<td width="75%" ><p><span ><b>四智圓融。一句攝盡。</b><sub><span ><b>27</b></span></sub></span></p>
+
+			<p><span >下身語等。皆是四智之所發現。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >通妨</span></p>
+
+		</td>
+
+		<td colspan="2" width="83%" ><p><span ><b>四智圓融。無二性故。</b><sub><span ><b>28</b></span></sub></span></p>
+
+			<p><span >修生本有。非一異故。</span></p>
+
+			<p><span >不失經宗。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >總結</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span ><b>然上能覺。即成上菩提。</b><sub><span ><b>29</b></span></sub></span></p>
+
+			<p><span >就其所覺。即法身也。</span></p>
+
+			<p><span >理智無二。為真法身。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="22*"/>
+
+	<col width="21*"/>
+
+	<col width="192*"/>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="8%" ><p><span >身業</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總明</span></p>
+
+		</td>
+
+		<td colspan="2" width="83%" ><p><span ><b>二其身下。身業也。</b><sub><span ><b>30</b></span></sub></span></p>
+
+			<p><span >　<b>　　　　</b>通三世間。故云一切。</span></p>
+
+			<p><span >　<b>　　　　</b>此正覺身。以是十身之總故。</span></p>
+
+			<p><span >　<b>　　　　</b>此其身。通於三身十身。無不充滿。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >別釋</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >隨相</span></p>
+
+			<p><span >各別</span></p>
+
+			<p><span >徧</span></p>
+
+		</td>
+
+		<td width="75%" ><p><span ><b>法身普徧。世所同依故。</b><sub><span ><b>31</b></span></sub></span></p>
+
+			<p><span >智身證理。如理徧故。</span></p>
+
+			<p><span >色身無礙。亦同理徧。</span></p>
+
+			<p><span ><b>　　　　　並是圓徧。而非分徧。</b><sub><span ><b>32</b></span></sub></span></p>
+
+			<p><span >　　　　　謂一切世間。一一纖塵等處。</span></p>
+
+			<p><span >　　　　　　佛皆圓滿。總看亦現。別看亦現。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >圓融</span></p>
+
+			<p><span >總攝</span></p>
+
+			<p><span >徧</span></p>
+
+		</td>
+
+		<td width="75%" ><p><span ><b>又國土等。即是我身土等。體外無別我故。</b><sub><span ><b>33</b></span></sub></span></p>
+
+			<p><span >我即土等。我之體外無土等故。</span></p>
+
+			<p><span >餘一一身。互望融攝。猶多燈光。各互相徧。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="235*"/>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >語業</span></p>
+
+		</td>
+
+		<td width="92%" ><p><span >三其音下。語業也。順有三義。</span></p>
+
+			<p><span >　<b>　　　　</b>一順異類言音。經云。</span></p>
+
+			<p><span >　　　　　　　　<b>　　　　</b>『一切眾生語言法。</span></p>
+
+			<p><span ><b>　　　　　　　　　　　　　</b>一言演說盡無餘』故。</span></p>
+
+			<p><span >　<b>　　　　</b>二順所宜說法。『如來於一語言中。</span></p>
+
+			<p><span ><b>　　　　　　　　　　　　　</b>演說無邊契經海』故。</span></p>
+
+			<p><span >　<b>　　　　</b>三則順徧。『佛以一妙音。</span></p>
+
+			<p><span ><b>　　　　　　　　　　　</b>周聞十方國』故。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="21*"/>
+
+	<col width="22*"/>
+
+	<col width="21*"/>
+
+	<col width="192*"/>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="8%" ><p><span >喻分</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總明</span></p>
+
+			<p><span >大意</span></p>
+
+		</td>
+
+		<td colspan="2" width="83%" ><p><span ><b>二譬如下。喻顯。通喻三業。</b><sub><span ><b>34</b></span></sub></span></p>
+
+			<p><span ><b><sub><span >　　　　　　　　　</span></sub>然佛三業。非喻能喻。唯虛空真如。略可顯示。</b></span></p>
+
+			<p><span ><b>　　　　　　　　　　</b><b>更以餘喻。便為謗佛。</b></span></p>
+
+			<p><span ><b>　　　　　　　　　　</b><b>然虛空喻。有同不同。</b><sub><span ><b>35</b></span></sub></span></p>
+
+			<p><span >　　　　　<b>　　　　</b><b>　</b>故下經云。『解如來身非如虛空。</span></p>
+
+			<p><span >　　　　<b>　　　　　　　　　　　　</b>一切妙法所圓滿』等。</span></p>
+
+			<p><span >　　　　　　　　　　<b>　　　　　</b>　此顯不同。</span></p>
+
+			<p><span >　　　　　<b>　　　　　</b><b>今分取同義。同義多種。</b></span></p>
+
+			<p><span ><b>　　　　　　　　　　如下十忍品。</b><sub><span ><b>36</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="8%" ><p><span >開章</span></p>
+
+			<p><span >別釋</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >總顯</span></p>
+
+			<p><span >喻相</span></p>
+
+		</td>
+
+		<td width="75%" ><p><span ><b>今有二喻。開成四義。</b><sub><span ><b>37</b></span></sub></span></p>
+
+			<p><span ><b>　　　　　</b><b>一含攝喻。兼無分別義。</b></span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　　</b></span><span lang="zh-TW"><b>　　</b></span><b>二普徧喻。兼徧入義。</b></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >喻其</span></p>
+
+			<p><span >所喻</span></p>
+
+		</td>
+
+		<td width="75%" ><p><font color="#ff0000"><span >喻意業</span></font></p>
+
+			<p><font color="#ff0000"><span >喻身業</span></font></p>
+
+			<p><font color="#ff0000"><span >喻語業</span></font></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="2" width="83%" ><p><font color="#ff0000"><span >結示有歸</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="29*"/>
+
+	<col width="21*"/>
+
+	<col width="28*"/>
+
+	<col width="178*"/>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="11%" ><p><span >喻意業</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >引經</span></p>
+
+			<p><span >總釋</span></p>
+
+		</td>
+
+		<td colspan="2" width="81%" ><p><span ><b>以此四喻。喻意業者。</b><sub><span ><b>38</b></span></sub></span></p>
+
+			<p><span >下經云。『佛智廣大同虛空』故。此總喻也。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >隨相</span></p>
+
+			<p><span >別明</span></p>
+
+		</td>
+
+		<td width="11%" ><p><span >喻二智</span></p>
+
+		</td>
+
+		<td width="70%" ><p><span ><b>量智。包含而普徧。</b><sub><span ><b>39</b></span></sub></span></p>
+
+			<p><span >理智。無分別而證入。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="11%" ><p><span >喻四智</span></p>
+
+		</td>
+
+		<td width="70%" ><p><font color="#ff0000"><span >初喻喻於鏡平</span></font></p>
+
+			<p><font color="#ff0000"><span >後喻喻後二智</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="29*"/>
+
+	<col width="21*"/>
+
+	<col width="28*"/>
+
+	<col width="35*"/>
+
+	<col width="144*"/>
+
+	<tr valign="top">
+
+		<td rowspan="5" width="11%" height="16" ><p><span >初喻喻</span></p>
+
+			<p><span >於鏡平</span></p>
+
+		</td>
+
+		<td rowspan="4" width="8%" ><p><span >別釋</span></p>
+
+			<p><span >喻相</span></p>
+
+		</td>
+
+		<td rowspan="2" width="11%" ><p><span >喻鏡智</span></p>
+
+		</td>
+
+		<td width="14%" ><p><span >先引唯識</span></p>
+
+			<p><span >證包含義</span></p>
+
+		</td>
+
+		<td width="56%" ><p><span >又大圓鏡智。<sub><span >40</span></sub></span></p>
+
+			<p><span >　『純淨圓德。現種依持。</span></p>
+
+			<p><span >　　能現能生身土智影』</span></p>
+
+			<p><span >　　即含攝義。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p><span >後引當經</span></p>
+
+			<p><span >雙證二義</span></p>
+
+		</td>
+
+		<td width="56%" ><p><span >下經云。</span></p>
+
+			<p><span >　『菩提智。</span></p>
+
+			<p><span >　　普現一切眾生心念根欲等。<sub><span >41</span></sub></span></p>
+
+			<p><span >　　而無所現』</span></p>
+
+			<p><span ><b>　　</b><b>無所現。言無有分別。</b><sub><span ><b>42</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="11%" ><p><span >喻平等</span></p>
+
+		</td>
+
+		<td width="14%" ><p><span >引唯識</span></p>
+
+		</td>
+
+		<td width="56%" ><p><span ><b>平等性智。觀一切法。自他有情。</b><sub><span ><b>43</b></span></sub></span></p>
+
+			<p><span >　　　　　悉皆平等。</span></p>
+
+			<p><span >　　　　　<b>亦無分別。</b><sub><span ><b>44</b></span></sub></span></p>
+
+			<p><span ><b>無分別。言顯無差別。</b><sub><span ><b>45</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p><span >引當經</span></p>
+
+		</td>
+
+		<td width="56%" ><p><span >故下經云。</span></p>
+
+			<p><span >　<b>『於一切義。無所觀察』等。</b><sub><span ><b>46</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >總結</span></p>
+
+			<p><span >喻意</span></p>
+
+		</td>
+
+		<td colspan="3" width="81%" ><p><span ><b>是以。太虛能含眾像。眾像不能含太虛。</b><sub><span ><b>47</b></span></sub></span></p>
+
+			<p><span >　　　太虛不分別眾像。眾像乃差別太虛。</span></p>
+
+			<p><span >以況。我法不能容佛智。佛智乃能容我法。</span></p>
+
+			<p><span >　　　有我法者。分別如來。</span></p>
+
+			<p><span >　　　是如來者。不分別我法。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="27*"/>
+
+	<col width="21*"/>
+
+	<col width="21*"/>
+
+	<col width="21*"/>
+
+	<col width="165*"/>
+
+	<tr valign="top">
+
+		<td rowspan="5" width="11%" ><p><span >後喻喻</span></p>
+
+			<p><span >後二智</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >唯識</span></p>
+
+		</td>
+
+		<td colspan="3" width="81%" ><p><span ><b>二普徧喻中。</b><sub><span ><b>48</b></span></sub></span></p>
+
+			<p><span ><sub>　　</sub><b>妙觀察智。無不徧知。即普徧義。</b></span></p>
+
+			<p><span ><b>　成所作智。曲成無遺。即隨入義。</b><sub><span ><b>49</b></span></sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="8%" ><p><span >當經</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >先釋</span></p>
+
+			<p><span >普徧</span></p>
+
+		</td>
+
+		<td colspan="2" width="73%" ><p><span >又下經云。</span></p>
+
+			<p><span >　　<b>『佛智廣大同虛空。普徧一切眾生心』</b><sub><span ><b>50</b></span></sub></span></p>
+
+			<p><span >　　　此即智體徧。</span></p>
+
+			<p><span >　　『悉了世間諸妄想』</span></p>
+
+			<p><span >　　　此約智用徧。</span></p>
+
+			<p><span >又云。『得一切法界等心』</span></p>
+
+			<p><span >　　　　此約證徧。</span></p>
+
+			<p><span >　　　『智性全同於色性故』</span></p>
+
+			<p><span >　　　　此約理徧。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >後釋</span></p>
+
+			<p><span >隨入</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >正釋</span></p>
+
+		</td>
+
+		<td width="65%" ><p><span ><b>云何徧入。不壞能所。有證知故。</b><sub>51</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >引證</span></p>
+
+		</td>
+
+		<td width="65%" ><p><span ><b>故下經云。『世間諸國土。一切皆隨入。</b><sub>52</sub></span></p>
+
+			<p><span >　　　　　　智身無有色。非彼所能見』</span></p>
+
+			<p><span ><b>由隨於如。即入無所入。故云平等。</b><sub>53</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="4" width="89%" ><p><font color="#ff0000"><span >結成喻意</span></font></p>
+
+			<p><font color="#ff0000"><span >總結難思</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="35*"/>
+
+	<col width="22*"/>
+
+	<col width="36*"/>
+
+	<col width="163*"/>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="14%" ><p><span >結成喻意</span></p>
+
+		</td>
+
+		<td rowspan="2" width="8%" ><p><span >結喻</span></p>
+
+		</td>
+
+		<td width="14%" ><p><span >結徧入義</span></p>
+
+		</td>
+
+		<td width="64%" ><p><span ><b>是以虛空徧入國土。</b><sub>54</sub></span></p>
+
+			<p><span ><b>　</b><b>　</b><b>國土不徧入虛空。</b></span></p>
+
+			<p><span ><b>　　</b><b>有國土處。必有虛空。</b></span></p>
+
+			<p><span ><b>　　</b>有虛空處。或無國土。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p><span >結平等隨</span></p>
+
+			<p><span >入義</span></p>
+
+		</td>
+
+		<td width="64%" ><p><span >　　虛空之於國土。平等隨入。</span></p>
+
+			<p><span >　　國土之於虛空。自有彼此。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >法合</span></p>
+
+		</td>
+
+		<td width="14%" ><p><span >先合徧入</span></p>
+
+		</td>
+
+		<td width="64%" ><p><span ><b>虛空可喻佛智。國土可喻三世。</b><sub>55</sub></span></p>
+
+			<p><span >三世有處。佛智必在其中。</span></p>
+
+			<p><span >佛智知處。三世或無其體。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="14%" ><p><span >後合隨入</span></p>
+
+		</td>
+
+		<td width="64%" ><p><span ><b>佛智之於三世。平等隨入。</b><sub>56</sub></span></p>
+
+			<p><span ><b>三世之於佛智。自有始終。</b></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="35*"/>
+
+	<col width="22*"/>
+
+	<col width="200*"/>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="14%" ><p><span >總結難思</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >隨入</span></p>
+
+			<p><span >義結</span></p>
+
+		</td>
+
+		<td width="78%" ><p><span ><b>此猶。約不二而二說耳。</b><sub>57</sub></span></p>
+
+			<p><span >若二而不二。國土。虛空。三世。佛智。同一性故。</span></p>
+
+			<p><span ><b>　　　　　　</b>皆互相入。舉一全收。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >例於</span></p>
+
+			<p><span >普徧</span></p>
+
+		</td>
+
+		<td width="78%" ><p><span ><b>普徧亦然。</b><sub>58</sub></span></p>
+
+			<p><span ><b>三世間圓融。則言思道斷。</b><sub>59</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >總結</span></p>
+
+			<p><span >二喻</span></p>
+
+		</td>
+
+		<td width="78%" ><p><span ><b>故名。佛智為不思議也。</b><sub>60</sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="28*"/>
+
+	<col width="22*"/>
+
+	<col width="206*"/>
+
+	<tr valign="top">
+
+		<td rowspan="5" width="11%" height="4" ><p><span >喻身業</span></p>
+
+		</td>
+
+		<td colspan="2" width="89%" ><p><span ><b>次以二喻。喻身業者。</b><sub>61</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >釋含</span></p>
+
+			<p><span >攝義</span></p>
+
+		</td>
+
+		<td width="81%" ><p><span >一毛尚容法界。全分必含眾像。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >證前</span></p>
+
+			<p><span >含攝</span></p>
+
+			<p><span >兼無</span></p>
+
+			<p><span >分別</span></p>
+
+		</td>
+
+		<td width="81%" ><p><span ><b>出現。身業第二喻云。</b><sub>62</sub></span></p>
+
+			<p><span ><b>　　　</b><b>『譬如虛空。寬廣非色。而能顯現一切諸色。</b></span></p>
+
+			<p><span ><b>　　　　　　　　　</b><b>而彼虛空無有分別。亦無戲論』</b></span></p>
+
+			<p><span >合云。『如來身亦復如是。</span></p>
+
+			<p><span >　　　　一切眾生諸善根業皆得成就』</span></p>
+
+			<p><span >　　　　即含攝義。</span></p>
+
+			<p><span >　　　『而如來身無有分別』</span></p>
+
+			<p><span >　　　　即第二義。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >釋普</span></p>
+
+			<p><span >徧義</span></p>
+
+		</td>
+
+		<td width="81%" ><p><span ><b>『佛身充滿於法界』即普徧義。</b><sub>63</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >普徧</span></p>
+
+			<p><span >隨入</span></p>
+
+		</td>
+
+		<td width="81%" ><p><span ><b>又云。『譬如虛空。</b><sub>64</sub></span></p>
+
+			<p><span ><b>　　</b><b>　　</b><b>徧至一切色非色處。</b><b>非至非不至』</b></span></p>
+
+			<p><span >　　　『如來身亦復如是』</span></p>
+
+			<p><span >　　　『徧一切法』『一切國土』等。</span></p>
+
+			<p><span >　　　　即普徧義。</span></p>
+
+			<p><span >　　　亦『非至非不至』</span></p>
+
+			<p><span >　　　　　即平等隨入義。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="29*"/>
+
+	<col width="38*"/>
+
+	<col width="190*"/>
+
+	<tr valign="top">
+
+		<td rowspan="5" width="11%" ><p><span >喻語業</span></p>
+
+		</td>
+
+		<td colspan="2" width="89%" ><p><span ><b>次以四義。喻語業者。</b><sub>65</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="15%" ><p><span >證含攝義</span></p>
+
+		</td>
+
+		<td width="74%" ><p><span >如來於一語言中。具一切語言故。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="15%" ><p><span >無分別義</span></p>
+
+		</td>
+
+		<td width="74%" ><p><span ><b>舍支。天鼓無心出故。</b><sub>66</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="15%" ><p><span >證普徧義</span></p>
+
+		</td>
+
+		<td width="74%" ><p><span >如來音聲無不至故。<sub>67</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="15%" ><p><span >平等隨入</span></p>
+
+		</td>
+
+		<td width="74%" ><p><span ><b>『應知如來音聲無斷絕。普入法界故』</b><sub>68</sub></span></p>
+
+			<p><span ><b>又云。『如來音聲無邪曲』即平等義。</b><sub>69</sub></span></p>
+
+			<p><span >　　　『隨其信解令歡喜』故即隨入義。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+	<col width="35*"/>
+
+	<col width="221*"/>
+
+	<tr valign="top">
+
+		<td width="14%" ><p><span >結示有歸</span></p>
+
+		</td>
+
+		<td width="86%" ><p><span ><b>以空一喻。徧喻三業。</b><sub>70</sub></span></p>
+
+			<p><span ><b>　　　　　</b><b>故云。『正覺得無量清淨三輪』</b></span></p>
+
+			<p><span >　　　　　明文昭然。非是穿鑿。</span></p>
+
+			<p><span >菩提身竟。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="45*"/>
+
+	<col width="21*"/>
+
+	<col width="21*"/>
+
+	<col width="169*"/>
+
+	<tr valign="top">
+
+		<td rowspan="4" width="17%" ><p><span >二
+
+			威勢超勝</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >標章</span></p>
+
+		</td>
+
+		<td colspan="2" width="74%" ><p><span ><b>第二。身恒下。威勢身超勝。</b><sub>71</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >引論</span></p>
+
+			<p><span >總釋</span></p>
+
+		</td>
+
+		<td colspan="2" width="74%" ><p><span >謂『隨諸有情所樂。示現受用身土。影像差別』</span></p>
+
+			<p><span >無不周徧。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="8%" ><p><span >牒經</span></p>
+
+			<p><span >別釋</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >義引</span></p>
+
+			<p><span >四身</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span ><b>言一切道場者。略有十種。</b><sub>72</sub></span></p>
+
+			<p><span ><b>　　　</b><b>一智身。徧坐法性道場。</b><sub>73</sub></span></p>
+
+			<p><span ><b>　　　</b><b>二法身。非坐而坐道場。</b><sub>74</sub></span></p>
+
+			<p><span ><b>　　　</b><b>三法門身。安坐萬行道場。</b><sub>75</sub></span></p>
+
+			<p><span ><b>　　　</b><b>四幻化身。安坐水月道場。</b><sub>76</sub></span></p>
+
+			<p><span >　　　此四義便故來。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="2" width="74%" ><p><font color="#ff0000"><span >別釋十身</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="36*"/>
+
+	<col width="21*"/>
+
+	<col width="198*"/>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="14%" height="55" ><p><span >別釋十身</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >正辨</span></p>
+
+		</td>
+
+		<td width="77%" ><p><span ><b>若正約威勢身。</b><sub>77</sub></span></p>
+
+			<p><span >略辨六類道場。</span></p>
+
+			<p><span ><b>　　</b><b>一
+
+			徧一切同類世界道場。如名號品等說。</b><sub>78</sub></span></p>
+
+			<p><span ><b>　　</b>二
+
+			一切異類世界。謂樹形等。如世界成就品。</span></p>
+
+			<p><span ><b>　　</b>三
+
+			一切世界種中。</span></p>
+
+			<p><span ><b>　　</b>四
+
+			一切世界海中。並如華藏品說。</span></p>
+
+			<p><span ><b>　　</b>五
+
+			一切微塵中。文云。『如於此會見佛坐。</span></p>
+
+			<p><span >　　　　　　　　　　　<b>　</b><b>　</b><b>
+
+			</b>一切塵中亦如是』等。</span></p>
+
+			<p><span ><b>　　</b>六
+
+			剎塵帝網無盡道場。</span></p>
+
+			<p><span >　　并前十種。故云一切。</span></p>
+
+			<p><span ><b>言。菩薩眾中威光赫奕者。正顯威勢超勝。</b><sub>79</sub></span></p>
+
+			<p><span ><span lang="zh-TW"><b>　　</b></span><b>勝於勝者故。獨言菩薩。非不超餘。</b></span></p>
+
+			<p><span >　　如日輪出。照明世界。約喻以顯。</span></p>
+
+			<p><span ><b>　　　　　　</b><span lang="zh-TW"><b>　</b></span><b>映山出沒。無隱顯故。</b><sub>80</sub></span></p>
+
+			<p><span >　　　　　　<span lang="zh-TW"><b>　</b></span>處處全現。無異體故。</span></p>
+
+			<p><span >　　　　　　<span lang="zh-TW"><b>　</b></span>喻徧坐道場。</span></p>
+
+			<p><span >　　<b>大明流空。餘輝掩耀。赫日之照。難究其涯。</b><sub>81</sub></span></p>
+
+			<p><span >　　喻彼威光。超映菩薩。菩薩不能測也。<sub>82</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >通妨</span></p>
+
+		</td>
+
+		<td width="77%" ><p><span ><b>既云照世。則終益生盲。先照高山。獨言菩薩。</b><sub>82</sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="46*"/>
+
+	<col width="210*"/>
+
+	<tr valign="top">
+
+		<td width="18%" ><p><span >三
+
+			福德深廣</span></p>
+
+		</td>
+
+		<td width="82%" ><p><span >第三。三世下。福德身深廣。</span></p>
+
+			<p><span ><b>　　　　　　　</b>三世佛德。昔皆徧學。</span></p>
+
+			<p><span ><b>　　　　　　　</b><b>今三際已斷。垢習斯亡。故眾福皆淨。</b><sub>83</sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="45*"/>
+
+	<col width="211*"/>
+
+	<tr valign="top">
+
+		<td width="17%" ><p><span >四
+
+			隨意受生</span></p>
+
+		</td>
+
+		<td width="83%" ><p><span ><b>第四。而恒下。隨意受生。</b><sub>84</sub></span></p>
+
+			<p><span ><b>　　　　　　　</b>一隨他意。處處受生。</span></p>
+
+			<p><span >　　　　　　　二隨自意。能無不生。</span></p>
+
+			<p><span ><b>　　　　　　　</b><b>謂慈悲般若。恒共相應。</b><sub>85</sub></span></p>
+
+			<p><span ><b>　</b><b>　　　　　　　</b><b>感而遂通。窮未來際。</b><sub>86</sub></span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="46*"/>
+
+	<col width="210*"/>
+
+	<tr valign="top">
+
+		<td width="18%" ><p><span >五
+
+			相好莊嚴</span></p>
+
+		</td>
+
+		<td width="82%" ><p><span >第五。無邊色下。相好莊嚴身。</span></p>
+
+			<p><span ><b>　　　</b>色無盡故。名色無邊。</span></p>
+
+			<p><span ><b>　　　</b>十蓮華藏微塵數相。名相無邊。而皆稱真。</span></p>
+
+			<p><span ><b>　　　</b>則一一無邊諸相。隨好放光。</span></p>
+
+			<p><span ><b>　　　</b>常光皆稱法界。故云圓滿。</span></p>
+
+			<p><span ><b>　　　</b>廣處陜處皆圓現故。名無差別。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="584" cellpadding="0" cellspacing="0" >
+
+		<col width="102"/>
+
+		<col width="50"/>
+
+		<col width="430"/>
+
+		<tr valign="top">
+
+			<td rowspan="3" width="102" ><p><span >六
+
+				願身演法</span></p>
+
+			</td>
+
+			<td width="50" ><p><span >標示</span></p>
+
+				<p><span >大意</span></p>
+
+			</td>
+
+			<td width="430" ><p><span >第六。演一切法。如布大雲。</span></p>
+
+				<p><span ><b>　　　</b><b>即願身演法。</b><sub>87</sub></span></p>
+
+				<p><span ><b>　　</b><b>　</b>謂雨大法雨。斷一切疑。</span></p>
+
+			</td>
+
+		</tr>
+
+		<tr valign="top">
+
+			<td width="50" ><p><span >引文</span></p>
+
+				<p><span >證成</span></p>
+
+			</td>
+
+			<td width="430" ><p><span >故下經云。『毘盧遮那佛。願力周法界。</span></p>
+
+				<p><span >　　　　　　一切國土中。恒轉無上輪』</span></p>
+
+			</td>
+
+		</tr>
+
+		<tr valign="top">
+
+			<td width="50" ><p><span >牒經</span></p>
+
+				<p><span >委釋</span></p>
+
+			</td>
+
+			<td width="430" ><p><span >然經二句。上法下喻。文含多意。</span></p>
+
+				<p><span >一雲喻於身。雨為說法。法喻影略。</span></p>
+
+				<p><span ><b>又先興慈雲。後霔法雨。</b><sub>88</sub></span></p>
+
+				<p><span ><b>　</b><b>一雲一雨。所潤不同。</b><sub>89</sub></span></p>
+
+				<p><span ><b>亦隨物機宜。雲雨各異。</b><sub>90</sub></span></p>
+
+				<p><span ><b>　</b><b>掩塵蔽日。普覆無心等。</b><sub>91</sub></span></p>
+
+			</td>
+
+		</tr>
+
+	</table>
+<table width="581" cellpadding="0" cellspacing="0">
+
+		<col width="105"/>
+
+		<col width="78"/>
+
+		<col width="396"/>
+
+		<tr valign="top">
+
+			<td rowspan="3" width="105" height="9" ><p><span >七
+
+				化身自在</span></p>
+
+			</td>
+
+			<td colspan="2" width="475" ><p><span >第七。一一下。化身自在。</span></p>
+
+				<p><span ><b>　　　</b><b>謂於大眾會。能現無邊作用差別。皆自在故。</b><sub>92</sub></span></p>
+
+				<p><span ><b>　　　</b><b>文中二。先明廣容。謂於如來身。一一毛頭。</b><sub>93</sub></span></p>
+
+				<p><span ><b>　　　　</b><b>　　　　　　　　　</b><b>容一切剎。</b><b>而無障礙。</b></span></p>
+
+				<p><span ><b>　　　　　　　</b><b>無礙有二義。</b></span></p>
+
+				<p><span ><b>　　　　</b><b>　　　　　</b><b>一
+
+				以一小毛現多大剎。</b></span></p>
+
+				<p><span >　　　　　　　　　　
+
+				<b>則一多大小無礙。</b></span></p>
+
+				<p><span >　　　　<b>　　　　　</b>二
+
+				此毛多剎。與彼毛多剎。參而不雜。</span></p>
+
+				<p><span >　　　　　　　　　　
+
+				則隱顯無礙。</span></p>
+
+				<p><span ><b>　　　　　　　</b>後各現下。普徧。</span></p>
+
+			</td>
+
+		</tr>
+
+		<tr valign="top">
+
+			<td width="78" ><p><span >出毛內調</span></p>
+
+				<p><span >生所以</span></p>
+
+			</td>
+
+			<td width="396" ><p><span >以廣容不礙普徧故。<sub>94</sub></span></p>
+
+				<p><span >還於前毛內剎中神力調生。</span></p>
+
+			</td>
+
+		</tr>
+
+		<tr valign="top">
+
+			<td width="78" ><p><span >舉況以釋</span></p>
+
+			</td>
+
+			<td width="396" ><p><span >若廣徧十方。<sub>95</sub></span></p>
+
+				<p><span >示現種種變化三業。成所作事。居然易了。</span></p>
+
+			</td>
+
+		</tr>
+
+	</table>
+<table width="580" cellpadding="0" cellspacing="0" >
+
+		<col width="105"/>
+
+		<col width="102"/>
+
+		<col width="371"/>
+
+		<tr valign="top">
+
+			<td rowspan="2" width="105" ><p><span >八
+
+				法身彌綸</span></p>
+
+			</td>
+
+			<td width="102" ><p><span >明法性法身</span></p>
+
+			</td>
+
+			<td width="371" ><p><span ><b>第八。身徧下。法身彌綸。</b><sub>96</sub></span></p>
+
+				<p><span ><b>　　　　　　　</b>以法為身。本來湛徧。</span></p>
+
+				<p><span ><b>　　　　　　　</b>故無來往。</span></p>
+
+			</td>
+
+		</tr>
+
+		<tr valign="top">
+
+			<td width="102" ><p><span >明應化法身</span></p>
+
+			</td>
+
+			<td width="371" ><p><span >依法現色。還如法身。</span></p>
+
+				<p><span >在此即是在彼。亦不待往來。</span></p>
+
+			</td>
+
+		</tr>
+
+	</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="33*"/>
+
+	<col width="223*"/>
+
+	<tr valign="top">
+
+		<td width="13%" ><p><span >九
+
+			智身</span></p>
+
+		</td>
+
+		<td width="87%" ><p><span >第九。智入下。智身窮性相之源。</span></p>
+
+			<p><span ><b>　　　　　　　</b>相別曰諸。性皆空寂。性靜故寂。相無故空。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="35*"/>
+
+	<col width="22*"/>
+
+	<col width="21*"/>
+
+	<col width="178*"/>
+
+	<tr valign="top">
+
+		<td rowspan="3" width="14%" ><p><span >十力持身</span></p>
+
+		</td>
+
+		<td rowspan="2" width="8%" ><p><span >正釋</span></p>
+
+			<p><span >力持</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >正報</span></p>
+
+		</td>
+
+		<td width="70%" ><p><span ><b>第十。三世諸佛下。力持身。</b><sub>97</sub></span></p>
+
+			<p><span ><b>　　　　　　　　　</b>能持自他依正。</span></p>
+
+			<p><span >於中。先持正報。神謂妙智。變謂現身。</span></p>
+
+			<p><span ><b>　　　</b>轉變變現。俱名為變。皆能持之。</span></p>
+
+			<p><span ><b>　　　</b>尚持於他。況於自事。後段亦然。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >依報</span></p>
+
+		</td>
+
+		<td width="70%" ><p><span >後一切佛土下。能持依報。</span></p>
+
+			<p><span ><b>　　　　　　　</b>橫盡諸土。豎窮諸劫。</span></p>
+
+			<p><span ><b>　　　　　　　</b>所有嚴事常持令現。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="3" width="86%" ><p><font color="#ff0000"><span >三身收朿</span></font></p>
+
+		</td>
+
+	</tr>
+
+</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+	<col width="35*"/>
+
+	<col width="22*"/>
+
+	<col width="200*"/>
+
+	<tr valign="top">
+
+		<td rowspan="5" width="14%" ><p><span >三身收朿</span></p>
+
+		</td>
+
+		<td width="8%" ><p><span >正以</span></p>
+
+			<p><span >三身</span></p>
+
+			<p><span >四身</span></p>
+
+			<p><span >收之</span></p>
+
+		</td>
+
+		<td width="78%" ><p><span ><b>上約十身。</b><sub>98</sub></span></p>
+
+			<p><span >若約三身者。則初三段。皆名報身。</span></p>
+
+			<p><span ><b>　　　　　　</b>而恒下。化身。</span></p>
+
+			<p><span ><b>　　　　　　</b>身徧十方下。法身。</span></p>
+
+			<p><span >就報身中。前一自受用報。</span></p>
+
+			<p><span ><b>　　　　　</b>後二即他受用報。</span></p>
+
+			<p><span >　　　　　　故云處菩薩眾。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >出收</span></p>
+
+			<p><span >所以</span></p>
+
+		</td>
+
+		<td width="78%" ><p><span ><b>以諸教中。說三身四身。成說等別。</b><sub>99</sub></span></p>
+
+			<p><span >今皆圓融。於一始成。無不頓具。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >揀權</span></p>
+
+			<p><span >實</span></p>
+
+		</td>
+
+		<td width="78%" ><p><span ><b>十身為正。三四義兼。</b><sub>100</sub></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >融國</span></p>
+
+			<p><span >土等</span></p>
+
+			<p><span >十身</span></p>
+
+		</td>
+
+		<td width="78%" ><p><span ><b>又毛內調生。光中持剎。如空普徧等。</b><sub>101</sub></span></p>
+
+			<p><span ><b>　</b><b>亦即國土等十身。</b></span></p>
+
+			<p><span >三世間之圓融。豈報化之云別。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td width="8%" ><p><span >結歎</span></p>
+
+			<p><span >難思</span></p>
+
+		</td>
+
+		<td width="78%" ><p><span ><b>是知。略以十德。歎於教主。</b><sub>102</sub></span></p>
+
+			<p><span ><b>　　　</b>其一一德。無不圓融。當去情思之矣。</span></p>
+
+		</td>
+
+	</tr>
+
+</table>
