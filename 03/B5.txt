@@ -1,0 +1,446 @@
+
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="21*"/>
+
+			<col width="22*"/>
+
+			<col width="13*"/>
+
+			<col width="200*"/>
+
+			<tr valign="top">
+
+				<td rowspan="4" width="8%" bgcolor="#f6f6f6" ><p><span >毛光</span></p>
+
+					<p><span >讚德</span></p>
+
+				</td>
+
+				<td colspan="3" width="92%" bgcolor="#f6f6f6" ><p><span >第五。普雨如是十種雲已下。毛光讚德分。<sub><b>p17</b></sub></span></p>
+
+					<p><span >　　　於中二。初結前生後。</span></p>
+
+					<p><span >　　　　　　　後正顯偈辭。</span></p>
+
+					<p><span >　　　辭中十頌分三。初一總述前定。</span></p>
+
+					<p><span >　　　　　　　　　　次八別顯徧相。</span></p>
+
+					<p><span >　　　　　　　　　　後一結讚所由。</span></p>
+
+					<p><span >　　　別顯中二。前二偈半。直述前徧。</span></p>
+
+					<p><span >　　　　　　　　後五偈半。舉因顯徧。</span></p>
+
+					<p><span >　　　　　　　　　　　　　於中二。初半偈緣力徧。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　後五因力徧。於中四。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="8%" bgcolor="#f6f6f6" ><p><span >略釋</span></p>
+
+					<p><span >經文</span></p>
+
+				</td>
+
+				<td colspan="2" width="83%" bgcolor="#f6f6f6" ><p><span >初偈。即體而用故徧。</span></p>
+
+					<p><span >　　　前半體。後半用。</span></p>
+
+					<p><span ><span lang="zh-TW">　　　</span><span lang="zh-TW">身相如空。法性身也。</span><sub><span >1</span></sub></span></p>
+
+					<p><span >　　　依真而住。法性土也。</span></p>
+
+					<p><span >　　　隨機普應。受用化也。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td rowspan="2" width="8%" bgcolor="#f6f6f6" ><p><span >問答</span></p>
+
+					<p><span >廣顯</span></p>
+
+				</td>
+
+				<td width="5%" bgcolor="#f6f6f6" ><p><span >問</span></p>
+
+				</td>
+
+				<td width="78%" bgcolor="#f6f6f6" ><p><span ><span lang="zh-TW">問。法性身土。為別不別。</span><sub><span >2</span></sub></span></p>
+
+					<p><span >　　別。則不名法性。性無二故。</span></p>
+
+					<p><span >　　不別。則無能依所依。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="5%" bgcolor="#f6f6f6" ><p><span >答</span></p>
+
+				</td>
+
+				<td width="78%" bgcolor="#f6f6f6" ><p><font color="#ff0000"><span ><b>雙標異說</b></span></font></p>
+
+					<p><font color="#ff0000"><span ><b>雙釋二章　</b></span></font></p>
+
+					<p><font color="#ff0000"><span ><b>別示土相</b></span></font></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="23*"/>
+
+			<col width="233*"/>
+
+			<tr valign="top">
+
+				<td width="9%" height="62" ><p><span >雙標</span></p>
+
+					<p><span >異說</span></p>
+
+				</td>
+
+				<td width="91%" ><p><span >答。經論異說。統收法身。略有十種。</span></p>
+
+					<p><span >　　土隨身顯。乃有五重。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="23*"/>
+
+			<col width="23*"/>
+
+			<col width="210*"/>
+
+			<tr valign="top">
+
+				<td rowspan="9" width="9%" height="1" ><p><span >雙釋</span></p>
+
+					<p><span >二章</span></p>
+
+				</td>
+
+				<td width="9%" ><p><span >依論</span></p>
+
+					<p><span >正立</span></p>
+
+				</td>
+
+				<td width="82%" ><p><span ><span lang="zh-TW">一。依佛地論。</span><sub><span >3</span></sub></span></p>
+
+					<p><span ><span lang="zh-TW">　　</span><span lang="zh-TW">唯以清淨法界而為法身。亦以法性而為其土。</span></span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >論自</span></p>
+
+					<p><span >解妨</span></p>
+
+				</td>
+
+				<td width="82%" ><p><span ><span lang="zh-TW">性雖一味。隨身土相。而分二別。</span><sub><span >4</span></sub></span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >為論</span></p>
+
+					<p><span >引證</span></p>
+
+				</td>
+
+				<td width="82%" ><p><span ><span lang="zh-TW">智論云。『在有情數中名為佛性。</span><sub><span >5</span></sub></span></p>
+
+					<p><span ><span lang="zh-TW">　　　　　</span><span lang="zh-TW">在非情數中名為法性』</span></span></p>
+
+					<p><span ><span lang="zh-TW">　　　　　</span><span lang="zh-TW">假說能所。而實無差。</span></span></p>
+
+					<p><span >唯識云。『雖此身土。體無差別。</span></p>
+
+					<p><span >　　　　　而屬佛法性。相異故』</span></p>
+
+					<p><span >　　　　　謂法性屬佛。為法性身。</span></p>
+
+					<p><span >　　　　　　法性屬法。為法性土。</span></p>
+
+					<p><span >　　　　　　性隨相異。故云爾也。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >會釋</span></p>
+
+					<p><span >經文</span></p>
+
+				</td>
+
+				<td width="82%" ><p><span ><span lang="zh-TW">今言如虛空者。</span><sub><span >6</span></sub></span></p>
+
+					<p><span >唯識論云。『此之身土俱非色攝。</span></p>
+
+					<p><span >　　　　　　雖不可說形量大小。然隨事相。</span></p>
+
+					<p><span >　　　　　　其量無邊。譬如虛空徧一切處』</span></p>
+
+					<p><span >　　　　　　故如虛空言。通喻身土。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td colspan="2" width="91%" ><p><span >二。或唯大智而為法身。所證真如為法性土。</span></p>
+
+					<p><span >　　無性攝論云。『無垢無罣礙智為法身故』</span></p>
+
+					<p><span >　　若爾。云何言相如虛空。</span></p>
+
+					<p><span >　　智體無礙。同虛空故。</span></p>
+
+					<p><span >三。亦智亦如。而為法身。</span></p>
+
+					<p><span >　　梁攝論及金光明皆云。</span></p>
+
+					<p><span >　　『唯如如及如如智獨存。名法身故』</span></p>
+
+					<p><span >　　　此則身含如智。土則唯如。</span></p>
+
+					<p><span >四。境智雙泯。而為法身。</span></p>
+
+					<p><span >　　經云。『如來法身。非心非境』土亦隨爾。</span></p>
+
+					<p><span >　　依於此義。諸契經中皆說如來身土無二。</span></p>
+
+					<p><span >　　此則依真之言。顯無能所。方曰依真。成如空義。</span></p>
+
+					<p><span >五。此上四句。合為一無礙法身。隨說皆得。</span></p>
+
+					<p><span >　　土亦如之。</span></p>
+
+					<p><span >六。此上總別五句。相融形奪。泯茲五說。迥然無寄。</span></p>
+
+					<p><span >　　　　　　　　　以為法身。土亦如也。</span></p>
+
+					<p><span >　　　　　　　　　此上單就境智以辨。</span></p>
+
+					<p><span >七。通攝五分及悲願等。所行恆沙功德。</span></p>
+
+					<p><span ><span lang="zh-TW">　　</span><span lang="zh-TW">無不皆是此法身收。以修生功德必證理故。</span></span></p>
+
+					<p><span ><span lang="zh-TW">　　</span><span lang="zh-TW">融攝無礙。</span></span></p>
+
+					<p><span ><span lang="zh-TW">　　</span><span lang="zh-TW">即此所證真如體大。為法性土。</span></span></p>
+
+					<p><span ><span lang="zh-TW">　　</span><span lang="zh-TW">依於此義。身土迥異。</span></span></p>
+
+					<p><span ><span lang="zh-TW">　　</span><span lang="zh-TW">今言身相。即諸功德。言如虛空。即身之性。</span></span></p>
+
+					<p><span ><span lang="zh-TW">　　</span><span lang="zh-TW">下經亦云。『解如來身非如虛空。</span><sub><span >7</span></sub></span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　</b></span><span lang="zh-TW">一切功德無量妙法所圓滿故』</span></span></p>
+
+					<p><span >八。通收報。化色相功德。無不皆是此法身收。</span></p>
+
+					<p><span >　　故攝論中。三十二相等。皆法身攝。然有三義。</span></p>
+
+					<p><span >　　　　　　　一。相即如故。歸理法身。</span></p>
+
+					<p><span >　　　　　　　二。智所現故。屬智法身。</span></p>
+
+					<p><span >　　　　　　　三。當相並是功德法故。名為法身。</span></p>
+
+					<p><span >　　其所依土則通性相。淨穢無礙。</span></p>
+
+					<p><span ><span lang="zh-TW">　　我此土淨。而汝不見。</span><sub><span >8</span></sub></span></p>
+
+					<p><span >　　眾生見燒。淨土不毀。</span></p>
+
+					<p><span >　　色即是如。相即非相。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >結前</span></p>
+
+					<p><span >生後</span></p>
+
+				</td>
+
+				<td width="82%" ><p><span >身土。事理交互依持。</span></p>
+
+					<p><span >通有四句。謂色身依色相土。</span></p>
+
+					<p><span >　　　　　　色身依法性土。</span></p>
+
+					<p><span >　　　　　　法身依法性土及依色相故。</span></p>
+
+					<p><span >又以。單雙互望。亦成五句。</span></p>
+
+					<p><span >　　　謂。色相身依法性色相土等。</span></p>
+
+					<p><span >　　　準以思之。</span></p>
+
+					<p><span ><span lang="zh-TW">此上猶通諸大乘教。</span><sub><span >9</span></sub></span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td colspan="2" width="91%" ><p><span ><span lang="zh-TW">九。通攝三種世間。皆為一大法身。具十佛故。</span><sub><span >10</span></sub></span></p>
+
+					<p><span >　　其三身等。並此中智正覺攝故。土亦如之。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >會釋</span></p>
+
+					<p><span >經文</span></p>
+
+				</td>
+
+				<td width="82%" ><p><span >即如空身。而示普身。于何不具。</span></p>
+
+					<p><span >此唯華嚴。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td colspan="2" width="91%" ><p><span ><span lang="zh-TW">十。上分權實。唯有第九屬於此經。若據融攝及攝同教。</span><sub><span >11</span></sub></span></p>
+
+					<p><span >　　總前九義為一總句。是謂如來無礙身土。</span></p>
+
+					<p><span >　　普賢亦爾。義隨隱顯。不可累安。</span></p>
+
+					<p><span >　　達者尋文。無生局見。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="23*"/>
+
+			<col width="233*"/>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >別示</span></p>
+
+					<p><span >土相</span></p>
+
+				</td>
+
+				<td width="91%" ><p><span ><span lang="zh-TW">上言土有五重者。</span><sub><span >12</span></sub></span></p>
+
+					<p><span >　一。唯法性。屬前三身。</span></p>
+
+					<p><span >　二者。雙泯。屬於第四。</span></p>
+
+					<p><span >　三。具性。相。五。六。七。八所依。</span></p>
+
+					<p><span >　四。融三世間。屬於第九。</span></p>
+
+					<p><span >　五。總前諸義。即第十依。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="23*"/>
+
+			<col width="233*"/>
+
+			<tr>
+
+				<td colspan="2" width="100%" height="1" valign="top" ><p><span >二。普賢安住下。一偈半。大願故徧。</span></p>
+
+					<p><span >　　　　　　　　　　　　兼顯徧於正中之依也。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" height="2" ><p><span >通其</span></p>
+
+					<p><span >妨難</span></p>
+
+				</td>
+
+				<td width="91%" ><p><span ><span lang="zh-TW">重重皆徧。</span><sub><span >13</span></sub></span></p>
+
+					<p><span >今不見者。機不應故。</span></p>
+
+					<p><span >不見。即是虛空身故。</span></p>
+
+					<p><span >　　　亦徧不見處故。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr>
+
+				<td colspan="2" width="100%" height="1" valign="top" ><p><span >三。有一偈半。明所現超勝。</span></p>
+
+					<p><span >四。有一偈。果德已滿。不捨因門。</span></p>
+
+					<p><span >第三。一偈結讚所由者。自在難思。現無不普。</span></p>
+
+					<p><span >　　　標入一定。實則普遊。非佛光雲。安能讚述。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>

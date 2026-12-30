@@ -1,0 +1,662 @@
+
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="21*"/>
+
+			<col width="235*"/>
+
+			<tr valign="top">
+
+				<td width="8%" ><p><span >釋文</span></p>
+
+				</td>
+
+				<td width="92%" ><p><span >四。釋文者。<sub>p7</sub></span></p>
+
+					<p><span ><span lang="zh-TW">　　</span><span ><span lang="zh-TW">文有六分。一。三昧分。</span></span></span></p>
+
+					<p><span >　　　　　　　二。加持分。</span></p>
+
+					<p><span >　　　　　　　三。起定分。</span></p>
+
+					<p><span >　　　　　　　四。作證分。</span></p>
+
+					<p><span >　　　　　　　五。毛光讚德分。</span></p>
+
+					<p><span >　　　　　　　六。大眾偈請分。</span></p>
+
+					<p><span ><span lang="zh-TW">　　</span>初中有二。一。明此界入定。</span></p>
+
+					<p><span >　　　　<span lang="zh-TW">　　</span>　二。類通十方。</span></p>
+
+					<p><span >　　　　　　　就初分三。一。承力入定。</span></p>
+
+					<p><span >　　　　　　　　　　　　二。彰定名字。</span></p>
+
+					<p><span >　　　　　　　　　　　　三。明定體用。</span></p>
+
+					<p><span >　　　　　　　今初有六。一時。說偈竟時。</span></p>
+
+					<p><span >　　　　　　　　　　　　二主。顯佛普德。唯普賢故。</span></p>
+
+					<p><span >　　　　　　　　　　　　三處。依如來者。常對佛故。</span></p>
+
+					<p><span >　　　　　　　　　　　　四所依座。</span></p>
+
+					<p><span >　　　　　　　　　　　　　大集云。『菩薩得蓮華陀羅尼』</span></p>
+
+					<p><span >　　　　　　　　　　　　　故說法處。皆有蓮華。</span></p>
+
+					<p><span >　　　　　　　　　　　　　表所入三昧。</span></p>
+
+					<p><span >　　　　　　　　　　　　　自性無染。含果法故。</span></p>
+
+					<p><span >　　　　　　　　　　　　五所依因。</span></p>
+
+					<p><span >　　　　　　　　　　　　　謂所入深廣。要承力故。</span></p>
+
+					<p><span ><b>　　　　　　　　　　　　</b><b>六正入三昧。心。境冥故。</b></span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="21*"/>
+
+			<col width="20*"/>
+
+			<col width="22*"/>
+
+			<col width="193*"/>
+
+			<tr valign="top">
+
+				<td rowspan="3" width="8%" ><p><span >彰定</span></p>
+
+					<p><span >名字</span></p>
+
+				</td>
+
+				<td rowspan="2" width="8%" ><p><span >解文</span></p>
+
+				</td>
+
+				<td width="8%" ><p><span >指前</span></p>
+
+				</td>
+
+				<td width="75%" ><p><span ><span lang="zh-TW">二。</span><span ><span lang="zh-TW">此三昧下。彰定名字</span></span><span lang="zh-TW">。</span><sub><span lang="en-US"><span ><b>1</b></span></span></sub></span></p>
+
+					<p><span >　　毗盧遮那。前已廣釋。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="8%" ><p><span >正釋</span></p>
+
+				</td>
+
+				<td width="75%" ><p><font color="#ff0000"><span ><b>為廣大生息解　</b></span></font></p>
+
+					<p><font color="#ff0000"><span ><b>約光明徧照解</b></span></font></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td colspan="3" width="92%" ><p><font color="#ff0000"><span ><b>彰入所以</b></span></font></p>
+
+					<p><font color="#ff0000"><span ><b>敘昔異同</b></span></font></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="30*"/>
+
+			<col width="15*"/>
+
+			<col width="31*"/>
+
+			<col width="180*"/>
+
+			<tr valign="top">
+
+				<td rowspan="3" width="12%" height="1" ><p><span >為廣大</span></p>
+
+					<p><span >生息解</span></p>
+
+				</td>
+
+				<td width="6%" ><p><span >總</span></p>
+
+				</td>
+
+				<td colspan="2" width="83%" ><p><span ><span ><span lang="zh-TW">復有</span></span><span lang="zh-TW">釋言。廣。大。生息。具此三義。名如來藏身。</span><sub><span lang="en-US"><span ><b>2</b></span></span></sub></span></p>
+
+					<p><span >身即體也。依也。</span></p>
+
+					<p><span >此有二種。一者。修成。</span></p>
+
+					<p><span >　　　　　二者。本性。</span></p>
+
+					<p><span >　　　　　本性者。凡聖俱成。</span></p>
+
+					<p><span >　　　　　修成者。唯諸佛有。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td rowspan="2" width="6%" ><p><span >別</span></p>
+
+				</td>
+
+				<td width="12%" ><p><span >釋修成</span></p>
+
+				</td>
+
+				<td width="70%" ><p><span ><span ><span lang="zh-TW">諸佛有者。慈悲無邊</span></span><span lang="zh-TW">。故名為廣。</span><sub><span lang="en-US"><span ><b>3</b></span></span></sub></span></p>
+
+					<p><span >　　　　　智慧無上。故稱為大。</span></p>
+
+					<p><span >　　　　　生相已盡。故云生息。</span></p>
+
+					<p><span >涅槃云。『離有常住。故名如來』</span></p>
+
+					<p><span >　　　　　萬德含攝。是謂藏身。</span></p>
+
+					<p><span >　　　　　即是出纏之法身也</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="12%" ><p><span >釋本性</span></p>
+
+				</td>
+
+				<td width="70%" ><p><span ><span ><span lang="zh-TW">言本性者</span></span><span lang="zh-TW">。謂即藏識。</span><sub><span lang="en-US"><span ><b>4</b></span></span></sub></span></p>
+
+					<p><span >　　　　　包含種子。建立趣生。故名為廣。</span></p>
+
+					<p><span >　　　　　本覺現量。與佛等故。名之為大。</span></p>
+
+					<p><span >　　　　　新新生故。名之為生。</span></p>
+
+					<p><span >　　　　　染淨苦樂所不能動。故名為息。</span></p>
+
+					<p><span >　　　　　<span ><span lang="zh-TW">即上法身在纏</span></span><span lang="zh-TW">名藏。謂空。不空。</span><sub><span lang="en-US"><span ><b>5</b></span></span></sub></span></p>
+
+					<p><span >　　　　　空為能藏。藏不空故。<sub><span lang="en-US"><span ><b>6</b></span></span></sub></span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="30*"/>
+
+			<col width="30*"/>
+
+			<col width="197*"/>
+
+			<tr valign="top">
+
+				<td rowspan="2" width="12%" height="1" ><p><span >約光明</span></p>
+
+					<p><span >徧照解</span></p>
+
+				</td>
+
+				<td width="12%" ><p><span >顯能證</span></p>
+
+				</td>
+
+				<td width="77%" ><p><span ><span ><span lang="zh-TW">若以光明</span></span><span lang="zh-TW">徧照解毗盧遮那。</span><sub><span lang="en-US"><span ><b>7</b></span></span></sub></span></p>
+
+					<p><span >毗盧遮那。即是能觀大智。</span></p>
+
+					<p><span >如來藏身。即所觀深理。</span></p>
+
+					<p><span >凡雖理有。佛智方照。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="12%" ><p><span >彰所證</span></p>
+
+				</td>
+
+				<td width="77%" ><p><span >又毗盧遮那。亦通本有。</span></p>
+
+					<p><span >本有真實識知。徧照法界義故。</span></p>
+
+					<p><span >斯即本覺迷。而不知。不得其用。</span></p>
+
+					<p><span >唯佛覺此。能無不為。故云一切諸佛。</span></p>
+
+					<p><span >揀非凡也。亦非因也。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="21*"/>
+
+			<col width="235*"/>
+
+			<tr valign="top">
+
+				<td width="8%" ><p><span >彰入</span></p>
+
+					<p><span >所以</span></p>
+
+				</td>
+
+				<td width="92%" ><p><span ><span ><span lang="zh-TW">顯於依正。</span></span><span lang="zh-TW">離如來藏。無別自體。故入此也。</span><sub><span ><b>8</b></span></sub></span></p>
+
+					
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="21*"/>
+
+			<col width="235*"/>
+
+			<tr valign="top">
+
+				<td width="8%" ><p><span >敘昔</span></p>
+
+					<p><span >異同</span></p>
+
+				</td>
+
+				<td width="92%" ><p><span ><span ><span lang="zh-TW">賢首釋云</span></span><span lang="zh-TW">。『諸佛徧於一切。</span><sub><span ><b>9</b></span></sub></span></p>
+
+					<p><span >　　　　　　即顯諸佛。無不周徧法界剎海。</span></p>
+
+					<p><span >　　　　　　及彼塵中所有諸剎。諸剎塵中復有諸剎。</span></p>
+
+					<p><span >　　　　　　如是重重不可窮盡』</span></p>
+
+					<p><span >言如來藏身者。明即此徧剎之身。包容所徧法界剎海。</span></p>
+
+					<p><span >　　　　　　　無不皆在如來身中。故名藏身。</span></p>
+
+					<p><span >　　　　　　　是故融通總有四句。一。身徧剎海。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　二。剎在身中。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　三。身徧身內剎。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　四。剎入徧剎身。</span></p>
+
+					<p><span >　　　　　　　即內即外。依正混融。無礙無障。</span></p>
+
+					<p><span >　　　　　　　是此三昧所作。故以為名。</span></p>
+
+					<p><span >　　　　　　　將說此法。故入茲定。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="21*"/>
+
+			<col width="22*"/>
+
+			<col width="213*"/>
+
+			<tr valign="top">
+
+				<td rowspan="2" width="8%" ><p><span >明體</span></p>
+
+					<p><span >相用</span></p>
+
+				</td>
+
+				<td width="8%" ><p><span >總科</span></p>
+
+				</td>
+
+				<td width="83%" ><p><span ><span lang="zh-TW">三。</span><span ><span lang="zh-TW">普入下。明體相用</span></span><span lang="zh-TW">。</span><sub><span ><b>10</b></span></sub></span></p>
+
+					<p><span >　　此定相用。無量無邊。皆悉依於如來藏說。</span></p>
+
+					<p><span >　　略舉其要。句有十三。門乃有十。以後二門收五句故。</span></p>
+
+					<p><span >　　　　　　　攝為六對。後之二門各一對故。</span></p>
+
+					<p><span >　　　　　　　文有四節。義唯有三。至下當明。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td colspan="2" width="92%" ><p><font color="#ff0000"><span ><b>隨文別釋</b></span></font></p>
+
+					<p><font color="#ff0000"><span ><b>結束稱讚</b></span></font></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="21*"/>
+
+			<col width="30*"/>
+
+			<col width="22*"/>
+
+			<col width="183*"/>
+
+			<tr valign="top">
+
+				<td rowspan="4" width="8%" height="1" ><p><span >隨文</span></p>
+
+					<p><span >別釋</span></p>
+
+				</td>
+
+				<td colspan="3" width="92%" ><p><span ><span ><span lang="zh-TW">言六對者</span></span><span lang="zh-TW">。</span><sub><span ><b>11</b></span></sub></span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td rowspan="2" width="12%" ><p><span >釋初對</span></p>
+
+				</td>
+
+				<td width="8%" ><p><span >雙標</span></p>
+
+				</td>
+
+				<td width="72%" ><p><span ><span ><span lang="zh-TW">初二句。</span></span><span lang="zh-TW">明體用一對。</span><sub><span ><b>12</b></span></sub></span></p>
+
+					<p><span ><span lang="zh-TW">　　　　</span>謂無分別智。證平等性以為定體。</span></p>
+
+					<p><span >　　　　　　　　　　影現法界為勝用也。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="8%" ><p><span >雙釋</span></p>
+
+				</td>
+
+				<td width="72%" ><p><span >謂以因因性。證彼因性。</span></p>
+
+					<p><span >　成彼果性。顯果果性。</span></p>
+
+					<p><span ><span ><span lang="zh-TW">　如是佛性。則具七義</span></span><span lang="zh-TW">。</span><sub><span ><b>13</b></span></sub></span></p>
+
+					<p><span >　　　　　　一真。二實。三善。</span></p>
+
+					<p><span >　　　　　　四常。五樂。六我。七者清淨。</span></p>
+
+					<p><span >　　　　　　<span ><span lang="zh-TW">生佛之性</span></span><span lang="zh-TW">。本末不殊。</span><sub><span ><b>14</b></span></sub></span></p>
+
+					<p><span >　　　　　　況佛果果。豈不平等。</span></p>
+
+					<p><span >佛平等性。即如來藏。</span></p>
+
+					<p><span >　　　　　是故但入如來藏身。</span></p>
+
+					<p><span >　　　　　即是已入佛平等性。</span></p>
+
+					<p><span >　　　　　此為第一契合佛性門也。</span></p>
+
+					<p><span ><span ><span lang="zh-TW">言勝用</span></span><span lang="zh-TW">者。即示眾影像門。</span><sub><span ><b>15</b></span></sub></span></p>
+
+					<p><span >　　　　　謂能現。能生身土。智影也。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td colspan="3" width="92%" ><p><span >次二。深廣一對。廣者無邊。不在內外故。</span></p>
+
+					<p><span >　　　　　　　　大者無上。究竟實際故。</span></p>
+
+					<p><span >　　　　　　　　無礙者。無所障故。</span></p>
+
+					<p><span >　　　　　　　　同於虛空。成上三義。<span >通為廣大無礙門</span>。</span></p>
+
+					<p><span >　　　後句即入法漩澓門。漩即深也。</span></p>
+
+					
+
+					
+
+					<p><span >三。有二句。出納一對。</span></p>
+
+					<p><span ><span lang="zh-TW">　　</span><span lang="zh-TW">初。出生三昧門。謂若自相。若共相等。</span><sub><span ><b>16</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　一切三昧。皆從此生。此為諸定本故。</span></p>
+
+					<p><span ><span ><span lang="zh-TW">　　</span></span><span ><span lang="zh-TW">後。攝受法界門</span></span><span lang="zh-TW">。終歸此故。法界體性故。</span><sub><span ><b>17</b></span></sub></span></p>
+
+					<p><span ><span ><span lang="zh-TW">四。有二句。</span></span><span lang="zh-TW">境智一對。</span><sub><span ><b>18</b></span></sub></span></p>
+
+					<p><span >　　初句。謂不體此理。非佛智故。</span></p>
+
+					<p><span ><span ><span lang="zh-TW">　　</span></span><span ><span lang="zh-TW">後。示現諸境門</span></span><span lang="zh-TW">。然安立言。總有三種。</span><sub><span ><b>19</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　<b>一者世界。安立依報。</b></span></p>
+
+					<p><span >　　　　　　　　　　二者聖教。安立妙義。</span></p>
+
+					<p><span >　　　　　　　　　　三者觀智。安立諦相。</span></p>
+
+					<p><span >　　　　　　　　　　皆法界藏顯示現前。</span></p>
+
+					<p><span ><span ><span lang="zh-TW">五。有二句。即依正含容</span></span><span lang="zh-TW">門。</span><sub><span ><b>20</b></span></sub></span></p>
+
+					<p><span >　　為內外含容對。謂內含因果智力。</span></p>
+
+					<p><span >　　　　　　　　　　外令塵容法界。</span></p>
+
+					<p><span >　　由塵全依法界藏現。同真性故。</span></p>
+
+					<p><span ><span ><span lang="zh-TW">六。有三句。</span></span><span lang="zh-TW">即成就攝持門。為成持人法對。</span><sub>21/p8</sub></span></p>
+
+					<p><span >　　　　　　謂初成果<span lang="zh-TW">。</span>人功德大願。</span></p>
+
+					<p><span ><span ><span lang="zh-TW">　　　　　　　</span></span><span ><span lang="zh-TW">後持法輪</span></span><span lang="zh-TW">。令不斷絕。</span><sub><span ><b>22</b></span></sub></span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="8%" height="1" ><p><span >結束</span></p>
+
+					<p><span >稱讚</span></p>
+
+				</td>
+
+				<td colspan="3" width="92%" ><p><span ><span lang="zh-TW">上</span><span ><span lang="zh-TW">言四節者</span></span><span lang="zh-TW">。初四句。明無幽不入。釋上毗盧遮那徧照之義。</span><sub><span ><b>23</b></span></sub></span></p>
+
+					<p><span >　　　　　　次四句<span lang="zh-TW">。</span>無德不生。釋上一切諸佛之義。</span></p>
+
+					<p><span >　　　　　　次二句<span lang="zh-TW">。</span>內外含容。釋上藏義。</span></p>
+
+					<p><span >　　　　　　後三句<span lang="zh-TW">。</span>成德持法。釋上身義。</span></p>
+
+					<p><span >言義唯有三者。體相用也。</span></p>
+
+					<p><span >　　　　　　　入平等性。是定體也。</span></p>
+
+					<p><span >　　　　　　　廣大同空。是定相也。</span></p>
+
+					<p><span >　　　　　　　餘皆定用。</span></p>
+
+					<p><span >　　　　　　　此三圓融。總為無礙普賢三昧。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="23*"/>
+
+			<col width="23*"/>
+
+			<col width="210*"/>
+
+			<tr>
+
+				<td colspan="3" width="100%" height="1" valign="top" ><p><span >二。如此下。類通十方及諸塵道。於中有二。</span></p>
+
+					<p><span >　　　　　　初舉此。</span></p>
+
+					<p><span >　　　　　　後如是下。類彼。</span></p>
+
+					<p><span >　　　　　　　　　　　類彼中二。初明平徧法界。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　後明重疊無盡。</span></p>
+
+					<p><span >　　　　　　前中十一句。初一總明。謂盡窮法界。</span></p>
+
+					<p><span >　　　　　　　　　　　　後十別指。以彰曲盡。</span></p>
+
+					<p><span >　　　　　　　　　　　　一。盡虛空界。</span></p>
+
+					<p><span >　　　　　　　　　　　　二。於空中盡十方處。</span></p>
+
+					<p><span >　　　　　　　　　　　　三。於十方中徧三世時。</span></p>
+
+					<p><span >　　　　　　　　　　　　四。於三世中微細物處。謂毛端等。</span></p>
+
+					<p><span >　　　　　　　　　　　　五。凡諸小隙無礙之處。</span></p>
+
+					<p><span >　　　　　　　　　　　　六。或廣大百千由旬等處。</span></p>
+
+					<p><span >　　　　　　　　　　　　七。人天日月光明等處。</span></p>
+
+					<p><span >　　　　　　　　　　　　八。盡佛眼見處。</span></p>
+
+					<p><span >　　　　　　　　　　　　九。盡神力到處。</span></p>
+
+					<p><span >　　　　　　　　　　　　十。佛身能現之處。</span></p>
+
+					<p><span ><span ><span lang="zh-TW">　　　　　　</span></span><span ><span lang="zh-TW">　　　　　　</span></span><span ><span lang="zh-TW"><b>此第十句有二義</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>24</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　　　一者。結上。國土之言通十一段。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　二者。成下。以是身內之剎為微細故。</span></p>
+
+					<p><span >　　　　　　二及此下。重疊徧中略有四重。</span></p>
+
+					<p><span ><span lang="zh-TW">　　　　　　　　　　　</span><span lang="zh-TW">一。盡法界塵。</span></span></p>
+
+					<p><span ><span lang="zh-TW">　　　　　　　　　　　　　</span><span lang="zh-TW">言</span><span ><span lang="zh-TW">及此國土者。指前十處之國</span></span><span lang="zh-TW">也。</span><sub><span ><b>25</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　二。塵中多剎。</span></p>
+
+					<p><span >　　　　　　　　　　　<span >三。</span>剎中多佛。</span></p>
+
+					<p><span ><span lang="zh-TW">　　　　　　　　　　　</span><span lang="zh-TW">四。一一佛前有多普賢。</span></span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td rowspan="3" width="9%" height="1" ><p><span >總結</span></p>
+
+					<p><span >能徧</span></p>
+
+				</td>
+
+				<td width="9%" ><p><span >正結</span></p>
+
+					<p><span >徧身</span></p>
+
+				</td>
+
+				<td width="82%" ><p><span ><span ><span lang="zh-TW">於上諸處</span></span><span lang="zh-TW">。皆入此定。</span><sub><span ><b>26</b></span></sub></span></p>
+
+					<p><span >故普賢身不分。普徧粗細。深廣。平滿重疊。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >類通</span></p>
+
+				</td>
+
+				<td width="82%" ><p><span >此處入定。類通既然。</span></p>
+
+					<p><span >法界入定。類通亦爾。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >解妨</span></p>
+
+				</td>
+
+				<td width="82%" ><p><span >故約主定。佛前唯一普賢。一切一故。</span></p>
+
+					<p><span >若就類通。佛前各有塵數。一一切故。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>

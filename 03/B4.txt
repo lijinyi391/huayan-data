@@ -1,0 +1,45 @@
+
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="25*"/>
+
+			<col width="231*"/>
+
+			<tr valign="top">
+
+				<td width="10%" ><p><span >現相</span></p>
+
+					<p><span >作證</span></p>
+
+				</td>
+
+				<td width="90%" ><p><span >第四。爾時下。現相作證分。<sub>p15</sub></span></p>
+
+					<p><span >　　　然得益心喜。喜。則地動及有諸瑞。</span></p>
+
+					<p><span >　　　諸會聞竟得益。故現相居後。</span></p>
+
+					<p><span >　　　此會雖即未聞。已先得益。故先現瑞。</span></p>
+
+					<p><span >　　　以此會辨果。顯殊勝故。</span></p>
+
+					<p><span >　　　文中有四。一。世界微動。兼出瑞因。由因。果二力。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　言微動者。是前相故。</span></p>
+
+					<p><span >　　　　　　　　二。眾寶莊嚴。</span></p>
+
+					<p><span >　　　　　　　　三。出音說法。</span></p>
+
+					<p><span >　　　　　　　　四。佛會雨寶。略舉十種。以顯無盡。</span></p>
+
+					<p><span >　　　　　　　　　　前三事相寶。後七法化傳通寶。</span></p>
+
+					<p><span >　　　　　　　　並是出世善根所生。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+

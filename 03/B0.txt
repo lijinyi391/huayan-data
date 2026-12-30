@@ -1,0 +1,273 @@
+
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="25*"/>
+
+			<col width="231*"/>
+
+			<tr  valign="top">
+
+				<td width="10%" ><p><span >來意</span></p>
+
+				</td>
+
+				<td width="90%" ><p><span >普賢三昧品第三。將釋此品。四門同前。</span></p>
+
+					<p><span >初。來意者。</span></p>
+
+					<p><span >　　前眾既集。光示法主。今將說法。</span></p>
+
+					<p><span >　　是故。法主入定受加為近方便。故次來也。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="25*"/>
+
+			<col width="25*"/>
+
+			<col width="30*"/>
+
+			<col width="28*"/>
+
+			<col width="149*"/>
+
+			<tr valign="top">
+
+				<td rowspan="6" width="10%" ><p><span >釋名</span></p>
+
+				</td>
+
+				<td rowspan="3" width="10%" ><p><span >正釋</span></p>
+
+				</td>
+
+				<td width="12%" ><p><span >釋普賢</span></p>
+
+					<p><span >是人</span></p>
+
+				</td>
+
+				<td colspan="2" width="69%" ><p><span ><span lang="zh-TW"><b>二。釋名者。</b></span><sub>1</sub></span></p>
+
+					<p><span >　　普賢明說法主。以說普法故。</span></p>
+
+					<p><span >　　三昧是業用。以非證不宣故。</span></p>
+
+					<p><span >　　此則人。法合舉普賢之三昧。</span></p>
+
+					<p><span >　　亦此三昧是普賢所有。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="12%" ><p><span >釋普賢</span></p>
+
+					<p><span >是法</span></p>
+
+				</td>
+
+				<td colspan="2" width="69%" ><p><span >又三昧境界名為普賢。</span></p>
+
+					<p><span >　一切如來藏身為普賢故。</span></p>
+
+					<p><span >　此則普賢即三昧。揀餘定也。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="12%" ><p><span >依梵本</span></p>
+
+					<p><span >義通人</span></p>
+
+					<p><span >法</span></p>
+
+				</td>
+
+				<td colspan="2" width="69%" ><p><span >若準梵本。普賢三昧威德神變品。</span></p>
+
+					<p><span >　　　　　威德。神變。皆定之用。</span></p>
+
+					<p><span >　　　　　攝用從體。但云三昧也。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td rowspan="3" width="10%" ><p><span >解妨</span></p>
+
+				</td>
+
+				<td width="12%" ><p><span >義廣名</span></p>
+
+					<p><span >局難</span></p>
+
+				</td>
+
+				<td colspan="2" width="69%" ><p><span ><span lang="zh-TW">縱佛加。光讚。皆因定故。</span><sub><i>2</i></sub></span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td rowspan="2" width="12%" ><p><span >違例開</span></p>
+
+					<p><span >品難</span></p>
+
+				</td>
+
+				<td width="11%" ><p><span >釋餘不</span></p>
+
+					<p><span >開所由</span></p>
+
+				</td>
+
+				<td width="58%" ><p><span ><span lang="zh-TW">餘會入定受加。起定即說。</span><sub><i>3</i></sub></span></p>
+
+					<p><span >同為一品。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td colspan="2" width="69%" ><p><font color="#ff0000"><span ><b>釋今開所以</b></span></font></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="29*"/>
+
+			<col width="22*"/>
+
+			<col width="205*"/>
+
+			<tr valign="top">
+
+				<td rowspan="4" width="11%" ><p><span >釋今開</span></p>
+
+					<p><span >所以</span></p>
+
+				</td>
+
+				<td width="9%" ><p><span >正答</span></p>
+
+					<p><span >前問</span></p>
+
+				</td>
+
+				<td width="80%" ><p><span >今此開者。文多義廣。勸修學故。</span></p>
+
+					<p><span >言義廣者。建立普賢之行願故。故此比餘。</span></p>
+
+					<p><span >粗相而說。四同。六異。</span></p>
+
+					<p><span >言四同者。入住加出。</span></p>
+
+					<p><span >言六異者。一。數異。餘會入起唯一。</span></p>
+
+					<p><span >　　　　　　　　　　此會入起俱多故。</span></p>
+
+					<p><span >　　　　　二者。類異。類餘方故。</span></p>
+
+					<p><span >　　　　　三。利益異。定起多人益故。</span></p>
+
+					<p><span >　　　　　四。光讚異。如來毛孔光明讚故。</span></p>
+
+					<p><span >　　　　　五。眾請異。從定起已。待眾請故。</span></p>
+
+					<p><span >　　　　　六。證相異。餘會經終。方有證相。</span></p>
+
+					<p><span >此品益已。即便地動。雨雲等故。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >展轉</span></p>
+
+					<p><span >生難</span></p>
+
+				</td>
+
+				<td width="80%" ><p><span >四五二種。十地雖有。而不具六。</span></p>
+
+					<p><span >今此具六。故別立品。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >出廣</span></p>
+
+					<p><span >所由</span></p>
+
+				</td>
+
+				<td width="80%" ><p><span >以此說果。餘皆因故。又為諸會本故。總故。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="9%" ><p><span >通躡</span></p>
+
+					<p><span >跡難</span></p>
+
+				</td>
+
+				<td width="80%" ><p><span >七八九會。雖是果定。說通因果。又非總故。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="29*"/>
+
+			<col width="227*"/>
+
+			<tr valign="top">
+
+				<td width="11%" height="96" ><p><span >宗趣</span></p>
+
+				</td>
+
+				<td width="89%" ><p><span >三。宗趣者。</span></p>
+
+					<p><span >　　入法界定。法界佛加為宗。令法界眾成法界德為趣。</span></p>
+
+					<p><span >　　望於後品。亦說世界海為趣。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
