@@ -1,0 +1,370 @@
+
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="256*"/>
+
+			<tr>
+
+				<td width="100%" valign="top" ><p><span >如來現相品第二。</span></p>
+
+					<p><span >將釋此品。四門分別。一來意。二釋名。</span></p>
+
+					<p><span >　　　　　　　　　　三宗趣。四釋文。</span></p>
+
+					<p><span >然下諸品。多用此四。若有增減。至文當辨。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="18*"/>
+
+			<col width="27*"/>
+
+			<col width="211*"/>
+
+			<tr valign="top">
+
+				<td rowspan="3" width="7%" height="1" ><p>來意</p>
+
+				</td>
+
+				<td colspan="2" width="93%" ><p><span >今初。來意中二。先分來。後品來。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="10%" ><p>釋分來</p>
+
+				</td>
+
+				<td width="83%" ><p><span >今初。三分之中。自下正宗。</span></p>
+
+					<p><span >　　　　　　　　由致既彰。正宗宜顯。故次來也。</span></p>
+
+					<p><span ><span ><span lang="zh-TW"><b>　　　</b></span></span><span ><span lang="zh-TW"><b>四分之中。已明教起因緣</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>1</b></span></sub></span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　</b></span><span lang="zh-TW"><b>次辨說法儀式。故次來也。</b></span></span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="10%" ><p>辨品來</p>
+
+				</td>
+
+				<td width="83%" ><p><span >二品來者。曲有二義。</span></p>
+
+					<p><span >　　　　　一前辨眾集。今顯疑現相。</span></p>
+
+					<p><span >　　　　　二前明舊眾。今辨新集。</span></p>
+
+					<p><span >　　　　　故次來也。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="18*"/>
+
+			<col width="20*"/>
+
+			<col width="20*"/>
+
+			<col width="198*"/>
+
+			<tr valign="top">
+
+				<td rowspan="5" width="7%" height="1" ><p>釋名</p>
+
+				</td>
+
+				<td rowspan="2" width="8%" ><p>釋分</p>
+
+				</td>
+
+				<td width="8%" ><p>正釋分名</p>
+
+				</td>
+
+				<td width="77%" ><p><span >二釋名者。</span></p>
+
+					<p><span >一分名者。正宗。正陳宗旨。</span></p>
+
+					<p><span >　　　　　　　　揀序。流通。</span></p>
+
+					<p><span >　　　　　若四分中。名舉果勸樂生信者。</span></p>
+
+					<p><span >　　　　　　　　　　舉依正果。勸物信樂。</span></p>
+
+					<p><span >　　　　　　　　　　是故。亦名所信因果。</span></p>
+
+					<p><span >　　　　　　　　　　　　　亦名說佛依果會。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="8%" ><p>釋妨</p>
+
+				</td>
+
+				<td width="77%" ><p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>以從多說故。</b></span></span><sub><span ><b><span >2</span></b></span></sub></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td rowspan="2" width="8%" ><p>釋品名</p>
+
+				</td>
+
+				<td width="8%" ><p>總名</p>
+
+				</td>
+
+				<td width="77%" ><p><span ><span ><span lang="zh-TW"><b>二品名者</b></span></span><span lang="zh-TW"><b>。如來是能現之人。</b></span><sub><span ><b>3</b></span></sub></span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　</b></span><span lang="zh-TW"><b>相是所現之法。</b></span></span></p>
+
+					<p><span >　　　　　現通能所。</span></p>
+
+					<p><span >　　　　　能所合說。體用雙陳。以立其稱。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="8%" ><p>別釋</p>
+
+				</td>
+
+				<td width="77%" ><p><font color="#ff0000">如來</font></p>
+
+					<p><font color="#ff0000">現相</font></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td colspan="3" width="93%" ><p><font color="#ff0000">總結</font></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="586" cellpadding="0" cellspacing="0" >
+
+			<col width="48"/>
+
+			<col width="536"/>
+
+			<tr valign="top">
+
+				<td width="48" height="31" ><p>如來</p>
+
+				</td>
+
+				<td width="536" ><p><span >然。如來。現相各有五義。以成其十。</span></p>
+
+					<p><span >如來五者。一就理顯。謂法性名如。出障名來。</span></p>
+
+					<p><span >　　　　　二唯就行。瑜伽云。『言無虛妄。故名如來』</span></p>
+
+					<p><span ><span ><span lang="zh-TW"><b>　　　　　</b></span></span><span ><span lang="zh-TW"><b>　　　　　</b></span></span><span ><span lang="zh-TW"><b>涅槃三十二。亦同此說</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>4</b></span></sub></span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　</b></span><span lang="zh-TW"><b>三理智合說。</b></span><span ><span lang="zh-TW"><b>轉法輪論云</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>5</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　『第一義諦名如。正覺名來。</span></p>
+
+					<p><span >　　　　　　　　　　　　正覺第一義諦。故名如來』</span></p>
+
+					<p><span ><span ><span lang="zh-TW"><b>　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>　　　　　</b></span></span><span ><span lang="zh-TW"><b>此與成實大同</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>6</b></span></sub></span></p>
+
+					<p><span >　　　　　四離相說。般若云。</span></p>
+
+					<p><span >　　　　　　　　　　『如來者。無所從來。亦無所去。</span></p>
+
+					<p><span >　　　　　　　　　　　故名如來』</span></p>
+
+					<p><span >　　　　　五融攝說。謂一如無二如。</span></p>
+
+					<p><span ><span ><span lang="zh-TW"><b>　　　　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>若理若智</b></span></span><span lang="zh-TW"><b>。若開若合。</b></span><sub><span ><b>7</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　無不皆如。故名為如。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　</b></span><span lang="zh-TW"><b>　　　　　</b></span><span lang="zh-TW"><b>　　　　如外無法。來亦即如。</b></span></span></p>
+
+					<p><span >　　　　　　　　　　如是來者。是真如來。</span></p>
+
+					
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="48" height="2" ><p>現相</p>
+
+				</td>
+
+				<td width="536" ><p><span ><span lang="zh-TW">現相五者。</span><span lang="zh-TW">一現面門光相。召十方眾。</span><sub>8</sub></span></p>
+
+					<p><span >　　　　　二現眉間光相。示說法主。</span></p>
+
+					<p><span >　　　　　三振動剎網。以警群機。</span></p>
+
+					<p><span >　　　　　四佛前現華。表說依果。</span></p>
+
+					<p><span >　　　　　五白毫出眾。表教從佛流。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="586" cellpadding="0" cellspacing="0">
+
+			<col width="48"/>
+
+			<col width="536"/>
+
+			<tr valign="top">
+
+				<td width="48" height="1" ><p>總結</p>
+
+				</td>
+
+				<td width="536" ><p><span >如是等相。是如來現相品中辨此。故以為名。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="25*"/>
+
+			<col width="25*"/>
+
+			<col width="206*"/>
+
+			<tr valign="top">
+
+				<td rowspan="2" width="10%" height="1" ><p>宗趣</p>
+
+				</td>
+
+				<td width="10%" ><p>分宗</p>
+
+				</td>
+
+				<td width="81%" ><p><span >三宗趣者。亦二。</span></p>
+
+					<p><span >一分宗。三分正宗。已如上說。</span></p>
+
+					<p><span >　　　　四分之宗。</span></p>
+
+					<p><span ><span ><span lang="zh-TW"><b>　　　　</b></span></span><span ><span lang="zh-TW"><b>即以佛果無邊剎海。具三世間。無盡自在。</b></span></span><sub><span ><b><span >9</span></b></span></sub></span></p>
+
+					<p><span >　　　　故以為宗。</span></p>
+
+					<p><span >　　　　令諸菩薩發生淨信。修行涉求。以之為趣。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="10%" ><p>品宗</p>
+
+				</td>
+
+				<td width="81%" ><p><b>二品宗者。以光相表示為宗。</b></p>
+
+					<p><b>　　　　　令上智玄悟為趣。</b></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="25*"/>
+
+			<col width="25*"/>
+
+			<col width="206*"/>
+
+			<tr valign="top">
+
+				<td rowspan="2" width="10%" height="1" ><p>釋文</p>
+
+				</td>
+
+				<td width="10%" ><p>初料</p>
+
+				</td>
+
+				<td width="81%" ><p><b>四釋文者。此下二品。說法儀式。</b></p>
+
+					<p><b>　　　　　是當分方便。即分為二。</b></p>
+
+					<p><b>　　　　　初。現相品。為遠方便。</b></p>
+
+					<p><b>　　　　　後。三昧品。為近方便。</b></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="10%" ><p>二釋</p>
+
+				</td>
+
+				<td width="81%" ><p><b>今初一品。大分為六。</b></p>
+
+					<p><b>　　　　　一眾海同請。</b></p>
+
+					<p><b>　　　　　二光召有緣。</b></p>
+
+					<p><b>　　　　　三所召雲奔。</b></p>
+
+					<p><b>　　　　　四現瑞表說。</b></p>
+
+					<p><b>　　　　　五稱揚佛德。</b></p>
+
+					<p><b>　　　　　六結通無窮。　</b></p>
+
+				</td>
+
+			</tr>
+
+		</table>

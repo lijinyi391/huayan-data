@@ -1,0 +1,22 @@
+
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="256*"/>
+
+			<tr>
+
+				<td width="100%" height="9" valign="top" ><p><span >第六大段。結通無窮分中分二。初舉此。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　二應知下。類彼。</span></p>
+
+					<p><span >　　　　　言四天下者。意在閻浮。言總。意別。</span></p>
+
+					<p><span >　　　　　　　　　　　<span lang="zh-TW">既以結通菩薩雲集。尤顯上歎是彼十方。</span><sub><span >1</span></sub></span></p>
+
+					<p><span >　　　　　遠方便竟。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>

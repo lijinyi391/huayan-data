@@ -1,0 +1,962 @@
+
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="35*"/>
+
+			<col width="20*"/>
+
+			<col width="20*"/>
+
+			<col width="21*"/>
+
+			<col width="20*"/>
+
+			<col width="140*"/>
+
+			<tr valign="top">
+
+				<td rowspan="6" width="14%" ><p><span >初彰讚意</span></p>
+
+				</td>
+
+				<td width="8%" ><p><span >正釋</span></p>
+
+				</td>
+
+				<td colspan="4" width="79%" ><p><span >大文第五。稱揚佛德。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　既現既至。任力稱揚。</b></span><sub><span ><b>1</b></span></sub></span></p>
+
+					<p><span >　　　　　自申罔極之情。顯佛無涯之德。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td rowspan="5" width="8%" ><p><span >科釋</span></p>
+
+				</td>
+
+				<td width="8%" ><p><span >總科</span></p>
+
+				</td>
+
+				<td colspan="3" width="71%" ><p><span ><span lang="zh-TW"><b>文分為二。初一眉間菩薩讚。</b></span><sub><span ><b>2</b></span></sub></span></p>
+
+					<p><span >　　　　　後十十方菩薩讚。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td rowspan="4" width="8%" ><p><span >辨次</span></p>
+
+				</td>
+
+				<td width="8%" ><p><span >正明</span></p>
+
+				</td>
+
+				<td colspan="2" width="63%" ><p><span >新眾纔集。佛便現瑞。文不累書。故編成次。</span></p>
+
+					<p><span >以讚德相類。結集併之一處。乘現勝音之次。</span></p>
+
+					<p><span >先舉勝音之偈。</span></p>
+
+					<p><span >後十菩薩。即如次十方。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td rowspan="3" width="8%" ><p><span >結彈</span></p>
+
+				</td>
+
+				<td width="8%" ><p><span >辨非</span></p>
+
+				</td>
+
+				<td width="55%" ><p><span ><span lang="zh-TW"><b>昔人不曉斯文。</b></span><sub><span ><b>3</b></span></sub></span></p>
+
+					<p><span >便將後十為勝音眷屬。</span></p>
+
+					<p><span >非唯章疏之失。亦乃翻譯有違。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="8%" ><p><span >立理</span></p>
+
+				</td>
+
+				<td width="55%" ><p><span >何者。</span></p>
+
+					<p><span >且眉間出眾。即主伴皆讚。</span></p>
+
+					<p><span >十方來眾寂無一言。</span></p>
+
+					<p><span >主伴禮儀一何疏索。</span></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="8%" ><p><span >引例</span></p>
+
+					<p><span >合歎</span></p>
+
+				</td>
+
+				<td width="55%" ><p><span >況準法界品例。來者。皆有讚辭。</span></p>
+
+					<p><span >細尋菩薩之名。與前十方如次相似。</span></p>
+
+					<p><span >但由譯人不審。致令名小乖差。</span></p>
+
+					<p><span >至下文中。一一對辨。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="35*"/>
+
+			<col width="61*"/>
+
+			<col width="160*"/>
+
+			<tr valign="top">
+
+				<td rowspan="2" width="14%" height="1" ><p><span >二正釋文</span></p>
+
+				</td>
+
+				<td colspan="2" width="86%" ><p><font color="#ff0000"><span >初舉勝音之偈</span></font></p>
+
+				</td>
+
+			</tr>
+
+			<tr valign="top">
+
+				<td width="24%" ><p><span >二十方菩薩讚德</span></p>
+
+				</td>
+
+				<td width="63%" ><p><font color="#ff0000"><span >東方　　南方　　西方　　北方　東北方</span></font></p>
+
+					<p><font color="#ff0000"><span >東南方　西南方　西北方　下方　上方</span></font></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="21*"/>
+
+			<col width="235*"/>
+
+			<tr valign="top">
+
+				<td width="8%" height="67" ><p><span >初舉</span></p>
+
+					<p><span >勝音</span></p>
+
+					<p><span >之偈</span></p>
+
+				</td>
+
+				<td width="92%" ><p><span >今初勝音。文分二。先說偈儀。後正說偈。<sub>p35</sub></span></p>
+
+					<p><span >　　　　　　　　　下十例然。</span></p>
+
+					<p><span >　<span lang="zh-TW"><b>偈中。總相讚佛。亦含諸問。思之可知。</b></span><sub><span ><b>4</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　十頌分三。初三直就佛歎。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　次六約眾歎佛。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　三有一偈雙結主伴。</span></p>
+
+					<p><span >　　　　初中三偈。皆歎如來體用無礙。於中。</span></p>
+
+					<p><span >　　　　　　　　　初一。不動本而周徧。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　則十身圓融。徧四法界。</b></span><sub><span ><b>5</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　後二。不壞小相。而廣容。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　上則事如理故。</b></span><sub><span ><b>6</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　此則事含理故。於中。</span></p>
+
+					<p><span >　　　　　　　　　　　　前一偈半。一毛攝三世間。</span></p>
+
+					<p><span >　　　　　　　　　　　　後半類餘。謂徧法界內皆有佛身。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　　無有一毛不含剎海。</span></p>
+
+					<p><span >　　　　　　　　　　　　又一毛表解脫門。<sub><span ><b>7</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　諸佛菩薩智所住故。</span></p>
+
+					<p><span >　　　　　　　　　　　　現多剎海者。門門皆是淨土因故。</span></p>
+
+					<p><span >　　　　次六偈。約眾歎者。聖賢輔翼。顯主勝故。</span></p>
+
+					<p><span >　　　　　　　　六偈。總明主伴皆徧。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　於中。初二。總身總相徧。</b></span><sub><span ><b>8</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　後四。總身徧別中。既微細難思。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　故唯普智方知。普行方立。</span></p>
+
+					<p><span >　　　　三雙結。可知。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0">
+
+			<col width="28*"/>
+
+			<col width="228*"/>
+
+			<tr valign="top">
+
+				<td width="11%" ><p><span >初東方</span></p>
+
+				</td>
+
+				<td width="89%" ><p><span >第二。十方菩薩讚德。十方即為十段。</span></p>
+
+					<p><span >今初。東方。<span lang="zh-TW"><b>言眾中者。</b></span></span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　大眾海中。前列名處。名觀察勝法蓮華幢。</b></span><sub><span ><b>9</b></span></sub></span></p>
+
+					<p><span >　　　　　　幢相高出。王是超勝。此喻相似。</span></p>
+
+					<p><span >　　　　　　光慧即是所喻幢體。</span></p>
+
+					<p><span >　　　偈中。讚佛真應二身。</span></p>
+
+					<p><span >　　　　　　密答上佛地。如來智等。攝佛地故。</span></p>
+
+					<p><span >　　　　　　十頌分二。初三讚真。後七讚應。</span></p>
+
+					<p><span >　　　　　　　　　　　讚真必體用雙美。讚應唯約用明。</span></p>
+
+					<p><span >　　　　　　　　　　　欲顯門差。實非體外。</span></p>
+
+					<p><span >　　　　　　　　今初也。於中。初一讚智身。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　次一讚法身。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　後一雙結。</span></p>
+
+					<p><span >　　　　　　　　　　　　智含四智。法即法界。五法具矣。</span></p>
+
+					<p><span >　　　　　　　　　　　　智中。上半正體證真。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　下半後起隨俗。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　　　　又句各一智。</b></span><sub><span ><b>10</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　　　　初句。大圓鏡智。行相深細故。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　次句。平等性智。自他平等。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　　即法界故。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　次句。妙觀察智。於自共相。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　　無礙轉故。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　末句。成所作智。成就利他。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　　導世事故。</span></p>
+
+					<p><span >　　　　　　　　二讚法身中。</span></p>
+
+					<p><span >　　　　　　　　　　上半。體相皆同。同有二義。</span></p>
+
+					<p><span >　　　　　　　　　　　　　一本性法身體同。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　言無依者。無住本故。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　無差別者。體無二故。</span></p>
+
+					<p><span >　　　　　　　　　　　　　二已證法身相同。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　　　力無畏等。皆無異故。</b></span><sub><span ><b>11</b></span></sub></span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　　　此則無礙慧身不依一切。</b></span><sub><span ><b>12</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　　　離諸分別。是無差別。</span></p>
+
+					<p><span >　　　　　　　　　　下半。用同。能現能生。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　身土智影。<sub><span ><b>13</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　皆無二故。</span></p>
+
+					<p><span ><b>　　　　　　　　　　　　　　　　即法身無色。</b></span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　　　　　應物現形。</b></span><sub><span ><b>14</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　三雙結者。</span></p>
+
+					<p><span >　　　　　　　　　　上半結智。上句根本。下句後得。</span></p>
+
+					<p><span >　　　　　　　　　　下半結法。但舉其用。體通上下。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　<span lang="zh-TW"><b>以智契如故。</b></span><sub><span ><b>15</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　金光明說。如如及如如智為法身故。</span></p>
+
+					<p><span >　　　　　　後七。讚應分三。<sub>p37</sub></span></p>
+
+					<p><span >　　　　　　　　　初一。隨樂現應。</span></p>
+
+					<p><span >　　　　　　　　　　　　不思議者。隨緣無邊故。</span></p>
+
+					<p><span >　　　　　　　　　　　　光明覺云。『億那由劫共思量。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　　色相威德轉無邊』等。</span></p>
+
+					<p><span >　　　　　　　　　次四。身光演法。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　初一化身演法。望前應身。即重化也。</b></span><sub><span ><b>16</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　次二毛光演法。</span></p>
+
+					<p><span >　　　　　　　　　　　　後一結歎難量。法輪義如別說。</span></p>
+
+					<p><span >　　　　　　　　　後二偈。成道起通。</span></p>
+
+					<p><span >　　　　　　　　　　　　　上皆圓融。亦有十身。且從一義耳。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="28*"/>
+
+			<col width="228*"/>
+
+			<tr valign="top">
+
+				<td width="11%" ><p><span >二南方</span></p>
+
+				</td>
+
+				<td width="89%" ><p><span >第二。南方法喜菩薩。前雲集中。名普照法海慧。會義亦同。</span></p>
+
+					<p><span >　　　　　　　　　　光明即照法故。</span></p>
+
+					<p><span >　　　十頌。歎佛寂用應機德。</span></p>
+
+					<p><span >　　　　　　答前境界。法身顯現。即分齊境。</span></p>
+
+					<p><span >　　　　　　　　　　　無生無體。即所觀境。</span></p>
+
+					<p><span >　　　　　　　　　　　眾生國土。皆所化境。</span></p>
+
+					<p><span >　　　　　　於中分三。</span></p>
+
+					<p><span >　　　初四。依真起應。於中分二。</span></p>
+
+					<p><span >　　　<span lang="zh-TW"><b>　　　先一偈。顯真。</b></span><sub><span ><b>17</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　佛身常者。第一義常。出三世故。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　智符於理。湛然常照。</span></p>
+
+					<p><span >　　　　　　　　　　顯者。離二障故。</span></p>
+
+					<p><span >　　　　　　　　　　現者。常在前故。不同眾生自體常也。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　法界悉充滿者。諸根相好。一一無邊。</b></span><sub><span ><b>18</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　無限福智。所莊嚴故。</span></p>
+
+					<p><span >　　　　　　　　　　次二句。音恆用普。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　恆自受用廣大法樂故。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　下三偈。起用。初一普隨物樂。</b></span><sub><span ><b>19</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　　次一感應道交。</span></p>
+
+					<p><span >　　　　　　　　　　　　　後一法光無際。</span></p>
+
+					<p><span >　　　二有三偈。體用無礙。於中。</span></p>
+
+					<p><span >　　　　　　　　初二句約相。無生現生。</span></p>
+
+					<p><span >　　　　　　　　次二句約性。無住而住。</span></p>
+
+					<p><span >　　　　　　　　次一偈約用。無去住而普周。</span></p>
+
+					<p><span >　　　　　　　　後偈。體用雙拂。</span></p>
+
+					<p><span >　　　　　　　　　　　謂無體拂上無生。</span></p>
+
+					<p><span >　　　　　　　　　　　　無生為佛法體故。<sub><span ><b>20</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　今體即非體。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　住處者。拂約性二句。</b></span><sub><span ><b>21</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　亦無生可得。拂示生句。</span></p>
+
+					<p><span >　　　　　　　　　　　下半拂前第二偈約用。用如影故。</span></p>
+
+					<p><span >　　　三有三偈。明真應無盡。一法雲無盡。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　二眾會無盡。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　三身相無盡。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　　　　無盡相言。兼真身故。</b></span><sub><span ><b>22</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　　　　終不盡者。全同體故。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="28*"/>
+
+			<col width="228*"/>
+
+			<tr valign="top">
+
+				<td width="11%" ><p><span >三西方</span></p>
+
+				</td>
+
+				<td width="89%" ><p><span >第三。西方香燄菩薩。前名月光香燄普莊嚴。<sub>p39</sub></span></p>
+
+					<p><span >　　　　　　　　　　此中光即月光。明慧即是智慧莊嚴。</span></p>
+
+					<p><span >　　　十頌。讚佛身含眾海。即答加持問。由加能入故。</span></p>
+
+					<p><span >　　　　　　於中。前九。讚眾海。則佛德可知。</span></p>
+
+					<p><span >　　　　　　　　　後一。結德歸佛。</span></p>
+
+					<p><span >　　　前中。初一總。餘八別。</span></p>
+
+					<p><span >　　　　　　別中二。前四。平徧一切。於中。</span></p>
+
+					<p><span >　　　　　　　　　　　　　初一智身入剎塵。</span></p>
+
+					<p><span >　　　　　　　　　　　　　次一色身普現用。</span></p>
+
+					<p><span >　　　　　　　　　　　　　後二釋成前義。一普賢行圓故。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　　　　二身心平等故。</span></p>
+
+					<p><span >　　　　　　　　　　後有四偈。明微細入於毛孔剎中。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　而作用故。</span></p>
+
+					<p><span >　　　後一。結中非唯一會。<sub>p40</sub></span></p>
+
+					<p><span >　　　　　　一切菩薩。皆入佛身。方為讚佛。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="28*"/>
+
+			<col width="228*"/>
+
+			<tr valign="top">
+
+				<td width="11%" ><p><span >四北方</span></p>
+
+				</td>
+
+				<td width="89%" ><p><span >第四。北方菩薩。此同本名。但加慧字。</span></p>
+
+					<p><span >　　　然此十頌。歎佛依體起用。轉大法輪。</span></p>
+
+					<p><span >　　　　　　　　答前佛行。佛以轉法化生。為其行故。</span></p>
+
+					<p><span >　　　　　　　　文中分三。初二句總。</span></p>
+
+					<p><span >　　　　　　　　　　　　　次八偈半別。</span></p>
+
+					<p><span >　　　　　　　　　　　　　後一偈結。</span></p>
+
+					<p><span >　　　別中。讚佛十化。</span></p>
+
+					<p><span >　　　　　　初二句。現受生化。處處受生。身雲徧故。</span></p>
+
+					<p><span >　　　　　　次一偈。讚神通化。末句雖云轉法。意在通用。</span></p>
+
+					<p><span >　　　　　　<span >三有三句。讚業果化。一切諸剎名號不同者。</span></span></p>
+
+					<p><span >　　<b>　　　　　　　　　示同趣類業報名字故</b><span lang="zh-TW"><b>。</b></span></span></p>
+
+					<p><span >　　　　　　　　　　　上三依身。</span></p>
+
+					<p><span >　　　　　　四。<span >隨應演妙法者。即辯揚化</span>。隨應則能斷彼疑故。</span></p>
+
+					<p><span >　　　　　　五一偈。勸讚勵化。妙音讚勵故。</span></p>
+
+					<p><span ><b>　　　　　　六一偈。慶慰化。普雨法雨。令彼進修無生法故</b><span lang="zh-TW"><b>。</b></span></span></p>
+
+					<p><span >　　　　　　　　　　上三語業。</span></p>
+
+					<p><span >　　　　　　七有一偈。領受意化。領問受取。演昔行故。</span></p>
+
+					<p><span >　　　　　　八有一偈。決擇意化。</span></p>
+
+					<p><span >　　　　　　　　　　　決擇有情心行差別。及揀諸法性相不同。</span></p>
+
+					<p><span >　　　　　　　　　　　方能普化故。</span></p>
+
+					<p><span >　　　　　　九一偈。發起意化。發起宿善及三乘大行。</span></p>
+
+					<p><span >　　　　　　　　　　為善調故。</span></p>
+
+					<p><span >　　　　　　十有一偈。造作意化。建立佛法事義。</span></p>
+
+					<p><span >　　　　　　　　　　　種種皆令見故。依實起用即是化身。</span></p>
+
+					<p><span >　　　　　　　　　　　故說化身無別心色。</span></p>
+
+					<p><span ><b>　　　　　　此之十化。與佛地經次第無違。</b></span></p>
+
+					<p><span ><b>　　　　　　　　　　　但令相融。不違經旨。</b><sub><span ><b>23</b></span></sub></span></p>
+
+					<p><span >　　　末後一偈。結歸斯會。可知。<sub>p41</sub></span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="36*"/>
+
+			<col width="220*"/>
+
+			<tr valign="top">
+
+				<td width="14%" ><p><span >五東北方</span></p>
+
+				</td>
+
+				<td width="86%" ><p><span >第五。東北方法海菩薩。</span></p>
+
+					<p><span >　　　前眾集中。名最勝光明燈無盡功德藏。</span></p>
+
+					<p><span >　　　　　　　　法海可當最勝。光明義與慧同。</span></p>
+
+					<p><span >　　　　　　　　功德藏名。前後無別。</span></p>
+
+					<p><span >　　　　　　　　無盡二字。前有後無。</span></p>
+
+					<p><span >　　　十頌。讚佛攝勝眷屬。答佛力問。</span></p>
+
+					<p><span >　　　　　　寄讚菩薩。實由佛力。故結云。住力地中。</span></p>
+
+					<p><span >　　　　　　文中。</span></p>
+
+					<p><span >　　　初一。智滿得法。即為總相。</span></p>
+
+					<p><span >　　　　　　如是方便門者。此有二意。</span></p>
+
+					<p><span >　　　　　　　　　　　　　一指前。謂具前三輪之化。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　故能周徧一一國土。</span></p>
+
+					<p><span >　　　　　　　　　　　　　二即下九別。為如是方便也。</span></p>
+
+					<p><span ><span lang="zh-TW">　　　</span>餘九。別相。共讚七事。</span></p>
+
+					<p><span >　　　　　　一。讚普演大音。有三種大。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　一者處大。一一國故。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　二者義大。說佛所行故。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　三者體大。周聞十方故。</span></p>
+
+					<p><span >　　　　　　二。讚時無空過。念念觀法。證真實故。</span></p>
+
+					<p><span >　　　　　　三。能入勝處。諸佛身中修淨國故。</span></p>
+
+					<p><span >　　　　　　四。於染無礙。塵中證法。而周行故。</span></p>
+
+					<p><span >　　　　　　五。能入佛境。行處有二。</span></p>
+
+					<p><span >　　　　　　　　　　　　　一智行處。謂十力境。</span></p>
+
+					<p><span >　　　　　　　　　　　　　二佛化處。謂器及眾生。</span></p>
+
+					<p><span >　　　　　　六。有三頌。善入音聲。初入大音。</span></p>
+
+					<p><span >　　　　　　　　　　　　次入妙音。後入一切音。</span></p>
+
+					<p><span >　　　　　　七。一頌。善知諸地。</span></p>
+
+					<p><span >　　　　　　　　　　　言從地者。即出心也。</span></p>
+
+					<p><span >　　　　　　　　　　　而得地者。即住入也。</span></p>
+
+					<p><span >　　　　　　　　　　　力地中者。即佛地也。</span></p>
+
+					<p><span >　　　　　　　　　　　所獲法者。結上方便也。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="36*"/>
+
+			<col width="220*"/>
+
+			<tr valign="top">
+
+				<td width="14%" ><p><span >六東南方</span></p>
+
+				</td>
+
+				<td width="86%" ><p><span >第六。東南方慧燈菩薩。名全同前。<sub>p42</sub></span></p>
+
+					<p><span >　　　十頌。讚諸菩薩悟入深廣。由三昧力見佛三昧。</span></p>
+
+					<p><span >　　　　　　即答三昧問也。於中分四。</span></p>
+
+					<p><span >　　　初二。歎見佛真體。一見佛離相。</span></p>
+
+					<p><span >　　　　　　　　　　　　二見佛自在。</span></p>
+
+					<p><span >　　　　　　<b>言離眾相者。</b></span></p>
+
+					<p><span ><b>　　　　　　　　般若云。</b><span lang="zh-TW"><b>『</b></span><b>離一切諸相。則名諸佛</b><span lang="zh-TW"><b>』</b></span><sub><span ><b>24</b></span></sub></span></p>
+
+					<p><span >　　　<b>　　　　　慈氏論云。</b><span lang="zh-TW"><b>『</b></span><b>但離四相。即離一切。</b></span></p>
+
+					<p><span >　　　　　　　　　　　　　　<b>謂。名義自性及差別也</b><span lang="zh-TW"><b>』</b></span><sub><span ><b>25</b></span></sub></span></p>
+
+					<p><span >　　　　　　言自在者。由菩薩定慧雙運。故見佛自在也。</span></p>
+
+					<p><span >　　　次四頌。明悟法。一證深理法。願力而現。</span></p>
+
+					<p><span >　　　　　　　　　　　二悟多行法。褔智成形。</span></p>
+
+					<p><span >　　　　　　　　　　　三達果法。體無不徧。</span></p>
+
+					<p><span >　　　　　　　　　　　四了教法。深廣難知。</span></p>
+
+					<p><span ><b>　　　三有二頌</b><span lang="zh-TW"><b>。</b></span><b>歎身業普應。一深。</b></span></p>
+
+					<p><span >　　　　　　　　　　　　　　<b>二廣。</b></span></p>
+
+					<p><span >　　　　　　　　云堅密者。齊佛體用。</span></p>
+
+					<p><span >　　　　　　　　　　堅即金剛之身。</span></p>
+
+					<p><span >　　　　　　　　　　密謂三密之一。即一而多。故徧一切。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　即大而小。故現塵中。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　　無功之應。故無相而現。</span></p>
+
+					<p><span >　　　　　　　　　　若約法門。此身即如來藏性也。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　不可破壞。故堅。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　深而難見。故密。</span></p>
+
+					<p><span >　　　　　　　　　　眾生塵心。無不皆具。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　本自有之。故曰無生。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　體絕百非。故曰無相。</span></p>
+
+					<p><span >　　　　　　　　　　眾生六根。是謂諸國。</span></p>
+
+					<p><span >　　　四。後二頌。歎得佛加持。</span></p>
+
+					<p><span >　　　　　　　　　一此佛力。二餘佛力。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="38*"/>
+
+			<col width="218*"/>
+
+			<tr valign="top">
+
+				<td width="15%" ><p><span >七西南方</span></p>
+
+				</td>
+
+				<td width="85%" ><p><span >第七。西南方。前列名處。云普華光燄髻。少同多異。<sub>p43</sub></span></p>
+
+					<p><span >　　　十頌。歎佛攝生自在德。答前自在問。</span></p>
+
+					<p><span >　　　　　　文分為三。初六攝生無遺。</span></p>
+
+					<p><span >　　　　　　　　　　　次二寂用無礙。</span></p>
+
+					<p><span >　　　　　　　　　　　後二大用無涯。</span></p>
+
+					<p><span >　　　　　　今初。文二。</span></p>
+
+					<p><span >　　　　　　　　　初二。能攝。謂身語深廣。</span></p>
+
+					<p><span >　　　　　　　　　　　　前偈語。後偈身。</span></p>
+
+					<p><span ><b>　　　　　　　　　　　　身中</b><span lang="zh-TW"><b>。</b></span><b>上半體。客塵不染故。</b></span></p>
+
+					<p><span >　　　　　　　　　　　　　　　下半用。隨物見異故。</span></p>
+
+					<p><span >　　　　　　　　　　　　亦是釋疑。為物現相。不乖如空。</span></p>
+
+					<p><span >　　　　　　　　　後四偈。所攝。</span></p>
+
+					<p><span >　　　　　　　　　　　　　初偈。何人能了。內信外攝者。</span></p>
+
+					<p><span >　　　　　　　　　　　　　次偈。以何眼見。唯勝非劣。</span></p>
+
+					<p><span >　　　　　　　　　　　　　次偈。了見何法。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　謂一切法。地地三心。</span></p>
+
+					<p><span >　　　　　　　　　　　　　後偈。何位究竟。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　菩薩地盡。至入佛海。</span></p>
+
+					<p><span >　　　　　　次二。寂用無礙中。初偈用徧出興。體無來往。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　後偈即用恆寂。隨解自差。</span></p>
+
+					<p><span >　　　　　　後二。大用無涯者。初一一毛。皆普現通。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　後一一身。各徧轉法。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="36*"/>
+
+			<col width="220*"/>
+
+			<tr valign="top">
+
+				<td width="14%" ><p><span >八西北方</span></p>
+
+				</td>
+
+				<td width="86%" ><p><span >第八。西北方菩薩。前名無盡光摩尼王。<sub>p44</sub></span></p>
+
+					<p><span >　　　　　　　　　此云威德慧。即摩尼王。法喻異耳。</span></p>
+
+					<p><span >　　　十頌。歎佛出現說法。皆周徧德。</span></p>
+
+					<p><span >　　　　　　答無畏問。說法無畏故。</span></p>
+
+					<p><span >　　　　　　於中分三。初二。總顯身光徧應。</span></p>
+
+					<p><span >　　　　　　　　　　　次七。辨其所作。</span></p>
+
+					<p><span >　　　　　　　　　　　後一。結用歸本。</span></p>
+
+					<p><span >　　　　　　辨所作中分二。初三。明光照無遺。</span></p>
+
+					<p><span >　　　　　　　　　　　　　後四。演法周徧。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　一徧塵內外法界剎中。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　二徧佛身中一切剎內。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　三明所轉性相。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　　四明能轉圓音</span></p>
+
+					<p><span >　　　　　　後一結用歸本。不可得故。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="30*"/>
+
+			<col width="226*"/>
+
+			<tr valign="top">
+
+				<td width="12%" ><p><span >九下方</span></p>
+
+				</td>
+
+				<td width="88%" ><p><span >第九。下方菩薩。前名法界光燄慧。<sub>p45</sub></span></p>
+
+					<p><span >　　　　　　　　此云普明。即前光燄。</span></p>
+
+					<p><span >　　　十頌。讚佛境勝用。菩薩能入。答神通問。</span></p>
+
+					<p><span >　　　　　　文云。各各現故。</span></p>
+
+					<p><span >　　　於中二。<span lang="zh-TW"><b>前三。顯佛境勝用。</b></span></span></p>
+
+					<p><span >　　　　　　　　　　先半偈標其體。謂妙身色相。</span></p>
+
+					<p><span >　　　　　　　　　　後二頌半辨其用。</span></p>
+
+					<p><span >　　　　　　　後七。菩薩能入。謂入佛境界。</span></p>
+
+					<p><span >　　　　　　　　　　於中三。初二具德故知見。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　次三知見成益。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　後二結用速疾。並可知。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
+<table width="100%" cellpadding="0" cellspacing="0" >
+
+			<col width="30*"/>
+
+			<col width="226*"/>
+
+			<tr valign="top">
+
+				<td width="12%" ><p><span >十上方</span></p>
+
+				</td>
+
+				<td width="88%" ><p><span >第十。上方菩薩。此與前名顛倒而已。<sub>p46</sub></span></p>
+
+					<p><span >　　　十頌。讚佛圓音現身。神變自在。答無能攝取問。</span></p>
+
+					<p><span >　　　　　　謂此願力普周。無能令不取故。於中分三。</span></p>
+
+					<p><span >　　　　　　初三頌。歎佛圓音雨法德。然具十義。</span></p>
+
+					<p><span >　　　　　　　　　　<span lang="zh-TW"><b>一。唯一妙音。一梵音故。</b></span><sub><span ><b>26</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　二。徧聞一切。稱法性故。</span></p>
+
+					<p><span >　　　　　　　　　　三。此一即多。事理融故。</span></p>
+
+					<p><span >　　　　　　　　　　四。彼一一音雨多法雨。</span></p>
+
+					<p><span >　　　　　　　　　　五。彼法各具一切文辭。</span></p>
+
+					<p><span >　　　　　　　　　　六。各同一切眾生之音。</span></p>
+
+					<p><span >　　　　　　　　　　七。此音各各徧一切處。</span></p>
+
+					<p><span >　　　　　　　　　　八。所說各顯性淨之理。</span></p>
+
+					<p><span >　　　　　　　　　　九。各令一切。普得見聞。</span></p>
+
+					<p><span >　　　　　　　　　　十。各各皆得究竟之益。</span></p>
+
+					<p><span >　　　　　　　　　　上之十義。從一妙音展轉開之。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　具十無盡。方曰圓音。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　　文處可見。</span></p>
+
+					<p><span >　　　　　　次四。歎佛現身無礙德。</span></p>
+
+					<p><span >　　　　　　　　　初偈。解脫力故。現處周細。</span></p>
+
+					<p><span >　　　　　　　　　次偈。法身力故。現相即虛。</span></p>
+
+					<p><span >　　　　　　　　　後二偈。以般若德發揮前偈。</span></p>
+
+					<p><span >　　　　　　　　　　初偈。釋下半。</span></p>
+
+					<p><span >　　　　　　　　　　　　　<span lang="zh-TW"><b>言影像者。顯無方所故。</b></span><sub><span ><b>27</b></span></sub></span></p>
+
+					<p><span >　　　　　　　　　　　　　　<span lang="zh-TW"><b>謂光東。則影西。</b></span></span></p>
+
+					<p><span >　　　　　　　　　　　　　　　<span lang="zh-TW"><b>光西。則影東。</b></span></span></p>
+
+					<p><span >　　　　　　　　　　　　　　質對像生。來無所從。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　質謝像亡。去無所至。</span></p>
+
+					<p><span >　　　　　　　　　　　　　　故此影像。即空無體。</span></p>
+
+					<p><span >　　　　　　　　　　後偈。釋上半。</span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　　言如空者。不可取等故。</b></span><sub><span ><b>28</b></span></sub></span></p>
+
+					<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　　故雖現形。猶如水月。平等如空。</b></span><sub><span ><b>29</b></span></sub></span></p>
+
+					<p><span >　　　　　　後三。歎佛神變自在德。</span></p>
+
+					<p><span >　　　　　　　　　一則毛孔廣容。</span></p>
+
+					<p><span >　　　　　　　　　二則願能普徧。</span></p>
+
+					<p><span >　　　　　　　　　三舉少況多。</span></p>
+
+					<p><span >　　　　　　又上略配十句。其中具有四十句意。不能繁指。</span></p>
+
+				</td>
+
+			</tr>
+
+		</table>
