@@ -1,4 +1,3 @@
-
 <table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="40*"/>
@@ -15,25 +14,15 @@
 
 		<td width="85%" ><p><span >今初。先以五門。料揀諸會請問之殊。</span></p>
 
-			<p><span >　　　　　　　　一
+			<p><span ><span >　　　　　　　　</span>一  問之有無。</span></p>
 
-			 問之有無。</span></p>
+			<p><span ><span >　　　　　　　　</span>二  所問法異。</span></p>
 
-			<p><span >　　　　　　　　二
+			<p><span ><span >　　　　　　　　</span>三  能問人別。</span></p>
 
-			 所問法異。</span></p>
+			<p><span ><span >　　　　　　　　</span>四  儀式不同。</span></p>
 
-			<p><span >　　　　　　　　三
-
-			 能問人別。</span></p>
-
-			<p><span >　　　　　　　　四
-
-			 儀式不同。</span></p>
-
-			<p><span >　　　　　　　　五
-
-			 疑之權實。</span></p>
+			<p><span ><span >　　　　　　　　</span>五  疑之權實。</span></p>
 
 		</td>
 
@@ -41,40 +30,31 @@
 
 	<tr valign="top">
 
-		<td width="85%" ><p><font color="#ff0000"><span >一
+		<td width="85%" ><p><span ><font color="#ff0000">一 </font> <font color="#ff0000">問之有無。</font></span></p>
 
-			 問之有無。</span></font></p>
+			<p><span ><font color="#ff0000">二 </font> <font color="#ff0000">所問法異。</font></span></p>
 
-			<p><font color="#ff0000"><span >二
+			<p><span ><font color="#ff0000">三 </font> <font color="#ff0000">能問人別。</font></span></p>
 
-			 所問法異。</span></font></p>
+			<p><span ><font color="#ff0000">四 </font> <font color="#ff0000">儀式不同。</font></span></p>
 
-			<p><font color="#ff0000"><span >三
-
-			 能問人別。</span></font></p>
-
-			<p><font color="#ff0000"><span >四
-
-			 儀式不同。</span></font></p>
-
-			<p><font color="#ff0000"><span >五
-
-			 疑之權實。</span></font></p>
+			<p><span ><font color="#ff0000">五 </font> <font color="#ff0000">疑之權實。</font></span></p>
 
 		</td>
 
 	</tr>
 
-	<tr>
+	<tr valign="top">
 
-		<td colspan="2" width="100%" valign="top" ><p><font color="#ff0000"><span >正釋經文</span></font></p>
+		<td colspan="2" width="100%" ><p><span ><font color="#ff0000">正釋經文</font></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="45*"/>
 
@@ -84,7 +64,7 @@
 
 	<tr valign="top">
 
-		<td rowspan="2" width="17%" height="1" ><p><span >一問之有無</span></p>
+		<td rowspan="2" width="17%" ><p><span >一問之有無</span></p>
 
 		</td>
 
@@ -94,25 +74,25 @@
 
 		<td width="74%" ><p><span >初中。前二後二。此四有問。中五皆無。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　謂</b></span><span ><span lang="zh-TW"><b>初會。標果起因</b></span></span><span lang="zh-TW"><b>。故問。</b></span><sub><span ><b>1</b></span></sub></span></p>
+			<p><span ><span ><b>　　　謂</b></span><span ><b>初會。標果起因</b></span><span ><b>。故問。</b></span><sub><span ><b>1</b></span></sub></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　</b></span></span><span ><span lang="zh-TW"><b>第二會</b></span></span><span lang="zh-TW"><b>。尋因至果。故問。</b></span><sub><span ><b>2</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　</b></span><span ><b>第二會</b></span><span ><b>。尋因至果。故問。</b></span><sub><span ><b>2</b></span></sub></span></p>
 
 			<p><span >　　　　　　　　但因有升降。寄六會以答之。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>果無差別。第七當會答也</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>3</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　　　　　</b></span><span ><b>果無差別。第七當會答也</b></span><span ><b>。</b></span><sub><span ><b>3</b></span></sub></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　</b></span></span><span ><span lang="zh-TW"><b>然諸會。更有問者</b></span></span><span lang="zh-TW"><b>。並當會別義。以總收之。</b></span><sub><span ><b>4</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　</b></span><span ><b>然諸會。更有問者</b></span><span ><b>。並當會別義。以總收之。</b></span><sub><span ><b>4</b></span></sub></span></p>
 
 			<p><span >　　　　　　　　或重明於前。非大位問。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　</b></span></span><span ><span lang="zh-TW"><b>第八會。明因果純熟</b></span></span><span lang="zh-TW"><b>。故須有問。</b></span><sub><span ><b>5</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　</b></span><span ><b>第八會。明因果純熟</b></span><span ><b>。故須有問。</b></span><sub><span ><b>5</b></span></sub></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　　　　　</b></span><span lang="zh-TW"><b>謂行修無礙。六位頓成。故當會答。</b></span></span></p>
+			<p><span ><span ><b>　　　　　　　　</b></span><span ><b>謂行修無礙。六位頓成。故當會答。</b></span></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　</b></span></span><span ><span lang="zh-TW"><b>第九會。明稱性因果。故別有問。</b></span></span><sub><span ><b><span >6</span></b></span></sub></span></p>
+			<p><span ><span ><b>　　　　</b></span><span ><b>第九會。明稱性因果。故別有問。</b></span><sub><span ><b>6</b></span></sub></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　　　</b></span></span><span lang="zh-TW"><b>謂俱入法界無差別故。亦當會答。</b></span></span></p>
+			<p><span ><span ><b>　　　　　　　　</b></span><span ><b>謂俱入法界無差別故。亦當會答。</b></span></span></p>
 
 		</td>
 
@@ -124,7 +104,7 @@
 
 		</td>
 
-		<td width="74%" ><p><span ><span ><span lang="zh-TW"><b>四處。都有</b></span></span><span lang="zh-TW"><b>三百一十句問。</b></span><sub><span ><b>7</b></span></sub></span></p>
+		<td width="74%" ><p><span ><span ><b>四處。都有</b></span><span ><b>三百一十句問。</b></span><sub><span ><b>7</b></span></sub></span></p>
 
 			<p><span >　　　謂初及第二。各四十問。</span></p>
 
@@ -139,6 +119,7 @@
 	</tr>
 
 </table>
+
 <table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="45*"/>
@@ -147,11 +128,11 @@
 
 	<tr valign="top">
 
-		<td width="17%" ><p><span ><span lang="zh-TW">二</span>所問法異</span></p>
+		<td width="17%" ><p><span ><span >二</span><span >所問</span>法異</span></p>
 
 		</td>
 
-		<td width="83%" ><p><span ><span lang="zh-TW"><b>二。所問異者。</b></span><span ><span lang="zh-TW"><b>初兩會問。果廣因略。為成信解故</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>8</b></span></sub></span></p>
+		<td width="83%" ><p><span ><span ><b>二。所問異者。</b></span><span ><b>初兩會問。果廣因略。為成信解故</b></span><span ><b>。</b></span><sub><span ><b>8</b></span></sub></span></p>
 
 			<p><span >　　　　　　　第八會問。因廣果略。為成行故。</span></p>
 
@@ -164,6 +145,7 @@
 	</tr>
 
 </table>
+
 <table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="45*"/>
@@ -172,11 +154,11 @@
 
 	<tr valign="top">
 
-		<td width="17%" ><p><span ><span lang="zh-TW">三</span>能問人別</span></p>
+		<td width="17%" ><p><span ><span >三</span>能問人別</span></p>
 
 		</td>
 
-		<td width="83%" ><p><span >三<span lang="zh-TW"><b>。</b></span>能問人異者。初及第九。皆同生異生二眾齊問。</span></p>
+		<td width="83%" ><p><span >三<span ><b>。</b></span>能問人異者。初及第九。皆同生異生二眾齊問。</span></p>
 
 			<p><span >　　　　　　　　　　　　　以所問法。眾同依故。</span></p>
 
@@ -189,6 +171,7 @@
 	</tr>
 
 </table>
+
 <table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="45*"/>
@@ -199,7 +182,7 @@
 
 	<tr valign="top">
 
-		<td rowspan="2" width="17%" height="2" ><p><span ><span lang="zh-TW"><span >四</span></span>儀式不同</span></p>
+		<td rowspan="2" width="17%" ><p><span ><span >四</span><span >儀式不同</span></span></p>
 
 		</td>
 
@@ -207,7 +190,7 @@
 
 		</td>
 
-		<td width="72%" ><p><span >四<span lang="zh-TW"><b>。</b></span>請問儀式。復有二義。一約言念。</span></p>
+		<td width="72%" ><p><span >四<span ><b>。</b></span>請問儀式。復有二義。一約言念。</span></p>
 
 			<p><span >　　　　　　　　　　　　二約通別。</span></p>
 
@@ -215,7 +198,7 @@
 
 			<p><span >　　　　　答亦有二。一言答。二示相。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　</b></span></span><span ><span lang="zh-TW"><b>交絡相望。應成九句</b></span></span><span lang="zh-TW"><b>。在文唯四。</b></span><sub><span ><b>9</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　</b></span><span ><b>交絡相望。應成九句</b></span><span ><b>。在文唯四。</b></span><sub><span ><b>9</b></span></sub></span></p>
 
 			<p><span >　　　　　初會之中。具二問答。</span></p>
 
@@ -268,7 +251,8 @@
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="45*"/>
 
@@ -278,7 +262,7 @@
 
 	<tr valign="top">
 
-		<td rowspan="3" width="17%" height="1" ><p><span >五疑之權實</span></p>
+		<td rowspan="3" width="17%" ><p><span >五疑之權實</span></p>
 
 		</td>
 
@@ -286,7 +270,7 @@
 
 		</td>
 
-		<td width="75%" ><p><span ><span ><span lang="zh-TW"><b>第五。疑之權實者</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>10</b></span></sub></span></p>
+		<td width="75%" ><p><span ><span ><b>第五。疑之權實者</b></span><span ><b>。</b></span><sub><span ><b>10</b></span></sub></span></p>
 
 			<p><span >　　　問。諸王菩薩位。皆圓極。何得有疑。</span></p>
 
@@ -335,7 +319,8 @@
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="36*"/>
 
@@ -351,19 +336,19 @@
 
 	<tr valign="top">
 
-		<td rowspan="8" width="14%" height="1" ><p><span >正釋經文</span></p>
+		<td rowspan="8" width="14%" ><p><span >正釋經文</span></p>
 
 		</td>
 
-		<td colspan="5" width="86%" ><p><span >次正釋文。文分二別。<sub>p7</sub></span></p>
+		<td colspan="5" width="86%" ><p><span >次正釋文。文分二別。<sub><span >p7</span></sub></span></p>
 
 			<p><span >　　　　　先長行念請。後供聲偈請。</span></p>
 
 			<p><span >　　　　　前中亦二。先舉人標念。</span></p>
 
-			<p><span >　　　　　　　　　　謂盡於眾海。<span ><span lang="zh-TW"><b>皆希佛境</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>11</b></span></sub></span></p>
+			<p><span >　　　　　　　　　　謂盡於眾海。<span ><b>皆希佛境</b></span><span ><b>。</b></span><sub><span ><b>11</b></span></sub></span></p>
 
-			<p><span >　　　　　　　　　　　並欲利生。成緣起門。故標同念。</span></p>
+			<p><span >　　　　　　<span >　　　　　</span>並欲利生。成緣起門。故標同念。</span></p>
 
 		</td>
 
@@ -441,9 +426,9 @@
 
 	<tr valign="top">
 
-		<td rowspan="3" width="8%" ><p>二辨</p>
+		<td rowspan="3" width="8%" ><p><span >二辨</span></p>
 
-			<p>因果</p>
+			<p><span >因果</span></p>
 
 		</td>
 
@@ -495,14 +480,15 @@
 
 	<tr valign="top">
 
-		<td colspan="4" width="78%" ><p><font color="#ff0000"><span >釋文</span></font></p>
+		<td colspan="4" width="78%" ><p><span ><font color="#ff0000">釋文</font></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="22*"/>
 
@@ -514,11 +500,11 @@
 
 	<tr valign="top">
 
-		<td rowspan="3" width="9%" height="1" ><p><span >釋文</span></p>
+		<td rowspan="3" width="9%" ><p><span >釋文</span></p>
 
 		</td>
 
-		<td rowspan="2" width="29%" ><p>初二十句直爾疑念請</p>
+		<td rowspan="2" width="29%" ><p><span >初二十句直爾疑念請</span></p>
 
 		</td>
 
@@ -526,17 +512,9 @@
 
 		</td>
 
-		<td width="51%" ><p><font color="#ff0000"><span >初之十句問德用圓滿</span></font></p>
+		<td width="51%" ><p><span ><font color="#ff0000">初之十句問德用圓滿</font></span></p>
 
-			<p><font color="#ff0000"><span >二之十句問體相顯著</span></font></p>
-
-		</td>
-
-	</tr>
-
-	<tr valign="top">
-
-		<td colspan="2" width="62%" ><p><font color="#ff0000"><span >明結請</span></font></p>
+			<p><span ><font color="#ff0000">二之十句問體相顯著</font></span></p>
 
 		</td>
 
@@ -544,13 +522,22 @@
 
 	<tr valign="top">
 
-		<td colspan="3" width="91%" ><p><font color="#ff0000"><span >二二十句引例舉法請</span></font></p>
+		<td colspan="2" width="62%" ><p><span ><font color="#ff0000">明結請</font></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="3" width="91%" ><p><span ><font color="#ff0000">二二十句引例舉法請</font></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
+
 <table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="45*"/>
@@ -565,52 +552,33 @@
 
 		</td>
 
-		<td width="83%" ><p><font color="#ff0000"><span >初
+		<td width="83%" ><p><span ><font color="#ff0000">初 </font> <font color="#ff0000">佛地問</font></span></p>
 
-			 佛地問</span></font></p>
+			<p><span ><font color="#ff0000">二 </font> <font color="#ff0000">佛境界問</font></span></p>
 
-			<p><font color="#ff0000"><span >二
+			<p><span ><font color="#ff0000">三 </font> <font color="#ff0000">佛加持問</font></span></p>
 
-			 佛境界問</span></font></p>
+			<p><span ><font color="#ff0000">四 </font> <font color="#ff0000">所行</font></span></p>
 
-			<p><font color="#ff0000"><span >三
+			<p><span ><font color="#ff0000">五 </font> <font color="#ff0000">佛力</font></span></p>
 
-			 佛加持問</span></font></p>
+			<p><span ><font color="#ff0000">六 </font> <font color="#ff0000">無畏</font></span></p>
 
-			<p><font color="#ff0000"><span >四
+			<p><span ><font color="#ff0000">七 </font> <font color="#ff0000">三昧</font></span></p>
 
-			 所行</span></font></p>
+			<p><span ><font color="#ff0000">八 </font> <font color="#ff0000">神通</font></span></p>
 
-			<p><font color="#ff0000"><span >五
+			<p><span ><font color="#ff0000">九 </font> <font color="#ff0000">自在</font></span></p>
 
-			 佛力</span></font></p>
-
-			<p><font color="#ff0000"><span >六
-
-			 無畏</span></font></p>
-
-			<p><font color="#ff0000"><span >七
-
-			 三昧</span></font></p>
-
-			<p><font color="#ff0000"><span >八
-
-			 神通</span></font></p>
-
-			<p><font color="#ff0000"><span >九
-
-			 自在</span></font></p>
-
-			<p><font color="#ff0000"><span >十
-
-			 無能攝取</span></font></p>
+			<p><span ><font color="#ff0000">十 </font> <font color="#ff0000">無能攝取</font></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="36*"/>
 
@@ -626,9 +594,9 @@
 
 		</td>
 
-		<td width="8%" ><p>通相</p>
+		<td width="8%" ><p><span >通相</span></p>
 
-			<p>料揀</p>
+			<p><span >料揀</span></p>
 
 		</td>
 
@@ -664,19 +632,17 @@
 
 	<tr valign="top">
 
-		<td rowspan="4" width="8%" ><p>正釋</p>
+		<td rowspan="4" width="8%" ><p><span >正釋</span></p>
 
-			<p>經文</p>
-
-		</td>
-
-		<td width="8%" ><p>出體</p>
+			<p><span >經文</span></p>
 
 		</td>
 
-		<td width="69%" ><p><span ><span ><span lang="zh-TW"><b>言佛地者</b></span></span><span ><span lang="zh-TW"><b>
+		<td width="8%" ><p><span >出體</span></p>
 
-			</b></span></span><span lang="zh-TW"><b>。即智德分位。</b></span><sub><span ><b>12</b></span></sub></span></p>
+		</td>
+
+		<td width="69%" ><p><span ><span ><b>言佛地者</b></span><span ><b> </b></span><span ><b>。即智德分位。</b></span><sub><span ><b>12</b></span></sub></span></p>
 
 		</td>
 
@@ -684,11 +650,11 @@
 
 	<tr valign="top">
 
-		<td width="8%" ><p>辨類</p>
+		<td width="8%" ><p><span >辨類</span></p>
 
 		</td>
 
-		<td width="69%" ><p><span ><span ><span lang="zh-TW"><b>然此經宗</b></span></span><span lang="zh-TW"><b>。通收萬德故。</b></span><sub><span ><b>13</b></span></sub></span></p>
+		<td width="69%" ><p><span ><span ><b>然此經宗</b></span><span ><b>。通收萬德故。</b></span><sub><span ><b>13</b></span></sub></span></p>
 
 			<p><span >　　　　　廣則無量。略有十種。</span></p>
 
@@ -702,7 +668,7 @@
 
 			<p><span >然要唯有二。無所不攝。</span></p>
 
-			<p><span >　　　　　　謂真理妙智。融而無二。是諸佛地。</span></p>
+			<p><span ><span >　　　　　　</span>謂真理妙智。融而無二。是諸佛地。</span></p>
 
 		</td>
 
@@ -710,7 +676,7 @@
 
 	<tr valign="top">
 
-		<td width="8%" ><p>釋名</p>
+		<td width="8%" ><p><span >釋名</span></p>
 
 		</td>
 
@@ -722,7 +688,7 @@
 
 	<tr valign="top">
 
-		<td width="8%" ><p>結示</p>
+		<td width="8%" ><p><span >結示</span></p>
 
 		</td>
 
@@ -735,7 +701,8 @@
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="41*"/>
 
@@ -749,16 +716,15 @@
 
 	<tr valign="top">
 
-		<td rowspan="6" width="16%" ><p>二佛境界問<span lang="en-US">
-</span></p>
+		<td rowspan="6" width="16%" ><p><span >二佛境界問</span></p>
 
 		</td>
 
-		<td width="14%" ><p>對總彰別</p>
+		<td width="14%" ><p><span >對總彰別</span></p>
 
 		</td>
 
-		<td colspan="3" width="70%" ><p><span ><span lang="zh-TW"><b>二</b></span><span ><span lang="zh-TW"><b>佛境界下諸句。皆別明佛地之德</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>14</b></span></sub></span></p>
+		<td colspan="3" width="70%" ><p><span ><span ><b>二</b></span><span ><b>佛境界下諸句。皆別明佛地之德</b></span><span ><b>。</b></span><sub><span ><b>14</b></span></sub></span></p>
 
 		</td>
 
@@ -766,7 +732,7 @@
 
 	<tr valign="top">
 
-		<td width="14%" ><p>牒名辨體</p>
+		<td width="14%" ><p><span >牒名辨體</span></p>
 
 		</td>
 
@@ -778,7 +744,7 @@
 
 	<tr valign="top">
 
-		<td rowspan="4" width="14%" ><p>約類開合</p>
+		<td rowspan="4" width="14%" ><p><span >約類開合</span></p>
 
 		</td>
 
@@ -790,19 +756,19 @@
 
 	<tr valign="top">
 
-		<td rowspan="2" width="9%" ><p>寄圓</p>
+		<td rowspan="2" width="9%" ><p><span >寄圓</span></p>
 
-			<p>說十</p>
-
-		</td>
-
-		<td width="10%" ><p>正說三</p>
-
-			<p>種十</p>
+			<p><span >說十</span></p>
 
 		</td>
 
-		<td width="50%" ><p><span ><span ><span lang="zh-TW"><b>略有十種</b></span></span><span lang="zh-TW"><b>。</b></span></span></p>
+		<td width="10%" ><p><span >正說三</span></p>
+
+			<p><span >種十</span></p>
+
+		</td>
+
+		<td width="50%" ><p><span ><span ><b>略有十種</b></span><span ><b>。</b></span></span></p>
 
 			<p><span >如出現。及問明。不思議品廣說。</span></p>
 
@@ -812,21 +778,21 @@
 
 	<tr valign="top">
 
-		<td width="10%" ><p>揀三處</p>
+		<td width="10%" ><p><span >揀三處</span></p>
 
-			<p>不同</p>
+			<p><span >不同</span></p>
 
 		</td>
 
 		<td width="50%" ><p><span >然。出現多明體徧。</span></p>
 
-			<p><span >　　不思議品。以辨超勝。故云。</span></p>
+			<p><span ><span >　　</span>不思議品。以辨超勝。故云。</span></p>
 
-			<p><span >　　　　　　　『十種無比境界』</span></p>
+			<p><span >　　<span >　　　　　</span>『十種無比境界』</span></p>
 
-			<p><span >　　問明。該其因果體用。</span></p>
+			<p><span ><span >　　</span>問明。該其因果體用。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　</b></span><span lang="zh-TW"><b>小有不同。至文當知。</b></span></span></p>
+			<p><span ><span ><b>　　</b></span><span ><b>小有不同。至文當知。</b></span></span></p>
 
 		</td>
 
@@ -846,18 +812,19 @@
 
 			<p><span >　　　　　　　並如下說。此與瑜伽大同。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>總唯有二。</b></span><span ><span lang="zh-TW"><b>謂佛即境</b></span></span><span lang="zh-TW"><b>。約分齊說。</b></span></span></p>
+			<p><span ><span ><b>總唯有二。</b></span><span ><b>謂佛即境</b></span><span ><b>。約分齊說。</b></span></span></p>
 
 			<p><span >　　　　　或佛之境。約所觀化等。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>今文多顯</b></span><span ><span lang="zh-TW"><b>。佛之境</b></span></span><span lang="zh-TW"><b>也。</b></span></span></p>
+			<p><span ><span ><b>今文多顯</b></span><span ><b>。佛之境</b></span><span ><b>也。</b></span></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="45*"/>
 
@@ -867,11 +834,11 @@
 
 	<tr valign="top">
 
-		<td rowspan="2" width="17%" height="1" ><p>三佛加持問</p>
+		<td rowspan="2" width="17%" ><p><span >三佛加持問</span></p>
 
 		</td>
 
-		<td width="15%" ><p>依經略明</p>
+		<td width="15%" ><p><span >依經略明</span></p>
 
 		</td>
 
@@ -883,27 +850,27 @@
 
 	<tr valign="top">
 
-		<td width="15%" ><p>引經廣辨</p>
+		<td width="15%" ><p><span >引經廣辨</span></p>
 
 		</td>
 
-		<td width="68%" ><p><span ><span lang="zh-TW"><b>廣亦無量。</b></span><span ><span lang="zh-TW"><b>略有十種</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>15</b></span></sub></span></p>
+		<td width="68%" ><p><span ><span ><b>廣亦無量。</b></span><span ><b>略有十種</b></span><span ><b>。</b></span><sub><span ><b>15</b></span></sub></span></p>
 
 			<p><span >如不思議法品法雲地說。</span></p>
 
 			<p><span >離世間品。十種佛所攝持。亦其例也。</span></p>
 
-			<p><span >　　　　　然不出三類。</span></p>
+			<p><span ><span >　　　　　</span>然不出三類。</span></p>
 
-			<p><span >　　　　　　　一如加持化身及舍利等。</span></p>
+			<p><span ><span >　　　　　　　</span>一如加持化身及舍利等。</span></p>
 
-			<p><span >　　　　　　　二如加耆婆入火不燒等。</span></p>
+			<p><span ><span >　　　　　　　</span>二如加耆婆入火不燒等。</span></p>
 
-			<p><span >　　　　　　　三如加非情作佛事等。</span></p>
+			<p><span ><span >　　　　　　　</span>三如加非情作佛事等。</span></p>
 
-			<p><span >　　　　　此與神通。寬狹不同。</span></p>
+			<p><span ><span >　　　　　</span>此與神通。寬狹不同。</span></p>
 
-			<p><span >　　　　　謂六通中。唯神境一有加持故。</span></p>
+			<p><span ><span >　　　　　</span>謂六通中。唯神境一有加持故。</span></p>
 
 			<p><span >今此加持。即是神力。</span></p>
 
@@ -912,7 +879,8 @@
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="30*"/>
 
@@ -926,35 +894,15 @@
 
 	<tr valign="top">
 
-		<td rowspan="6" width="12%" ><p><span lang="zh-TW"><span >四</span></span>所行</p>
+		<td rowspan="6" width="12%" ><p><span ><span >四</span>所行</span></p>
 
 		</td>
 
-		<td width="8%" ><p>正釋</p>
+		<td width="8%" ><p><span >正釋</span></p>
 
 		</td>
 
-		<td colspan="3" width="80%" ><p><span ><span lang="zh-TW"><b>四</b></span><span ><span lang="zh-TW"><b>所行者</b></span></span><span lang="zh-TW"><b>。是佛所作。</b></span><sub><span ><b>16</b></span></sub></span></p>
-
-		</td>
-
-	</tr>
-
-	<tr valign="top">
-
-		<td rowspan="3" width="8%" ><p>辨類</p>
-
-		</td>
-
-		<td width="7%" ><p>約行</p>
-
-			<p>化釋</p>
-
-		</td>
-
-		<td colspan="2" width="73%" ><p><span ><span ><span lang="zh-TW"><b>或說十種</b></span></span><span lang="zh-TW"><b>。如不思議品云。</b></span><sub><span ><b>17</b></span></sub></span></p>
-
-			<p><span >　　　　　『諸佛世尊有十種化不失時』等。</span></p>
+		<td colspan="3" width="80%" ><p><span ><span ><b>四</b></span><span ><b>所行者</b></span><span ><b>。是佛所作。</b></span><sub><span ><b>16</b></span></sub></span></p>
 
 		</td>
 
@@ -962,17 +910,37 @@
 
 	<tr valign="top">
 
-		<td rowspan="2" width="7%" ><p>約所</p>
-
-			<p>行釋</p>
+		<td rowspan="3" width="8%" ><p><span >辨類</span></p>
 
 		</td>
 
-		<td width="7%" ><p>引文</p>
+		<td width="7%" ><p><span >約行</span></p>
+
+			<p><span >化釋</span></p>
 
 		</td>
 
-		<td width="66%" ><p><span ><span ><span lang="zh-TW"><b>亦是所行之行</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>18</b></span></sub></span></p>
+		<td colspan="2" width="73%" ><p><span ><span ><b>或說十種</b></span><span ><b>。如不思議品云。</b></span><sub><span ><b>17</b></span></sub></span></p>
+
+			<p><span ><span >　　　　　</span>『諸佛世尊有十種化不失時』等。</span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td rowspan="2" width="7%" ><p><span >約所</span></p>
+
+			<p><span >行釋</span></p>
+
+		</td>
+
+		<td width="7%" ><p><span >引文</span></p>
+
+		</td>
+
+		<td width="66%" ><p><span ><span ><b>亦是所行之行</b></span><span ><b>。</b></span><sub><span ><b>18</b></span></sub></span></p>
 
 			<p><span >如出現品。謂『無礙行是如來行』等。</span></p>
 
@@ -982,7 +950,7 @@
 
 	<tr valign="top">
 
-		<td width="7%" ><p>類釋</p>
+		<td width="7%" ><p><span >類釋</span></p>
 
 		</td>
 
@@ -998,11 +966,11 @@
 
 	<tr valign="top">
 
-		<td rowspan="2" width="8%" ><p>揀濫</p>
+		<td rowspan="2" width="8%" ><p><span >揀濫</span></p>
 
 		</td>
 
-		<td width="7%" ><p>正揀</p>
+		<td width="7%" ><p><span >正揀</span></p>
 
 		</td>
 
@@ -1020,7 +988,7 @@
 
 	<tr valign="top">
 
-		<td width="7%" ><p>引證</p>
+		<td width="7%" ><p><span >引證</span></p>
 
 		</td>
 
@@ -1032,16 +1000,17 @@
 
 			<p><span >　　　　共有不思議無量功德莊嚴淨土。</span></p>
 
-			<p><span >　　　　如來境界。謂一切種五界差別』</span></p>
+			<p><span >　　<span >　　</span>如來境界。謂一切種五界差別』</span></p>
 
-			<p><span >　五界如前。</span></p>
+			<p><span ><span >　</span>五界如前。</span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="30*"/>
 
@@ -1049,7 +1018,7 @@
 
 	<tr valign="top">
 
-		<td width="12%" ><p>五佛力</p>
+		<td width="12%" ><p><span >五佛力</span></p>
 
 		</td>
 
@@ -1057,14 +1026,15 @@
 
 			<p><span ><span >　　　　　</span>廣有無量。略說有十。即處非處等。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　</b></span></span><span lang="zh-TW"><b>又有十種。</b></span><span ><span lang="zh-TW"><b>謂廣大力等</b></span></span><span lang="zh-TW"><b>。如不思議品。</b></span><sub><span ><b>19</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　</b></span><span ><b>又有十種。</b></span><span ><b>謂廣大力等</b></span><span ><b>。如不思議品。</b></span><sub><span ><b>19</b></span></sub></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="30*"/>
 
@@ -1072,23 +1042,23 @@
 
 	<tr valign="top">
 
-		<td width="12%" ><p>六無畏</p>
+		<td width="12%" ><p><span >六無畏</span></p>
 
 		</td>
 
 		<td width="88%" ><p><span >六無畏者。無諸畏懼故。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　</b></span></span><span ><span lang="zh-TW"><b>離世間品說。「有十種無畏」</b></span></span><sub><span ><b><span >20</span></b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　</b></span><span ><b>離世間品說。「有十種無畏」</b></span><sub><span ><b>20</b></span></sub></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　</b></span></span><span ><span lang="zh-TW"><b>或說四種</b></span></span><span lang="zh-TW"><b>。如常所明。</b></span><sub><span ><b>21</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　</b></span><span ><b>或說四種</b></span><span ><b>。如常所明。</b></span><sub><span ><b>21</b></span></sub></span></p>
 
-			<p><span >　　　　　昔云。前四是異二乘功德。</span></p>
+			<p><span ><span >　　　　　</span>昔云。前四是異二乘功德。</span></p>
 
-			<p><span >　　　　　　　　佛力是破魔功德。</span></p>
+			<p><span >　　　　　<span >　　　</span>佛力是破魔功德。</span></p>
 
-			<p><span >　　　　　　　　無畏是伏外道功德。</span></p>
+			<p><span >　　　　　　　<span >　</span>無畏是伏外道功德。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　</b></span></span><span ><span lang="zh-TW"><b>未必全爾</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>22</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　</b></span><span ><b>未必全爾</b></span><span ><b>。</b></span><sub><span ><b>22</b></span></sub></span></p>
 
 			<p><span >　十力。無畏。亦不共二乘故。</span></p>
 
@@ -1099,7 +1069,8 @@
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="30*"/>
 
@@ -1107,24 +1078,25 @@
 
 	<tr valign="top">
 
-		<td width="12%" ><p>七三昧</p>
+		<td width="12%" ><p><span >七三昧</span></p>
 
 		</td>
 
 		<td width="88%" ><p><span >七佛三昧者。謂佛果等持。數過塵算。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>如「師子頻申</b></span></span><span lang="zh-TW"><b>」等。</b></span><sub><span ><b>23</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　　　</b></span><span ><b>如「師子頻申</b></span><span ><b>」等。</b></span><sub><span ><b>23</b></span></sub></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>略說十種。如不思議品說。</b></span></span></span></p>
+			<p><span ><span ><b>　　　　　　　</b></span><span ><b>略說十種。如不思議品說。</b></span></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　</b></span></span><span ><span lang="zh-TW"><b>『佛有無量不思議三昧』</b></span></span><span lang="zh-TW"><b>等。</b></span><sub><span ><b>24</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　　</b></span><span ><b>『佛有無量不思議三昧』</b></span><span ><b>等。</b></span><sub><span ><b>24</b></span></sub></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="30*"/>
 
@@ -1132,28 +1104,29 @@
 
 	<tr valign="top">
 
-		<td width="12%" ><p>八神通</p>
+		<td width="12%" ><p><span >八神通</span></p>
 
 		</td>
 
 		<td width="88%" ><p><span >八準答及頌。名佛神通者。謂依定發起無礙神用。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　</b></span></span><span ><span lang="zh-TW"><b>或說有十。如十通品</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>25</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　　</b></span><span ><b>或說有十。如十通品</b></span><span ><b>。</b></span><sub><span ><b>25</b></span></sub></span></p>
 
 			<p><span ><span >　　　　　　</span>不思議品云。『一切諸佛有無邊際無礙解脫。<sub><span >26</span></sub></span></p>
 
 			<p><span ><span >　　　　　　　　　　　　　</span>示現無盡大神通力』</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　</b></span></span><span ><span lang="zh-TW"><b>十通唯局菩薩</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>27</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　　</b></span><span ><b>十通唯局菩薩</b></span><span ><b>。</b></span><sub><span ><b>27</b></span></sub></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　　　</b></span><span lang="zh-TW"><b>或說有六。如常所辨。然名通大小。</b></span></span></p>
+			<p><span ><span ><b>　　　　　　</b></span><span ><b>或說有六。如常所辨。然名通大小。</b></span></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="30*"/>
 
@@ -1161,7 +1134,7 @@
 
 	<tr valign="top">
 
-		<td width="12%" ><p>九自在</p>
+		<td width="12%" ><p><span >九自在</span></p>
 
 		</td>
 
@@ -1169,26 +1142,27 @@
 
 			<p><span >　　　　　　謂所作任意。無礙成就故。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>廣有無量。</b></span></span><sub><span ><b><span >28</span></b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　　　</b></span><span ><b>廣有無量。</b></span><sub><span ><b>28</b></span></sub></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>或說百種</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>29</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　　　</b></span><span ><b>或說百種</b></span><span ><b>。</b></span><sub><span ><b>29</b></span></sub></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　　　　</b></span><span lang="zh-TW"><b>謂。於眾生自在等。各有十故。</b></span></span></p>
+			<p><span ><span ><b>　　　　　　　</b></span><span ><b>謂。於眾生自在等。各有十故。</b></span></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>略有十種。謂命自在等</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>30</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　　　</b></span><span ><b>略有十種。謂命自在等</b></span><span ><b>。</b></span><sub><span ><b>30</b></span></sub></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　　　　</b></span><span lang="zh-TW"><b>並如離世間品說。</b></span></span></p>
+			<p><span ><span ><b>　　　　　　　</b></span><span ><b>並如離世間品說。</b></span></span></p>
 
 			<p><span >　　　　　　　不思議品。亦說有十。</span></p>
 
-			<p><span >　　　　　　　　謂<span ><span lang="zh-TW"><b>『</b></span></span>諸佛世尊於一切法。皆悉自在<span ><span lang="zh-TW"><b>』</b></span></span>等。</span></p>
+			<p><span >　　　　　　　　謂<span ><b>『</b></span>諸佛世尊於一切法。皆悉自在<span ><b>』</b></span>等。</span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="43*"/>
 
@@ -1200,15 +1174,15 @@
 
 	<tr valign="top">
 
-		<td rowspan="3" width="17%" height="1" ><p>十無能攝取</p>
+		<td rowspan="3" width="17%" ><p><span >十無能攝取</span></p>
 
 		</td>
 
-		<td width="8%" ><p>正釋</p>
+		<td width="8%" ><p><span >正釋</span></p>
 
 		</td>
 
-		<td colspan="2" width="75%" ><p><span ><span lang="zh-TW"><b>十</b></span><span ><span lang="zh-TW"><b>無能攝取者</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>31</b></span></sub></span></p>
+		<td colspan="2" width="75%" ><p><span ><span ><b>十</b></span><span ><b>無能攝取者</b></span><span ><b>。</b></span><sub><span ><b>31</b></span></sub></span></p>
 
 			<p><span >　頌名。無能制伏。</span></p>
 
@@ -1218,7 +1192,7 @@
 
 			<p><span >　　　　　　及諸二乘。大菩薩等。神力能制。</span></p>
 
-			<p><span >　　　　　　是故。舊經翻為佛勝法也。</span></p>
+			<p><span ><span >　　　　　　</span>是故。舊經翻為佛勝法也。</span></p>
 
 		</td>
 
@@ -1226,17 +1200,17 @@
 
 	<tr valign="top">
 
-		<td rowspan="2" width="8%" ><p>辨類</p>
+		<td rowspan="2" width="8%" ><p><span >辨類</span></p>
 
 		</td>
 
-		<td width="7%" ><p>依晉經釋</p>
+		<td width="7%" ><p><span >依晉經釋</span></p>
 
 		</td>
 
 		<td width="68%" ><p><span >略有十種。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>如</b></span><span ><span lang="zh-TW"><b>不思議品。『諸佛有十種最勝法』</b></span></span><span lang="zh-TW"><b>等。</b></span><sub><span ><b>32</b></span></sub></span></p>
+			<p><span ><span ><b>如</b></span><span ><b>不思議品。『諸佛有十種最勝法』</b></span><span ><b>等。</b></span><sub><span ><b>32</b></span></sub></span></p>
 
 		</td>
 
@@ -1244,22 +1218,23 @@
 
 	<tr valign="top">
 
-		<td width="7%" ><p>依今經釋</p>
+		<td width="7%" ><p><span >依今經釋</span></p>
 
 		</td>
 
-		<td width="68%" ><p><span ><span ><span lang="zh-TW"><b>若取無能毀壞</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>33</b></span></sub></span></p>
+		<td width="68%" ><p><span ><span ><b>若取無能毀壞</b></span><span ><b>。</b></span><sub><span ><b>33</b></span></sub></span></p>
 
 			<p><span >即十種大那羅延幢勇健法是。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>上之十問。</b></span><span ><span lang="zh-TW"><b>多在不思議品</b></span></span><span lang="zh-TW"><b>。至下當知。</b></span><sub><span ><b>34</b></span></sub></span></p>
+			<p><span ><span ><b>上之十問。</b></span><span ><b>多在不思議品</b></span><span ><b>。至下當知。</b></span><sub><span ><b>34</b></span></sub></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="43*"/>
 
@@ -1269,53 +1244,53 @@
 
 	<tr valign="top">
 
-		<td rowspan="2" width="17%" ><p>二之十句問</p>
+		<td rowspan="2" width="17%" ><p><span >二之十句問</span></p>
 
-			<p>體相顯著</p>
+			<p><span >體相顯著</span></p>
 
 		</td>
 
-		<td width="7%" ><p>通明前九</p>
+		<td width="7%" ><p><span >通明前九</span></p>
 
 		</td>
 
 		<td width="76%" ><p><span >二。云何是諸佛眼下十句。問體相顯著。</span></p>
 
-			<p><span >　　謂六根三業。於身業中。開常光為身光。</span></p>
+			<p><span ><span >　　</span>謂六根三業。於身業中。開常光為身光。</span></p>
 
-			<p><span >　　　　　　　　放光為光明。故有十句。</span></p>
+			<p><span ><span >　　　　　　　　</span>放光為光明。故有十句。</span></p>
 
 			<p><span ><span >　　</span>不思議法品。『諸佛有十種法。</span></p>
 
 			<p><span ><span >　　　　　　　　　</span>普徧無量無邊法界』<sub><span >35</span></sub></span></p>
 
-			<p><span >　　　　　　　　『謂無邊際眼』等。</span></p>
+			<p><span >　　　　　　　<span >　</span>『謂無邊際眼』等。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　</b></span></span><span ><span lang="zh-TW"><b>離世間品。一一各以十門辨釋</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>36</b></span></sub></span></p>
+			<p><span ><span ><b>　　</b></span><span ><b>離世間品。一一各以十門辨釋</b></span><span ><b>。</b></span><sub><span ><b>36</b></span></sub></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　</b></span><span lang="zh-TW"><b>又</b></span><span ><span lang="zh-TW"><b>出現品。說佛三業各具十義</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>37</b></span></sub></span></p>
+			<p><span ><span ><b>　　</b></span><span ><b>又</b></span><span ><b>出現品。說佛三業各具十義</b></span><span ><b>。</b></span><sub><span ><b>37</b></span></sub></span></p>
 
-			<p><span >　　然諸經論。說佛常光一尋。準不思議品。</span></p>
+			<p><span ><span >　　</span>然諸經論。說佛常光一尋。準不思議品。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　</b></span><span ><span lang="zh-TW"><b>『常妙光明。不可說</b></span></span><span lang="zh-TW"><b>不可說種種色相。</b></span><sub><span ><b>38</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　</b></span><span ><b>『常妙光明。不可說</b></span><span ><b>不可說種種色相。</b></span><sub><span ><b>38</b></span></sub></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　　</b></span><span lang="zh-TW"><b>以為嚴好。為光明藏。</b></span></span></p>
+			<p><span ><span ><b>　　　　　</b></span><span ><b>以為嚴好。為光明藏。</b></span></span></p>
 
 			<p><span ><b>　　　　　出生無量圓滿光明。</b></span></p>
 
-			<p><span >　　　　　普照十方。無有障礙』</span></p>
+			<p><span >　<span >　　　　</span>普照十方。無有障礙』</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　</b></span></span><span ><span lang="zh-TW"><b>然放光。</b></span></span><span lang="zh-TW"><b>則有時不放。</b></span><sub><span ><b>39</b></span></sub></span></p>
+			<p><span ><span ><b>　　</b></span><span ><b>然放光。</b></span><span ><b>則有時不放。</b></span><sub><span ><b>39</b></span></sub></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　　　</b></span><span lang="zh-TW"><b>如諸會。面門毫相所放之類。</b></span></span></p>
+			<p><span ><span ><b>　　　　　　</b></span><span ><b>如諸會。面門毫相所放之類。</b></span></span></p>
 
-			<p><span >　　然相海品。其一一相。常放光明。</span></p>
+			<p><span ><span >　　</span>然相海品。其一一相。常放光明。</span></p>
 
-			<p><span >　　　斯即放光。亦通常光。<span ><span lang="zh-TW"><b>而分別者</b></span></span><span lang="zh-TW"><b>。</b></span></span></p>
+			<p><span ><span >　</span><span >　　</span>斯即放光。亦通常光。<span ><b>而分別者</b></span><span ><b>。</b></span></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　　　　　　　　</b></span></span><span lang="zh-TW"><b>常即湛徧。</b></span></span></p>
+			<p><span ><span ><b>　　　　　　　　　　　　　</b></span><span ><b>常即湛徧。</b></span></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　　　　　　　　　　放則見有去來故。</b></span><sub><span ><b>40</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　　　　　　　　　放則見有去來故。</b></span><sub><span ><b>40</b></span></sub></span></p>
 
 		</td>
 
@@ -1323,19 +1298,19 @@
 
 	<tr valign="top">
 
-		<td width="7%" ><p>別顯佛智</p>
+		<td width="7%" ><p><span >別顯佛智</span></p>
 
 		</td>
 
-		<td width="76%" ><p><span ><span lang="zh-TW"><b>言</b></span><span ><span lang="zh-TW"><b>佛智者</b></span></span><span lang="zh-TW"><b>。廣即無量。略說有十。</b></span><sub><span ><b>41</b></span></sub></span></p>
+		<td width="76%" ><p><span ><span ><b>言</b></span><span ><b>佛智者</b></span><span ><b>。廣即無量。略說有十。</b></span><sub><span ><b>41</b></span></sub></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　</b></span></span><span ><span lang="zh-TW"><b>體不出五</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>42</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　</b></span><span ><b>體不出五</b></span><span ><b>。</b></span><sub><span ><b>42</b></span></sub></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　　</b></span><span lang="zh-TW"><b>謂清淨智及大圓鏡等四智。</b></span></span></p>
+			<p><span ><span ><b>　　　　　</b></span><span ><b>謂清淨智及大圓鏡等四智。</b></span></span></p>
 
-			<p><span >　　　　　要唯有二。謂根本。後得。</span></p>
+			<p><span ><span >　　　　　</span>要唯有二。謂根本。後得。</span></p>
 
-			<p><span >　　　　　總攝唯一。諸法實相無障礙智。</span></p>
+			<p><span ><span >　　　　　</span>總攝唯一。諸法實相無障礙智。</span></p>
 
 			<p><span >此之十句。多如相海及隨好品。</span></p>
 
@@ -1344,6 +1319,7 @@
 	</tr>
 
 </table>
+
 <table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="30*"/>
@@ -1352,7 +1328,7 @@
 
 	<tr valign="top">
 
-		<td width="12%" ><p>明結請</p>
+		<td width="12%" ><p><span >明結請</span></p>
 
 		</td>
 
@@ -1363,6 +1339,7 @@
 	</tr>
 
 </table>
+
 <table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="43*"/>
@@ -1373,25 +1350,17 @@
 
 	<tr valign="top">
 
-		<td rowspan="3" width="17%" ><p>二之二十句</p>
+		<td rowspan="3" width="17%" ><p><span >二之二十句</span></p>
 
-			<p>引例舉法請</p>
-
-		</td>
-
-		<td rowspan="2" width="8%" ><p>引例</p>
+			<p><span >引例舉法請</span></p>
 
 		</td>
 
-		<td width="75%" ><p><font color="#ff0000"><span >初之十句問化用普周</span></font></p>
+		<td rowspan="2" width="8%" ><p><span >引例</span></p>
 
 		</td>
 
-	</tr>
-
-	<tr valign="top">
-
-		<td width="75%" ><p><font color="#ff0000"><span >二之十句問因德深廣</span></font></p>
+		<td width="75%" ><p><span ><font color="#ff0000">初之十句問化用普周</font></span></p>
 
 		</td>
 
@@ -1399,13 +1368,22 @@
 
 	<tr valign="top">
 
-		<td colspan="2" width="83%" ><p><font color="#ff0000"><span >結請</span></font></p>
+		<td width="75%" ><p><span ><font color="#ff0000">二之十句問因德深廣</font></span></p>
+
+		</td>
+
+	</tr>
+
+	<tr valign="top">
+
+		<td colspan="2" width="83%" ><p><span ><font color="#ff0000">結請</font></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
+
 <table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="35*"/>
@@ -1414,13 +1392,13 @@
 
 	<tr valign="top">
 
-		<td width="14%" ><p>初之十句</p>
+		<td width="14%" ><p><span >初之十句</span></p>
 
-			<p>問化用普周</p>
+			<p><span >問化用普周</span></p>
 
 		</td>
 
-		<td width="86%" ><p><span >二又十方下。引例舉法請。<sub>p8</sub></span></p>
+		<td width="86%" ><p><span >二又十方下。引例舉法請。<sub><span >p8</span></sub></span></p>
 
 			<p><span >　亦分為二。初引例。後結請。</span></p>
 
@@ -1430,17 +1408,17 @@
 
 			<p><span >　　　　　　　　　　　　今初。文唯有九。闕安立海。</span></p>
 
-			<p><span >　　　　一。世界海者。是化用處。如華藏品。</span></p>
+			<p><span ><span >　　　　</span>一。世界海者。是化用處。如華藏品。</span></p>
 
-			<p><span >　　　　二。眾生海。是所化機。即剎中所持。</span></p>
+			<p><span ><span >　　　　</span>二。眾生海。是所化機。即剎中所持。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　</b></span><span lang="zh-TW"><b>三。準答及頌。名法界安立海。如世界成就品。</b></span></span></p>
+			<p><span ><span ><b>　　　　</b></span><span ><b>三。準答及頌。名法界安立海。如世界成就品。</b></span></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　</b></span><span ><span lang="zh-TW"><b>　　　</b></span></span><span ><span lang="zh-TW"><b>通明法界所安立海</b></span></span><span lang="zh-TW"><b>起具因緣等故。</b></span><sub><span ><b>43</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　</b></span><span ><b>　　　</b></span><span ><b>通明法界所安立海</b></span><span ><b>起具因緣等故。</b></span><sub><span ><b>43</b></span></sub></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>若因緣者。賢首云。</b></span></span><span ><span lang="zh-TW"><b>『</b></span></span><span ><span lang="zh-TW"><b>所化生法也』</b></span></span></span></p>
+			<p><span ><span ><b>　　　　　　　</b></span><span ><b>若因緣者。賢首云。</b></span><span ><b>『</b></span><span ><b>所化生法也』</b></span></span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　　　　　</b></span></span><span ><span lang="zh-TW"><b>亦是前二。</b></span></span><span lang="zh-TW"><b>於法界中施設安立故。</b></span></span></p>
+			<p><span ><span ><b>　　　　　　　</b></span><span ><b>亦是前二。</b></span><span ><b>於法界中施設安立故。</b></span></span></p>
 
 			<p><span >　　　　　　　諸經論皆說世諦為安立諦。</span></p>
 
@@ -1452,34 +1430,35 @@
 
 			<p><span >　　　　　　　　　　　　故知即安立法式也。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　</b></span><span lang="zh-TW"><b>四。佛海者。能化主也。</b></span></span></p>
+			<p><span ><span ><b>　　　　</b></span><span ><b>四。佛海者。能化主也。</b></span></span></p>
 
 			<p><span >　　　　　　　　　　如華藏品廣舉其名。亦如不思議等品。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　</b></span><span lang="zh-TW"><b>五。波羅蜜海者。化所成行。如離世間品。</b></span></span></p>
+			<p><span ><span ><b>　　　　</b></span><span ><b>五。波羅蜜海者。化所成行。如離世間品。</b></span></span></p>
 
-			<p><span >　　　　六。佛解脫海者。化所得果。如法界品。</span></p>
+			<p><span ><span >　　　　</span>六。佛解脫海者。化所得果。如法界品。</span></p>
 
-			<p><span >　　　　七。佛變化海者。臨機神變。化難化眾生。</span></p>
+			<p><span ><span >　　　　</span>七。佛變化海者。臨機神變。化難化眾生。</span></p>
 
 			<p><span >　　　　　　　　　　　　即身業化也。如諸會不起而徧。</span></p>
 
-			<p><span >　　　　　　　　　　　　光明覺品。長行身業。</span></p>
+			<p><span ><span >　　　　　　　　　　　　</span>光明覺品。長行身業。</span></p>
 
-			<p><span >　　　　　　　　　　　　阿僧祇等。皆是其文。</span></p>
+			<p><span ><span >　　　　　　　　　　　　</span>阿僧祇等。皆是其文。</span></p>
 
-			<p><span >　　　　八。佛演說海者。稱根說法。語業化也。如四諦品。</span></p>
+			<p><span ><span >　　　　</span>八。佛演說海者。稱根說法。語業化也。如四諦品。</span></p>
 
-			<p><span >　　　　九。佛名號海。隨機立稱。如名號品。</span></p>
+			<p><span ><span >　　　　</span>九。佛名號海。隨機立稱。如名號品。</span></p>
 
-			<p><span >　　　　十。佛壽量海者。隨器所感。住世修短。如壽量品。</span></p>
+			<p><span ><span >　　　　</span>十。佛壽量海者。隨器所感。住世修短。如壽量品。</span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="35*"/>
 
@@ -1493,17 +1472,17 @@
 
 	<tr valign="top">
 
-		<td rowspan="5" width="14%" height="1" ><p><span >二之十句</span></p>
+		<td rowspan="5" width="14%" ><p><span >二之十句</span></p>
 
 			<p><span >問因德深廣</span></p>
 
 		</td>
 
-		<td width="7%" ><p>正釋</p>
+		<td width="7%" ><p><span >正釋</span></p>
 
 		</td>
 
-		<td colspan="3" width="79%" ><p><span ><span lang="zh-TW"><b>二及一切下。問</b></span><span ><span lang="zh-TW"><b>因德深廣</b></span></span><span lang="zh-TW"><b>中。</b></span><sub><span ><b>44</b></span></sub></span></p>
+		<td colspan="3" width="79%" ><p><span ><span ><b>二及一切下。問</b></span><span ><b>因德深廣</b></span><span ><b>中。</b></span><sub><span ><b>44</b></span></sub></span></p>
 
 			<p><span >　　　　　　一。創於生死。立大誓願。</span></p>
 
@@ -1525,11 +1504,11 @@
 
 	<tr valign="top">
 
-		<td rowspan="4" width="7%" ><p>料揀</p>
+		<td rowspan="4" width="7%" ><p><span >料揀</span></p>
 
 		</td>
 
-		<td width="8%" ><p>雙標</p>
+		<td width="8%" ><p><span >雙標</span></p>
 
 		</td>
 
@@ -1541,17 +1520,17 @@
 
 	<tr valign="top">
 
-		<td rowspan="2" width="8%" ><p>雙釋</p>
+		<td rowspan="2" width="8%" ><p><span >雙釋</span></p>
 
 		</td>
 
-		<td width="5%" ><p>別</p>
+		<td width="5%" ><p><span >別</span></p>
 
 		</td>
 
-		<td width="67%" ><p><span ><span ><span lang="zh-TW"><b>別。則初二</b></span></span><span lang="zh-TW"><b>寄十信。</b></span><sub><span ><b>45</b></span></sub></span></p>
+		<td width="67%" ><p><span ><span ><b>別。則初二</b></span><span ><b>寄十信。</b></span><sub><span ><b>45</b></span></sub></span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　</b></span><span lang="zh-TW"><b>次二十住。次一十行。</b></span></span></p>
+			<p><span ><span ><b>　　　</b></span><span ><b>次二十住。次一十行。</b></span></span></p>
 
 			<p><span >　　　次一十向。以向出離故。</span></p>
 
@@ -1565,11 +1544,11 @@
 
 	<tr valign="top">
 
-		<td width="5%" ><p>通</p>
+		<td width="5%" ><p><span >通</span></p>
 
 		</td>
 
-		<td width="67%" ><p><span ><span ><span lang="zh-TW"><b>若約通說。</b></span></span><span lang="zh-TW"><b>各通始終。</b></span><sub><span ><b>46</b></span></sub></span></p>
+		<td width="67%" ><p><span ><span ><b>若約通說。</b></span><span ><b>各通始終。</b></span><sub><span ><b>46</b></span></sub></span></p>
 
 			<p><span >　　　　　即豎論一切菩薩也。</span></p>
 
@@ -1579,11 +1558,11 @@
 
 	<tr valign="top">
 
-		<td width="8%" ><p>雙結</p>
+		<td width="8%" ><p><span >雙結</span></p>
 
 		</td>
 
-		<td colspan="2" width="72%" ><p><span ><span ><span lang="zh-TW"><b>故此十句。文通行位</b></span></span><span lang="zh-TW"><b>。</b></span><sub><span ><b>47</b></span></sub></span></p>
+		<td colspan="2" width="72%" ><p><span ><span ><b>故此十句。文通行位</b></span><span ><b>。</b></span><sub><span ><b>47</b></span></sub></span></p>
 
 			<p><span >然皆普攝法界。深廣無邊。故云海也。</span></p>
 
@@ -1594,6 +1573,7 @@
 	</tr>
 
 </table>
+
 <table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="20*"/>
@@ -1626,11 +1606,11 @@
 
 		</td>
 
-		<td width="8%" ><p>標徵</p>
+		<td width="8%" ><p><span >標徵</span></p>
 
 		</td>
 
-		<td width="70%" ><p><span ><span lang="zh-TW"><b>此</b></span><span ><span lang="zh-TW"><b>四十句。答文</b></span></span><span lang="zh-TW"><b>在何。問有通局。答亦如之。</b></span><sub><span ><b>48</b></span></sub></span></p>
+		<td width="70%" ><p><span ><span ><b>此</b></span><span ><b>四十句。答文</b></span><span ><b>在何。問有通局。答亦如之。</b></span><sub><span ><b>48</b></span></sub></span></p>
 
 		</td>
 
@@ -1638,20 +1618,21 @@
 
 	<tr valign="top">
 
-		<td width="8%" ><p>釋相</p>
+		<td width="8%" ><p><span >釋相</span></p>
 
 		</td>
 
-		<td width="70%" ><p><font color="#ff0000"><span >釋通相</span></font></p>
+		<td width="70%" ><p><span ><font color="#ff0000">釋通相</font></span></p>
 
-			<p><font color="#ff0000"><span >釋別相</span></font></p>
+			<p><span ><font color="#ff0000">釋別相</font></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="25*"/>
 
@@ -1663,15 +1644,15 @@
 
 	<tr valign="top">
 
-		<td rowspan="5" width="10%" ><p>釋通相</p>
+		<td rowspan="5" width="10%" ><p><span >釋通相</span></p>
 
 		</td>
 
-		<td rowspan="4" width="12%" ><p>通相釋</p>
+		<td rowspan="4" width="12%" ><p><span >通相釋</span></p>
 
 		</td>
 
-		<td width="7%" ><p>正明</p>
+		<td width="7%" ><p><span >正明</span></p>
 
 		</td>
 
@@ -1685,7 +1666,7 @@
 
 	<tr valign="top">
 
-		<td width="7%" ><p>立理</p>
+		<td width="7%" ><p><span >立理</span></p>
 
 		</td>
 
@@ -1701,7 +1682,7 @@
 
 	<tr valign="top">
 
-		<td width="7%" ><p>釋妨</p>
+		<td width="7%" ><p><span >釋妨</span></p>
 
 		</td>
 
@@ -1709,7 +1690,7 @@
 
 			<p><span >故諸分初。皆重舉諸問。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　　　則</b></span><span ><span lang="zh-TW"><b>顯分分之中。皆通因果</b></span></span><span lang="zh-TW"><b>等故。</b></span><sub><span ><b>49</b></span></sub></span></p>
+			<p><span ><span ><b>　　　　　則</b></span><span ><b>顯分分之中。皆通因果</b></span><span ><b>等故。</b></span><sub><span ><b>49</b></span></sub></span></p>
 
 		</td>
 
@@ -1717,7 +1698,7 @@
 
 	<tr valign="top">
 
-		<td width="7%" ><p>正示</p>
+		<td width="7%" ><p><span >正示</span></p>
 
 		</td>
 
@@ -1739,16 +1720,17 @@
 
 		</td>
 
-		<td colspan="2" width="79%" ><p><font color="#ff0000"><span >以九會答前十海</span></font></p>
+		<td colspan="2" width="79%" ><p><span ><font color="#ff0000">以九會答前十海</font></span></p>
 
-			<p><font color="#ff0000"><span >以答對問辨次第不同</span></font></p>
+			<p><span ><font color="#ff0000">以答對問辨次第不同</font></span></p>
 
 		</td>
 
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="36*"/>
 
@@ -1756,13 +1738,13 @@
 
 	<tr valign="top">
 
-		<td width="14%" height="1" ><p>以九會答</p>
+		<td width="14%" ><p><span >以九會答</span></p>
 
-			<p>前十海</p>
+			<p><span >前十海</span></p>
 
 		</td>
 
-		<td width="86%" ><p><span ><span ><span lang="zh-TW"><b>又就四十問</b></span></span><span lang="zh-TW"><b>。十海為總。九會同答十海。</b></span><sub><span ><b>50</b></span></sub></span></p>
+		<td width="86%" ><p><span ><span ><b>又就四十問</b></span><span ><b>。十海為總。九會同答十海。</b></span><sub><span ><b>50</b></span></sub></span></p>
 
 			<p><span >　　　　　　一。世界成就品。答世界安立海。</span></p>
 
@@ -1813,7 +1795,8 @@
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="36*"/>
 
@@ -1821,7 +1804,7 @@
 
 	<tr valign="top">
 
-		<td width="14%" height="1" ><p><span >以答對問</span></p>
+		<td width="14%" ><p><span >以答對問</span></p>
 
 			<p><span >辨次第不同</span></p>
 
@@ -1839,11 +1822,11 @@
 
 			<p><span >　　　　　　　　　　　稱物立名。隨物修短。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>答中。先人後己</b></span></span><span lang="zh-TW"><b>。故大用四海居先。</b></span><sub><span ><b>51</b></span></sub></span></p>
+			<p><span ><span ><b>答中。先人後己</b></span><span ><b>。故大用四海居先。</b></span><sub><span ><b>51</b></span></sub></span></p>
 
-			<p><span >　　　　　　　　自利因果二海居後。</span></p>
+			<p><span ><span >　　　　　　　　</span>自利因果二海居後。</span></p>
 
-			<p><span ><span ><span lang="zh-TW"><b>　　　又眾生一海。</b></span></span><span lang="zh-TW"><b>亦可通在九海。皆為生故。</b></span><sub><span ><b>52</b></span></sub></span></p>
+			<p><span ><span ><b>　　　又眾生一海。</b></span><span ><b>亦可通在九海。皆為生故。</b></span><sub><span ><b>52</b></span></sub></span></p>
 
 			<p><span >　　　　　　　　　種種隨宜。顯生多故。</span></p>
 
@@ -1852,7 +1835,8 @@
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="25*"/>
 
@@ -1860,11 +1844,11 @@
 
 	<tr valign="top">
 
-		<td width="10%" height="1" ><p>釋別相</p>
+		<td width="10%" ><p><span >釋別相</span></p>
 
 		</td>
 
-		<td width="90%" ><p><span ><span ><span lang="zh-TW"><b>若約局言</b></span></span><span lang="zh-TW"><b>。當會答盡。此復有二。</b></span><sub><span ><b>53</b></span></sub></span></p>
+		<td width="90%" ><p><span ><span ><b>若約局言</b></span><span ><b>。當會答盡。此復有二。</b></span><sub><span ><b>53</b></span></sub></span></p>
 
 			<p><span >　　　　　一現相答。下文當示。</span></p>
 
@@ -1879,7 +1863,8 @@
 	</tr>
 
 </table>
-<table width="100%" cellpadding="0" cellspacing="0" >
+
+<table width="100%" cellpadding="0" cellspacing="0">
 
 	<col width="36*"/>
 
@@ -1887,7 +1872,7 @@
 
 	<tr valign="top">
 
-		<td rowspan="2" width="14%" height="1" ><p>供聲偈請</p>
+		<td rowspan="2" width="14%" ><p><span >供聲偈請</span></p>
 
 		</td>
 
@@ -1905,7 +1890,7 @@
 
 			<p><span >　　　同異生眾。皆菩薩也。</span></p>
 
-			<p><span ><span lang="zh-TW"><b>　　　又</b></span><span ><span lang="zh-TW"><b>表身口為供具</b></span></span><span lang="zh-TW"><b>故。</b></span><sub><span ><b>54</b></span></sub></span></p>
+			<p><span ><span ><b>　　　又</b></span><span ><b>表身口為供具</b></span><span ><b>故。</b></span><sub><span ><b>54</b></span></sub></span></p>
 
 			<p><span >　　　供具皆即法界體故。</span></p>
 
@@ -1915,9 +1900,9 @@
 
 	<tr valign="top">
 
-		<td width="86%" ><p><span >二正說偈中。十頌分二。初三歎德請。<sub>p9</sub></span></p>
+		<td width="86%" ><p><span >二正說偈中。十頌分二。初三歎德請。<sub><span >p9</span></sub></span></p>
 
-			<p><span >　　　　　　　　　　　後七舉法請。</span></p>
+			<p><span >　　　　　　　　　　<span >　</span>後七舉法請。</span></p>
 
 			<p><span >　　　　　　前中亦二。初二歎佛。明具說因。</span></p>
 
